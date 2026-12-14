@@ -6,7 +6,7 @@
 let sourceSelectionnee = 'tous';
 async function getArticles() {
     try {
-        const response = await fetch('./feeds_test.json');
+        const response = await fetch('./feeds.json');
 
         if (!response.ok) {
             throw new Error(`Erreur HTTP : ${response.status}`);
