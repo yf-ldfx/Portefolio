@@ -30,13 +30,13 @@ def flux_rss(rss=None, tag=None):
             temp = dict()
 
             try:
-                temp["Titre"] = post.title
-                temp["lien"] = post.link
-                temp["auteur"] = post.author
-                temp["Date de publication"] = post.published
+                temp["title"] = post.title
+                temp["link"] = post.link
+                temp["athor"] = post.author
+                temp["time_published"] = post.published
                 temp["tags"] = [tag.term for tag in post.tags]
-                temp["auteurs"] = [author.name for author in post.authors]
-                temp["resumé"] = post.summary
+                temp["authors"] = [author.name for author in post.authors]
+                temp["summary"] = post.summary
             except:
                 pass
             if tag is not None: 
