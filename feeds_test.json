@@ -1,0 +1,245 @@
+{
+  "Titre de l'article": "IT-Connect",
+  "Lien de l'article": "https://www.it-connect.fr",
+  "posts": [
+    {
+      "title": "TeamViewer bloque les nouvelles connexions vers ses clients vulnérables, à cause d’une faille critique",
+      "link": "https://www.it-connect.fr/teamviewer-faille-cve-2026-125690/",
+      "author": "Florian BURNEL",
+      "time_published": "Mon, 07 Dec 2026 15:49:26 +0000",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "teamviewer",
+        "Vulnérabilités"
+      ],
+      "authors": [
+        "Florian BURNEL"
+      ],
+      "summary": "<p>TeamViewer a corrigé une vulnérabilité critique (CVE-2026-125690) et filtré les connexions vers les clients vulnérables par précaution.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/teamviewer-faille-cve-2026-125690/\">TeamViewer bloque les nouvelles connexions vers ses clients vulnérables, à cause d’une faille critique</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+    },
+    {
+      "title": "L’IA qui répond au téléphone et appelle vos clients fonctionne désormais dans le standard",
+      "link": "https://www.it-connect.fr/lia-qui-repond-au-telephone-et-appelle-vos-clients-fonctionne-desormais-dans-le-standard/",
+      "author": "La Rédaction",
+      "time_published": "Mon, 07 Dec 2026 15:17:33 +0000",
+      "tags": [
+        "Entreprise"
+      ],
+      "authors": [
+        "La Rédaction"
+      ],
+      "summary": "<p>L'agent vocal IA de Zadarma répond aux appels 24h/24, passe désormais des appels sortants depuis le CRM Teamsale et peut fonctionner avec Gemini en Europe.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/lia-qui-repond-au-telephone-et-appelle-vos-clients-fonctionne-desormais-dans-le-standard/\">L’IA qui répond au téléphone et appelle vos clients fonctionne désormais dans le standard</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+    },
+    {
+      "title": "Wireshark 5.0 affiche enfin quel processus a envoyé ou reçu chaque paquet",
+      "link": "https://www.it-connect.fr/wireshark-5-0-nouveautes-capture-processus/",
+      "author": "Florian BURNEL",
+      "time_published": "Mon, 07 Dec 2026 13:44:08 +0000",
+      "tags": [
+        "Logiciel - OS",
+        "Open Source",
+        "Réseau",
+        "wireshark"
+      ],
+      "authors": [
+        "Florian BURNEL"
+      ],
+      "summary": "<p>Wireshark 5.0 est disponible et c'est la première version majeure depuis 2022. Nouveauté phare : associer chaque paquet au processus qui l'a envoyé ou reçu.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/wireshark-5-0-nouveautes-capture-processus/\">Wireshark 5.0 affiche enfin quel processus a envoyé ou reçu chaque paquet</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+    },
+    {
+      "title": "OutsideIn : la protection cachée de Windows 11 qui bloque même les admins a déjà été contournée",
+      "link": "https://www.it-connect.fr/outsidein-windows-11-protection-processus/",
+      "author": "Florian BURNEL",
+      "time_published": "Mon, 07 Dec 2026 12:36:00 +0000",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Microsoft",
+        "Windows 11"
+      ],
+      "authors": [
+        "Florian BURNEL"
+      ],
+      "summary": "<p>OutsideIn, une protection non documentée de Windows 11, empêche même les administrateurs de lire la mémoire d'un processus. Un chercheur l'a déjà contournée.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/outsidein-windows-11-protection-processus/\">OutsideIn : la protection cachée de Windows 11 qui bloque même les admins a déjà été contournée</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+    },
+    {
+      "title": "ARTEX : le honeypot ArtexPot pirate les agents IA qui l’attaquent !",
+      "link": "https://www.it-connect.fr/artexpot-honeypot-artex-agents-ia/",
+      "author": "Florian BURNEL",
+      "time_published": "Mon, 07 Dec 2026 10:20:00 +0000",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "IA",
+        "Vulnérabilité"
+      ],
+      "authors": [
+        "Florian BURNEL"
+      ],
+      "summary": "<p>ArtexPot, le honeypot de NebuSec, retourne ARTEX contre les pirates : l'agent IA s'est fait piéger 33 fois sur 36. Voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/artexpot-honeypot-artex-agents-ia/\">ARTEX : le honeypot ArtexPot pirate les agents IA qui l’attaquent !</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+    },
+    {
+      "title": "UniFi Protect : Keystone, le projet open source qui remplace l’AI Key d’Ubiquiti à 799 dollars",
+      "link": "https://www.it-connect.fr/keystone-unifi-protect-ai-key-open-source/",
+      "author": "Florian BURNEL",
+      "time_published": "Mon, 07 Dec 2026 09:41:00 +0000",
+      "tags": [
+        "Logiciel - OS",
+        "Caméra",
+        "IA",
+        "Open Source",
+        "Vidéosurveillance"
+      ],
+      "authors": [
+        "Florian BURNEL"
+      ],
+      "summary": "<p>Keystone est un projet open source qui se fait passer pour l'AI Key d'Ubiquiti et apporte l'IA locale à UniFi Protect, le tout gratuitement.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/keystone-unifi-protect-ai-key-open-source/\">UniFi Protect : Keystone, le projet open source qui remplace l’AI Key d’Ubiquiti à 799 dollars</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+    },
+    {
+      "title": "Fortnite débarque sur Linux grâce à une version d’Easy Anti-Cheat sans pilote noyau",
+      "link": "https://www.it-connect.fr/fortnite-linux-easy-anti-cheat-v2/",
+      "author": "Florian BURNEL",
+      "time_published": "Mon, 07 Dec 2026 09:01:11 +0000",
+      "tags": [
+        "Logiciel - OS",
+        "Gaming",
+        "Linux"
+      ],
+      "authors": [
+        "Florian BURNEL"
+      ],
+      "summary": "<p>Fortnite est jouable sous Linux en bêta grâce à Easy Anti-Cheat v2 : Secure Boot, TPM 2.0 et eBPF exigés, mais pas de compatibilité Steam Deck.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/fortnite-linux-easy-anti-cheat-v2/\">Fortnite débarque sur Linux grâce à une version d’Easy Anti-Cheat sans pilote noyau</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+    },
+    {
+      "title": "OpenSSH abandonne Ed25519 par défaut : ssh-keygen va générer des clés ECDSA P-384",
+      "link": "https://www.it-connect.fr/openssh-ssh-keygen-ed25519-ecdsa-p384/",
+      "author": "Florian BURNEL",
+      "time_published": "Mon, 07 Dec 2026 08:37:44 +0000",
+      "tags": [
+        "Actu Cybersécurité",
+        "Chiffrement",
+        "Cryptographie",
+        "Cybersécurité",
+        "SSH"
+      ],
+      "authors": [
+        "Florian BURNEL"
+      ],
+      "summary": "<p>OpenSSH va remplacer Ed25519 par ECDSA P-384 comme type de clé par défaut de ssh-keygen, au lendemain de l'alerte de la NSA. Voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/openssh-ssh-keygen-ed25519-ecdsa-p384/\">OpenSSH abandonne Ed25519 par défaut : ssh-keygen va générer des clés ECDSA P-384</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+    },
+    {
+      "title": "Après l’alerte de la NSA, Let’s Encrypt veut proposer des certificats post-quantiques dès février 2027",
+      "link": "https://www.it-connect.fr/lets-encrypt-certificats-post-quantiques-mtc/",
+      "author": "Florian BURNEL",
+      "time_published": "Mon, 07 Dec 2026 07:40:30 +0000",
+      "tags": [
+        "Web",
+        "Chiffrement",
+        "Cryptographie",
+        "HTTPS",
+        "Let's Encrypt"
+      ],
+      "authors": [
+        "Florian BURNEL"
+      ],
+      "summary": "<p>Let's Encrypt accélère sur le post-quantique : des certificats Merkle Tree (MTC) visés dès février 2027 et des clés RSA et ECDSA plus longues recommandées.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/lets-encrypt-certificats-post-quantiques-mtc/\">Après l’alerte de la NSA, Let’s Encrypt veut proposer des certificats post-quantiques dès février 2027</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+    },
+    {
+      "title": "Explorateur de fichiers lent sous Windows 11 : Microsoft met en cause des vérifications réseau et OneDrive",
+      "link": "https://www.it-connect.fr/windows-11-explorateur-fichiers-lent-explication-microsoft/",
+      "author": "Florian BURNEL",
+      "time_published": "Sat, 05 Dec 2026 07:00:00 +0000",
+      "tags": [
+        "Logiciel - OS",
+        "Microsoft",
+        "Windows 11"
+      ],
+      "authors": [
+        "Florian BURNEL"
+      ],
+      "summary": "<p>Microsoft explique pourquoi l'Explorateur de fichiers de Windows 11 se fige et dit avoir éliminé environ 80 % des causes de blocage. Voici l'essentiel à savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/windows-11-explorateur-fichiers-lent-explication-microsoft/\">Explorateur de fichiers lent sous Windows 11 : Microsoft met en cause des vérifications réseau et OneDrive</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+    },
+    {
+      "title": "Certificats TLS : Chrome ne fera plus confiance aux autorités de certification en P-256 dès le 15 mars 2027",
+      "link": "https://www.it-connect.fr/chrome-certificats-tls-autorites-certification-p-256/",
+      "author": "Florian BURNEL",
+      "time_published": "Fri, 04 Dec 2026 15:04:38 +0000",
+      "tags": [
+        "Actu Cybersécurité",
+        "Chiffrement",
+        "Chrome",
+        "Cybersécurité",
+        "Web"
+      ],
+      "authors": [
+        "Florian BURNEL"
+      ],
+      "summary": "<p>Dès le 15 mars 2027, Chrome ne fera plus confiance aux certificats TLS émis par une autorité de certification en P-256. Voici comment vérifier vos sites.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/chrome-certificats-tls-autorites-certification-p-256/\">Certificats TLS : Chrome ne fera plus confiance aux autorités de certification en P-256 dès le 15 mars 2027</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+    },
+    {
+      "title": "Arke : l’alternative open source à l’Explorateur de Windows",
+      "link": "https://www.it-connect.fr/arke-alternative-explorateur-fichiers-windows/",
+      "author": "Florian BURNEL",
+      "time_published": "Fri, 04 Dec 2026 15:00:00 +0000",
+      "tags": [
+        "Astuces & logiciels",
+        "Open Source",
+        "Windows"
+      ],
+      "authors": [
+        "Florian BURNEL"
+      ],
+      "summary": "<p>Arke, explorateur de fichiers gratuit et open source pour Windows 10 et 11, promet de ne jamais se figer. Voici les fonctionnalités qu'il propose.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/arke-alternative-explorateur-fichiers-windows/\">Arke : l’alternative open source à l’Explorateur de Windows</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+    },
+    {
+      "title": "Docker Desktop : l’hyperviseur maison Docker VMM passe en version finale sur Windows, Linux et Mac",
+      "link": "https://www.it-connect.fr/docker-vmm-hyperviseur-docker-desktop/",
+      "author": "Florian BURNEL",
+      "time_published": "Fri, 04 Dec 2026 12:34:07 +0000",
+      "tags": [
+        "Logiciel - OS",
+        "Docker",
+        "macOS",
+        "Virtualisation",
+        "Windows"
+      ],
+      "authors": [
+        "Florian BURNEL"
+      ],
+      "summary": "<p>Docker VMM, l'hyperviseur maison de Docker Desktop, passe en version finale avec la 4.101 sur Mac, Windows et Linux. Voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/docker-vmm-hyperviseur-docker-desktop/\">Docker Desktop : l’hyperviseur maison Docker VMM passe en version finale sur Windows, Linux et Mac</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+    },
+    {
+      "title": "CVE-2026-139281 : cette faille du noyau Linux vieille de 21 ans permet de contourner le pare-feu en IPv6",
+      "link": "https://www.it-connect.fr/cve-2026-139281-faille-noyau-linux-netfilter-ipv6/",
+      "author": "Florian BURNEL",
+      "time_published": "Fri, 04 Dec 2026 10:31:45 +0000",
+      "tags": [
+        "Actu Cybersécurité",
+        "Cybersécurité",
+        "Linux",
+        "Vulnérabilité"
+      ],
+      "authors": [
+        "Florian BURNEL"
+      ],
+      "summary": "<p>CVE-2026-139281 : une faille critique du noyau Linux, vieille de 21 ans, permet de contourner le pare-feu avec des paquets IPv6. Voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/cve-2026-139281-faille-noyau-linux-netfilter-ipv6/\">CVE-2026-139281 : cette faille du noyau Linux vieille de 21 ans permet de contourner le pare-feu en IPv6</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+    },
+    {
+      "title": "PeerTube 9.0 : la plateforme vidéo open source peut désormais s’appuyer sur plusieurs serveurs",
+      "link": "https://www.it-connect.fr/peertube-9-0-multi-noeuds-nouveautes/",
+      "author": "Florian BURNEL",
+      "time_published": "Fri, 04 Dec 2026 06:29:00 +0000",
+      "tags": [
+        "Logiciel - OS",
+        "Logiciel",
+        "Mise à jour",
+        "Open Source"
+      ],
+      "authors": [
+        "Florian BURNEL"
+      ],
+      "summary": "<p>PeerTube 9.0 est disponible : la plateforme vidéo libre de Framasoft peut désormais répartir une partie de sa charge sur plusieurs nœuds.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/peertube-9-0-multi-noeuds-nouveautes/\">PeerTube 9.0 : la plateforme vidéo open source peut désormais s’appuyer sur plusieurs serveurs</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+    }
+  ]
+}
