@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio — Veille Techno</title>
+  <link href="https://fonts.googleapis.com/css2?family=VT323&family=Press+Start+2P&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<header>
+  <p class="site-titre">// PORTFOLIO.EXE //</p>
+  <p class="site-sous-titre" id="sous-titre">▶ … ◀</p>
+  <nav>
+    <a class="btn-nav"        href="index.html">👤 Qui suis-je</a>
+    <a class="btn-nav"        href="cv.html">📄 Mon CV</a>
+    <a class="btn-nav"        href="portfolio.html">🗂️ Portfolio</a>
+    <a class="btn-nav actif"  href="veille.html">📡 Veille Techno</a>
+  </nav>
+</header>
+
+<div class="fenetre">
+  <div class="fenetre-barre">
+    <span>📡</span>
+    <span class="fenetre-barre-texte">Veille Technologique — Agrégateur RSS</span>
+    <div class="fenetre-ctrl">
+      <button class="ctrl-btn ctrl-min">_</button>
+      <button class="ctrl-btn ctrl-max">□</button>
+      <button class="ctrl-btn ctrl-x" onclick="fermerFenetre(this)">✕</button>
+    </div>
+  </div>
+
+  <div class="fenetre-corps">
+    <div class="rss-layout">
+
+      <!-- Sidebar flux -->
+      <div class="rss-sidebar">
+        <p class="rss-sidebar-titre">📂 Mes flux</p>
+
+        <div id="liste-flux">
+          <div class="flux-item actif" onclick="selectionnerFlux(this,'tous')">
+            <div class="flux-icone">★</div>
+            <span>Tous</span>
+            <span class="flux-compte" id="compte-tous">0</span>
+          </div>
+        </div>
+
+        <div class="rss-ajout">
+          <input class="rss-champ" id="champ-rss" type="text" placeholder="URL flux RSS…"/>
+          <button class="rss-btn-ajout" onclick="ajouterFlux()">+</button>
+        </div>
+
+        <p class="suggestions-titre">Suggestions</p>
+        <span class="suggestion-lien" onclick="ajouterFluxRapide('Dev.to','https://dev.to/feed')">+ Dev.to</span>
+        <span class="suggestion-lien" onclick="ajouterFluxRapide('Hacker News','https://hnrss.org/frontpage')">+ Hacker News</span>
+        <span class="suggestion-lien" onclick="ajouterFluxRapide('GitHub Blog','https://github.blog/feed/')">+ GitHub Blog</span>
+        <span class="suggestion-lien" onclick="ajouterFluxRapide('CSS-Tricks','https://css-tricks.com/feed/')">+ CSS-Tricks</span>
+        <span class="suggestion-lien" onclick="ajouterFluxRapide('Smashing Mag','https://www.smashingmagazine.com/feed/')">+ Smashing Mag</span>
+      </div>
+
+      <!-- Zone articles -->
+      <div>
+        <div class="rss-filtres">
+          <button class="btn-filtre actif" onclick="filtrerArticles(this,'tous')">Tous</button>
+          <button class="btn-filtre"       onclick="filtrerArticles(this,'non-lu')">Non lus</button>
+          <button class="btn-filtre"       onclick="filtrerArticles(this,'favori')">⭐ Favoris</button>
+          <button class="btn-filtre" style="margin-left:auto;" onclick="actualiserTout()">🔄 Actualiser</button>
+        </div>
+        <div class="articles-liste" id="liste-articles">
+          <div class="rss-vide">📡 Ajoute un flux RSS pour commencer.</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Taskbar -->
+<div class="taskbar">
+  <div class="btn-demarrer"><div class="demarrer-orbe"></div>Démarrer</div>
+  <div class="tb-onglets">
+    <a class="tb-onglet"       href="index.html">👤 Qui suis-je</a>
+    <a class="tb-onglet"       href="cv.html">📄 CV</a>
+    <a class="tb-onglet"       href="portfolio.html">🗂️ Portfolio</a>
+    <a class="tb-onglet actif" href="veille.html">📡 Veille</a>
+  </div>
+  <div class="tb-horloge" id="horloge">00:00</div>
+</div>
+
+<script src="data.js"></script>
+<script src="commun.js"></script>
+<script src="veille.js"></script>
+</body>
+</html>

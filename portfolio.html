@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio — Projets & Compétences</title>
+  <link href="https://fonts.googleapis.com/css2?family=VT323&family=Press+Start+2P&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<header>
+  <p class="site-titre">// PORTFOLIO.EXE //</p>
+  <p class="site-sous-titre" id="sous-titre">▶ … ◀</p>
+  <nav>
+    <a class="btn-nav"        href="index.html">👤 Qui suis-je</a>
+    <a class="btn-nav"        href="cv.html">📄 Mon CV</a>
+    <a class="btn-nav actif"  href="portfolio.html">🗂️ Portfolio</a>
+    <a class="btn-nav"        href="veille.html">📡 Veille Techno</a>
+  </nav>
+</header>
+
+<div class="fenetre">
+  <div class="fenetre-barre">
+    <span>🗂️</span>
+    <span class="fenetre-barre-texte">Mon portfolio de compétences</span>
+    <div class="fenetre-ctrl">
+      <button class="ctrl-btn ctrl-min">_</button>
+      <button class="ctrl-btn ctrl-max">□</button>
+      <button class="ctrl-btn ctrl-x" onclick="fermerFenetre(this)">✕</button>
+    </div>
+  </div>
+
+  <div class="fenetre-corps">
+
+    <p style="font-size:12px; color:#555; margin-bottom:12px;">
+      👆 Clique sur un projet <strong>ou</strong> une compétence pour voir les liens entre eux.
+    </p>
+
+    <!-- ── Grille Projets | Compétences ── -->
+    <div class="portfolio-grille">
+
+      <!-- Colonne gauche : Projets -->
+      <div class="col-projets">
+        <div class="col-entete">📦 Visualisation par projets</div>
+        <div class="col-liste" id="liste-projets">
+          <!-- Rempli par portfolio.js -->
+        </div>
+      </div>
+
+      <!-- Colonne droite : Compétences -->
+      <div class="col-competences">
+        <div class="col-entete">⚡ Visualisation par compétences</div>
+        <div class="col-liste" id="liste-competences">
+          <!-- Rempli par portfolio.js -->
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Légende -->
+    <div class="legende">
+      <div class="legende-item">
+        <div class="legende-carré" style="background:#245edc;"></div>
+        Élément sélectionné
+      </div>
+      <div class="legende-item">
+        <div class="legende-carré" style="background:rgba(255,200,50,.5); border-color:#c07000;"></div>
+        Lié à la sélection
+      </div>
+      <div class="legende-item">
+        <div class="legende-carré" style="background:rgba(255,255,255,.35); opacity:.4;"></div>
+        Non lié
+      </div>
+    </div>
+
+    <!-- Zone de détail -->
+    <div class="detail-zone" id="detail-zone">
+      <p style="color:#888; font-style:italic;">
+        Sélectionne un projet ou une compétence pour voir ses détails ici.
+      </p>
+    </div>
+
+  </div>
+</div>
+
+<!-- Taskbar -->
+<div class="taskbar">
+  <div class="btn-demarrer"><div class="demarrer-orbe"></div>Démarrer</div>
+  <div class="tb-onglets">
+    <a class="tb-onglet"       href="index.html">👤 Qui suis-je</a>
+    <a class="tb-onglet"       href="cv.html">📄 CV</a>
+    <a class="tb-onglet actif" href="portfolio.html">🗂️ Portfolio</a>
+    <a class="tb-onglet"       href="veille.html">📡 Veille</a>
+  </div>
+  <div class="tb-horloge" id="horloge">00:00</div>
+</div>
+
+<script src="data.js"></script>
+<script src="commun.js"></script>
+<script src="portfolio.js"></script>
+</body>
+</html>

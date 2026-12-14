@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio — Qui suis-je</title>
+  <link href="https://fonts.googleapis.com/css2?family=VT323&family=Press+Start+2P&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<header>
+  <p class="site-titre">// PORTFOLIO.EXE //</p>
+  <!-- Le titre est rempli depuis data.js -->
+  <p class="site-sous-titre" id="sous-titre">▶ … ◀</p>
+  <nav>
+    <a class="btn-nav actif"  href="index.html">👤 Qui suis-je</a>
+    <a class="btn-nav"        href="cv.html">📄 Mon CV</a>
+    <a class="btn-nav"        href="portfolio.html">🗂️ Portfolio</a>
+    <a class="btn-nav"        href="veille.html">📡 Veille Techno</a>
+  </nav>
+</header>
+
+<div class="fenetre">
+  <div class="fenetre-barre">
+    <span>👤</span>
+    <span class="fenetre-barre-texte">À propos — Propriétés système</span>
+    <div class="fenetre-ctrl">
+      <button class="ctrl-btn ctrl-min">_</button>
+      <button class="ctrl-btn ctrl-max">□</button>
+      <button class="ctrl-btn ctrl-x" onclick="fermerFenetre(this)">✕</button>
+    </div>
+  </div>
+
+  <div class="fenetre-corps">
+    <div class="profil-grille">
+
+      <!-- Avatar pixel art -->
+      <div class="avatar-bloc">
+        <svg class="avatar-svg" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+          <rect x="24" y="4"  width="16" height="16" fill="#FDBCB4"/>
+          <rect x="20" y="8"  width="4"  height="8"  fill="#FDBCB4"/>
+          <rect x="40" y="8"  width="4"  height="8"  fill="#FDBCB4"/>
+          <rect x="22" y="2"  width="20" height="6"  fill="#3D2B1F"/>
+          <rect x="20" y="4"  width="4"  height="4"  fill="#3D2B1F"/>
+          <rect x="40" y="4"  width="4"  height="4"  fill="#3D2B1F"/>
+          <rect x="26" y="10" width="4"  height="4"  fill="#1A1A2E"/>
+          <rect x="34" y="10" width="4"  height="4"  fill="#1A1A2E"/>
+          <rect x="27" y="11" width="2"  height="2"  fill="#4A90D9"/>
+          <rect x="35" y="11" width="2"  height="2"  fill="#4A90D9"/>
+          <rect x="28" y="16" width="8"  height="2"  fill="#C0706A"/>
+          <rect x="20" y="20" width="24" height="18" fill="#245EDC"/>
+          <rect x="16" y="22" width="6"  height="14" fill="#245EDC"/>
+          <rect x="42" y="22" width="6"  height="14" fill="#245EDC"/>
+          <rect x="28" y="20" width="8"  height="4"  fill="#F0EDE0"/>
+          <rect x="30" y="24" width="4"  height="12" fill="#C83020"/>
+          <rect x="22" y="38" width="8"  height="16" fill="#1A1A3A"/>
+          <rect x="34" y="38" width="8"  height="16" fill="#1A1A3A"/>
+          <rect x="20" y="54" width="10" height="4"  fill="#3D2B1F"/>
+          <rect x="34" y="54" width="10" height="4"  fill="#3D2B1F"/>
+          <rect x="18" y="32" width="12" height="8"  fill="#ECE9D8"/>
+          <rect x="19" y="33" width="10" height="6"  fill="#245EDC"/>
+        </svg>
+        <span class="avatar-nom"   id="avatar-nom">…</span>
+        <span class="avatar-titre" id="avatar-titre">…</span>
+      </div>
+
+      <!-- Infos personnelles — remplies par JS depuis data.js -->
+      <div id="infos-zone"></div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Taskbar -->
+<div class="taskbar">
+  <div class="btn-demarrer"><div class="demarrer-orbe"></div>Démarrer</div>
+  <div class="tb-onglets">
+    <a class="tb-onglet actif" href="index.html">👤 Qui suis-je</a>
+    <a class="tb-onglet"       href="cv.html">📄 CV</a>
+    <a class="tb-onglet"       href="portfolio.html">🗂️ Portfolio</a>
+    <a class="tb-onglet"       href="veille.html">📡 Veille</a>
+  </div>
+  <div class="tb-horloge" id="horloge">00:00</div>
+</div>
+
+<script src="data.js"></script>
+<script src="commun.js"></script>
+<script>
+  /* Remplit la page avec les données de data.js */
+  var p = DATA.profil;
+
+  document.getElementById('sous-titre').textContent = '▶ ' + p.nom + ' ◀';
+  document.getElementById('avatar-nom').textContent   = p.nom;
+  document.getElementById('avatar-titre').textContent = p.titre;
+
+  /* Lignes d'info */
+  var lignes = [
+    ['📍 Ville',    p.ville],
+    ['📧 Email',    p.email],
+    ['🌐 GitHub',   p.github],
+    ['🔗 LinkedIn', p.linkedin],
+    ['💼 Statut',   p.statut],
+  ];
+  var html = lignes.map(function(l) {
+    return '<div class="info-ligne"><span class="info-label">' + l[0] + '</span>' + l[1] + '</div>';
+  }).join('');
+
+  html += '<h3 class="titre-section">🖊️ Bio</h3><p class="bio">' + p.bio + '</p>';
+
+  html += '<h3 class="titre-section">⚡ Technologies</h3><div class="tags">';
+  html += p.technologies.map(function(t) { return '<span class="tag">' + t + '</span>'; }).join('');
+  html += '</div>';
+
+  document.getElementById('infos-zone').innerHTML = html;
+</script>
+</body>
+</html>

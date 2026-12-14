@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio — Mon CV</title>
+  <link href="https://fonts.googleapis.com/css2?family=VT323&family=Press+Start+2P&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<header>
+  <p class="site-titre">// PORTFOLIO.EXE //</p>
+  <p class="site-sous-titre" id="sous-titre">▶ … ◀</p>
+  <nav>
+    <a class="btn-nav"        href="index.html">👤 Qui suis-je</a>
+    <a class="btn-nav actif"  href="cv.html">📄 Mon CV</a>
+    <a class="btn-nav"        href="portfolio.html">🗂️ Portfolio</a>
+    <a class="btn-nav"        href="veille.html">📡 Veille Techno</a>
+  </nav>
+</header>
+
+<div class="fenetre">
+  <div class="fenetre-barre">
+    <span>📄</span>
+    <span class="fenetre-barre-texte">Mon CV</span>
+    <div class="fenetre-ctrl">
+      <button class="ctrl-btn ctrl-min">_</button>
+      <button class="ctrl-btn ctrl-max">□</button>
+      <button class="ctrl-btn ctrl-x" onclick="fermerFenetre(this)">✕</button>
+    </div>
+  </div>
+
+  <div class="fenetre-corps" style="text-align:center; padding:48px 20px;">
+    <div style="font-size:64px; margin-bottom:16px;">📄</div>
+
+    <h3 class="titre-section" style="border:none; text-align:center; font-size:26px;">
+      Curriculum Vitae
+    </h3>
+
+    <p style="font-size:13px; color:#555; margin:12px 0 28px; line-height:1.6;">
+      Mon CV est disponible en téléchargement au format PDF.<br>
+      Clique sur le bouton ci-dessous pour l'ouvrir ou le sauvegarder.
+    </p>
+
+    <!--
+      Le lien est rempli automatiquement depuis DATA.profil.cv_pdf dans data.js.
+      Pour changer le fichier : modifie juste "cv_pdf" dans data.js.
+    -->
+    <a id="lien-pdf" href="#" download class="btn-xp"
+       style="font-size:14px; padding:10px 24px;">
+      📥 Télécharger mon CV (PDF)
+    </a>
+
+    <p style="margin-top:14px; font-size:11px; color:#888;">
+      Ou <a id="lien-pdf-tab" href="#" target="_blank"
+            style="color:#245edc; text-decoration:underline;">
+        ouvrir dans le navigateur
+      </a>
+    </p>
+  </div>
+</div>
+
+<!-- Taskbar -->
+<div class="taskbar">
+  <div class="btn-demarrer"><div class="demarrer-orbe"></div>Démarrer</div>
+  <div class="tb-onglets">
+    <a class="tb-onglet"       href="index.html">👤 Qui suis-je</a>
+    <a class="tb-onglet actif" href="cv.html">📄 CV</a>
+    <a class="tb-onglet"       href="portfolio.html">🗂️ Portfolio</a>
+    <a class="tb-onglet"       href="veille.html">📡 Veille</a>
+  </div>
+  <div class="tb-horloge" id="horloge">00:00</div>
+</div>
+
+<script src="data.js"></script>
+<script src="commun.js"></script>
+<script>
+  var p = DATA.profil;
+  document.getElementById('sous-titre').textContent    = '▶ ' + p.nom + ' ◀';
+  document.getElementById('lien-pdf').href             = p.cv_pdf;
+  document.getElementById('lien-pdf-tab').href         = p.cv_pdf;
+</script>
+</body>
+</html>
