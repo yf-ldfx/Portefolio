@@ -2,7 +2,9 @@
 ================================================================
   veille.js — Logique de l'agrégateur RSS
 ================================================================
-*/async function getArticles() {
+*/
+let sourceSelectionnee = 'tous';
+async function getArticles() {
     try {
         const response = await fetch('./feeds_test.json');
 
@@ -43,6 +45,31 @@
         document.getElementById('liste-articles').innerHTML =
             `<p>Erreur : ${error.message}</p>`;
     }
+}
+function selectionnerFlux(element, nomSource) {
+
+    // Mémoriser la source sélectionnée
+    sourceSelectionnee = nomSource;
+
+    // Mettre à jour le bouton actif
+    document.querySelectorAll('.flux-item').forEach(flux => {
+        flux.classList.remove('actif');
+    });
+
+    element.classList.add('actif');
+
+    // Afficher ou masquer les articles selon leur source
+    document.querySelectorAll('#liste-articles > div').forEach(article => {
+
+        const source = article.querySelector('p')?.textContent.trim();
+
+        if (nomSource === 'tous' || source === nomSource) {
+            article.style.display = '';
+        } else {
+            article.style.display = 'none';
+        }
+
+    });
 }
 
 getArticles();
