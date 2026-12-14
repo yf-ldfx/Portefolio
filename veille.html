@@ -30,50 +30,55 @@
       <button class="ctrl-btn ctrl-x" onclick="fermerFenetre(this)">✕</button>
     </div>
   </div>
+<div class="fenetre-corps">
+  <div class="rss-layout">
 
-  <div class="fenetre-corps">
-    <div class="rss-layout">
-
-      <!-- Sidebar flux -->
-      <div class="rss-sidebar">
-        <p class="rss-sidebar-titre">📂 Mes flux</p>
+    <div class="rss-sidebar">
+      <p class="rss-sidebar-titre">📂 Mes flux</p>
 
       <div id="liste-flux">
         <div class="flux-item actif" data-source="tous" onclick="selectionnerFlux(this,'tous')">
-          <div class="flux-icone">★</div><span>Tous</span>
+          <div class="flux-icone">★</div><span>Tous</span><span class="flux-compte">0</span>
         </div>
         <div class="flux-item" data-source="IT-Connect" onclick="selectionnerFlux(this,'IT-Connect')">
-          <div class="flux-icone">💻</div><span>IT-Connect</span>
+          <div class="flux-icone">💻</div><span>IT-Connect</span><span class="flux-compte">0</span>
         </div>
         <div class="flux-item" data-source="Phoronix" onclick="selectionnerFlux(this,'Phoronix')">
-          <div class="flux-icone">🐧</div><span>Phoronix</span>
+          <div class="flux-icone">🐧</div><span>Phoronix</span><span class="flux-compte">0</span>
         </div>
         <div class="flux-item" data-source="LWN.net" onclick="selectionnerFlux(this,'LWN.net')">
-          <div class="flux-icone">📰</div><span>LWN.net</span>
+          <div class="flux-icone">📰</div><span>LWN.net</span><span class="flux-compte">0</span>
         </div>
         <div class="flux-item" data-source="WineHQ News" onclick="selectionnerFlux(this,'WineHQ News')">
-          <div class="flux-icone">🍷</div><span>WineHQ</span>
+          <div class="flux-icone">🍷</div><span>WineHQ</span><span class="flux-compte">0</span>
         </div>
       </div>
 
-        <div class="rss-ajout">
-          <input class="rss-champ" id="champ-rss" type="text" placeholder="URL flux RSS…"/>
-          <button class="rss-btn-ajout" onclick="ajouterFlux()">+</button>
-        </div>
-
-     
-      <!-- Zone articles -->
-      <div>
-        <div class="rss-filtres">
-          <button class="btn-filtre actif" onclick="filtrerArticles(this,'tous')">Tous</button>
-          <button class="btn-filtre"       onclick="filtrerArticles(this,'non-lu')">Non lus</button>
-          <button class="btn-filtre"       onclick="filtrerArticles(this,'favori')">⭐ Favoris</button>
-          <button class="btn-filtre" style="margin-left:auto;" onclick="actualiserTout()">🔄 Actualiser</button>
-        </div>
-        <div class="articles-liste" id="liste-articles">
-          <div class="rss-vide">📡 Ajoute un flux RSS pour commencer.</div>
-        </div>
+      <div class="rss-ajout">
+        <input class="rss-champ" id="champ-rss" type="text" placeholder="URL flux RSS…"/>
+        <button class="rss-btn-ajout" onclick="ajouterFlux()">+</button>
       </div>
+
+      <p class="suggestions-titre">Suggestions</p>
+      <span class="suggestion-lien" onclick="ajouterFluxRapide('Dev.to','https://dev.to/feed')">+ Dev.to</span>
+      <span class="suggestion-lien" onclick="ajouterFluxRapide('Hacker News','https://hnrss.org/frontpage')">+ Hacker News</span>
+      <span class="suggestion-lien" onclick="ajouterFluxRapide('GitHub Blog','https://github.blog/feed/')">+ GitHub Blog</span>
+      <span class="suggestion-lien" onclick="ajouterFluxRapide('CSS-Tricks','https://css-tricks.com/feed/')">+ CSS-Tricks</span>
+      <span class="suggestion-lien" onclick="ajouterFluxRapide('Smashing Mag','https://www.smashingmagazine.com/feed/')">+ Smashing Mag</span>
+    </div>
+
+    <div style="min-width:0">
+      <div class="rss-filtres">
+        <button class="btn-filtre actif" onclick="filtrerArticles(this,'tous')">Tous</button>
+        <button class="btn-filtre" onclick="filtrerArticles(this,'non-lu')">Non lus</button>
+        <button class="btn-filtre" onclick="filtrerArticles(this,'favori')">⭐ Favoris</button>
+        <button class="btn-filtre" style="margin-left:auto" onclick="actualiserTout()">🔄 Actualiser</button>
+      </div>
+      <div class="articles-liste" id="liste-articles"></div>
+    </div>
+
+  </div>
+</div>
 
     </div>
   </div>
