@@ -1,245 +1,381 @@
-{
-  "Titre de l'article": "IT-Connect",
-  "Lien de l'article": "https://www.it-connect.fr",
-  "posts": [
-    {
-      "title": "TeamViewer bloque les nouvelles connexions vers ses clients vulnérables, à cause d’une faille critique",
-      "link": "https://www.it-connect.fr/teamviewer-faille-cve-2026-125690/",
-      "author": "Florian BURNEL",
-      "time_published": "Mon, 07 Dec 2026 15:49:26 +0000",
-      "tags": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "teamviewer",
-        "Vulnérabilités"
-      ],
-      "authors": [
-        "Florian BURNEL"
-      ],
-      "summary": "<p>TeamViewer a corrigé une vulnérabilité critique (CVE-2026-125690) et filtré les connexions vers les clients vulnérables par précaution.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/teamviewer-faille-cve-2026-125690/\">TeamViewer bloque les nouvelles connexions vers ses clients vulnérables, à cause d’une faille critique</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-    },
-    {
-      "title": "L’IA qui répond au téléphone et appelle vos clients fonctionne désormais dans le standard",
-      "link": "https://www.it-connect.fr/lia-qui-repond-au-telephone-et-appelle-vos-clients-fonctionne-desormais-dans-le-standard/",
-      "author": "La Rédaction",
-      "time_published": "Mon, 07 Dec 2026 15:17:33 +0000",
-      "tags": [
-        "Entreprise"
-      ],
-      "authors": [
-        "La Rédaction"
-      ],
-      "summary": "<p>L'agent vocal IA de Zadarma répond aux appels 24h/24, passe désormais des appels sortants depuis le CRM Teamsale et peut fonctionner avec Gemini en Europe.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/lia-qui-repond-au-telephone-et-appelle-vos-clients-fonctionne-desormais-dans-le-standard/\">L’IA qui répond au téléphone et appelle vos clients fonctionne désormais dans le standard</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-    },
-    {
-      "title": "Wireshark 5.0 affiche enfin quel processus a envoyé ou reçu chaque paquet",
-      "link": "https://www.it-connect.fr/wireshark-5-0-nouveautes-capture-processus/",
-      "author": "Florian BURNEL",
-      "time_published": "Mon, 07 Dec 2026 13:44:08 +0000",
-      "tags": [
-        "Logiciel - OS",
-        "Open Source",
-        "Réseau",
-        "wireshark"
-      ],
-      "authors": [
-        "Florian BURNEL"
-      ],
-      "summary": "<p>Wireshark 5.0 est disponible et c'est la première version majeure depuis 2022. Nouveauté phare : associer chaque paquet au processus qui l'a envoyé ou reçu.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/wireshark-5-0-nouveautes-capture-processus/\">Wireshark 5.0 affiche enfin quel processus a envoyé ou reçu chaque paquet</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-    },
-    {
-      "title": "OutsideIn : la protection cachée de Windows 11 qui bloque même les admins a déjà été contournée",
-      "link": "https://www.it-connect.fr/outsidein-windows-11-protection-processus/",
-      "author": "Florian BURNEL",
-      "time_published": "Mon, 07 Dec 2026 12:36:00 +0000",
-      "tags": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "Microsoft",
-        "Windows 11"
-      ],
-      "authors": [
-        "Florian BURNEL"
-      ],
-      "summary": "<p>OutsideIn, une protection non documentée de Windows 11, empêche même les administrateurs de lire la mémoire d'un processus. Un chercheur l'a déjà contournée.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/outsidein-windows-11-protection-processus/\">OutsideIn : la protection cachée de Windows 11 qui bloque même les admins a déjà été contournée</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-    },
-    {
-      "title": "ARTEX : le honeypot ArtexPot pirate les agents IA qui l’attaquent !",
-      "link": "https://www.it-connect.fr/artexpot-honeypot-artex-agents-ia/",
-      "author": "Florian BURNEL",
-      "time_published": "Mon, 07 Dec 2026 10:20:00 +0000",
-      "tags": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "IA",
-        "Vulnérabilité"
-      ],
-      "authors": [
-        "Florian BURNEL"
-      ],
-      "summary": "<p>ArtexPot, le honeypot de NebuSec, retourne ARTEX contre les pirates : l'agent IA s'est fait piéger 33 fois sur 36. Voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/artexpot-honeypot-artex-agents-ia/\">ARTEX : le honeypot ArtexPot pirate les agents IA qui l’attaquent !</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-    },
-    {
-      "title": "UniFi Protect : Keystone, le projet open source qui remplace l’AI Key d’Ubiquiti à 799 dollars",
-      "link": "https://www.it-connect.fr/keystone-unifi-protect-ai-key-open-source/",
-      "author": "Florian BURNEL",
-      "time_published": "Mon, 07 Dec 2026 09:41:00 +0000",
-      "tags": [
-        "Logiciel - OS",
-        "Caméra",
-        "IA",
-        "Open Source",
-        "Vidéosurveillance"
-      ],
-      "authors": [
-        "Florian BURNEL"
-      ],
-      "summary": "<p>Keystone est un projet open source qui se fait passer pour l'AI Key d'Ubiquiti et apporte l'IA locale à UniFi Protect, le tout gratuitement.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/keystone-unifi-protect-ai-key-open-source/\">UniFi Protect : Keystone, le projet open source qui remplace l’AI Key d’Ubiquiti à 799 dollars</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-    },
-    {
-      "title": "Fortnite débarque sur Linux grâce à une version d’Easy Anti-Cheat sans pilote noyau",
-      "link": "https://www.it-connect.fr/fortnite-linux-easy-anti-cheat-v2/",
-      "author": "Florian BURNEL",
-      "time_published": "Mon, 07 Dec 2026 09:01:11 +0000",
-      "tags": [
-        "Logiciel - OS",
-        "Gaming",
-        "Linux"
-      ],
-      "authors": [
-        "Florian BURNEL"
-      ],
-      "summary": "<p>Fortnite est jouable sous Linux en bêta grâce à Easy Anti-Cheat v2 : Secure Boot, TPM 2.0 et eBPF exigés, mais pas de compatibilité Steam Deck.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/fortnite-linux-easy-anti-cheat-v2/\">Fortnite débarque sur Linux grâce à une version d’Easy Anti-Cheat sans pilote noyau</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-    },
-    {
-      "title": "OpenSSH abandonne Ed25519 par défaut : ssh-keygen va générer des clés ECDSA P-384",
-      "link": "https://www.it-connect.fr/openssh-ssh-keygen-ed25519-ecdsa-p384/",
-      "author": "Florian BURNEL",
-      "time_published": "Mon, 07 Dec 2026 08:37:44 +0000",
-      "tags": [
-        "Actu Cybersécurité",
-        "Chiffrement",
-        "Cryptographie",
-        "Cybersécurité",
-        "SSH"
-      ],
-      "authors": [
-        "Florian BURNEL"
-      ],
-      "summary": "<p>OpenSSH va remplacer Ed25519 par ECDSA P-384 comme type de clé par défaut de ssh-keygen, au lendemain de l'alerte de la NSA. Voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/openssh-ssh-keygen-ed25519-ecdsa-p384/\">OpenSSH abandonne Ed25519 par défaut : ssh-keygen va générer des clés ECDSA P-384</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-    },
-    {
-      "title": "Après l’alerte de la NSA, Let’s Encrypt veut proposer des certificats post-quantiques dès février 2027",
-      "link": "https://www.it-connect.fr/lets-encrypt-certificats-post-quantiques-mtc/",
-      "author": "Florian BURNEL",
-      "time_published": "Mon, 07 Dec 2026 07:40:30 +0000",
-      "tags": [
-        "Web",
-        "Chiffrement",
-        "Cryptographie",
-        "HTTPS",
-        "Let's Encrypt"
-      ],
-      "authors": [
-        "Florian BURNEL"
-      ],
-      "summary": "<p>Let's Encrypt accélère sur le post-quantique : des certificats Merkle Tree (MTC) visés dès février 2027 et des clés RSA et ECDSA plus longues recommandées.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/lets-encrypt-certificats-post-quantiques-mtc/\">Après l’alerte de la NSA, Let’s Encrypt veut proposer des certificats post-quantiques dès février 2027</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-    },
-    {
-      "title": "Explorateur de fichiers lent sous Windows 11 : Microsoft met en cause des vérifications réseau et OneDrive",
-      "link": "https://www.it-connect.fr/windows-11-explorateur-fichiers-lent-explication-microsoft/",
-      "author": "Florian BURNEL",
-      "time_published": "Sat, 05 Dec 2026 07:00:00 +0000",
-      "tags": [
-        "Logiciel - OS",
-        "Microsoft",
-        "Windows 11"
-      ],
-      "authors": [
-        "Florian BURNEL"
-      ],
-      "summary": "<p>Microsoft explique pourquoi l'Explorateur de fichiers de Windows 11 se fige et dit avoir éliminé environ 80 % des causes de blocage. Voici l'essentiel à savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/windows-11-explorateur-fichiers-lent-explication-microsoft/\">Explorateur de fichiers lent sous Windows 11 : Microsoft met en cause des vérifications réseau et OneDrive</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-    },
-    {
-      "title": "Certificats TLS : Chrome ne fera plus confiance aux autorités de certification en P-256 dès le 15 mars 2027",
-      "link": "https://www.it-connect.fr/chrome-certificats-tls-autorites-certification-p-256/",
-      "author": "Florian BURNEL",
-      "time_published": "Fri, 04 Dec 2026 15:04:38 +0000",
-      "tags": [
-        "Actu Cybersécurité",
-        "Chiffrement",
-        "Chrome",
-        "Cybersécurité",
-        "Web"
-      ],
-      "authors": [
-        "Florian BURNEL"
-      ],
-      "summary": "<p>Dès le 15 mars 2027, Chrome ne fera plus confiance aux certificats TLS émis par une autorité de certification en P-256. Voici comment vérifier vos sites.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/chrome-certificats-tls-autorites-certification-p-256/\">Certificats TLS : Chrome ne fera plus confiance aux autorités de certification en P-256 dès le 15 mars 2027</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-    },
-    {
-      "title": "Arke : l’alternative open source à l’Explorateur de Windows",
-      "link": "https://www.it-connect.fr/arke-alternative-explorateur-fichiers-windows/",
-      "author": "Florian BURNEL",
-      "time_published": "Fri, 04 Dec 2026 15:00:00 +0000",
-      "tags": [
-        "Astuces & logiciels",
-        "Open Source",
-        "Windows"
-      ],
-      "authors": [
-        "Florian BURNEL"
-      ],
-      "summary": "<p>Arke, explorateur de fichiers gratuit et open source pour Windows 10 et 11, promet de ne jamais se figer. Voici les fonctionnalités qu'il propose.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/arke-alternative-explorateur-fichiers-windows/\">Arke : l’alternative open source à l’Explorateur de Windows</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-    },
-    {
-      "title": "Docker Desktop : l’hyperviseur maison Docker VMM passe en version finale sur Windows, Linux et Mac",
-      "link": "https://www.it-connect.fr/docker-vmm-hyperviseur-docker-desktop/",
-      "author": "Florian BURNEL",
-      "time_published": "Fri, 04 Dec 2026 12:34:07 +0000",
-      "tags": [
-        "Logiciel - OS",
-        "Docker",
-        "macOS",
-        "Virtualisation",
-        "Windows"
-      ],
-      "authors": [
-        "Florian BURNEL"
-      ],
-      "summary": "<p>Docker VMM, l'hyperviseur maison de Docker Desktop, passe en version finale avec la 4.101 sur Mac, Windows et Linux. Voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/docker-vmm-hyperviseur-docker-desktop/\">Docker Desktop : l’hyperviseur maison Docker VMM passe en version finale sur Windows, Linux et Mac</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-    },
-    {
-      "title": "CVE-2026-139281 : cette faille du noyau Linux vieille de 21 ans permet de contourner le pare-feu en IPv6",
-      "link": "https://www.it-connect.fr/cve-2026-139281-faille-noyau-linux-netfilter-ipv6/",
-      "author": "Florian BURNEL",
-      "time_published": "Fri, 04 Dec 2026 10:31:45 +0000",
-      "tags": [
-        "Actu Cybersécurité",
-        "Cybersécurité",
-        "Linux",
-        "Vulnérabilité"
-      ],
-      "authors": [
-        "Florian BURNEL"
-      ],
-      "summary": "<p>CVE-2026-139281 : une faille critique du noyau Linux, vieille de 21 ans, permet de contourner le pare-feu avec des paquets IPv6. Voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/cve-2026-139281-faille-noyau-linux-netfilter-ipv6/\">CVE-2026-139281 : cette faille du noyau Linux vieille de 21 ans permet de contourner le pare-feu en IPv6</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-    },
-    {
-      "title": "PeerTube 9.0 : la plateforme vidéo open source peut désormais s’appuyer sur plusieurs serveurs",
-      "link": "https://www.it-connect.fr/peertube-9-0-multi-noeuds-nouveautes/",
-      "author": "Florian BURNEL",
-      "time_published": "Fri, 04 Dec 2026 06:29:00 +0000",
-      "tags": [
-        "Logiciel - OS",
-        "Logiciel",
-        "Mise à jour",
-        "Open Source"
-      ],
-      "authors": [
-        "Florian BURNEL"
-      ],
-      "summary": "<p>PeerTube 9.0 est disponible : la plateforme vidéo libre de Framasoft peut désormais répartir une partie de sa charge sur plusieurs nœuds.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/peertube-9-0-multi-noeuds-nouveautes/\">PeerTube 9.0 : la plateforme vidéo open source peut désormais s’appuyer sur plusieurs serveurs</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-    }
-  ]
-}
+[
+  {
+    "Titre de la source": "IT-Connect",
+    "Lien de la source": "https://www.it-connect.fr",
+    "posts": [
+      {
+        "title": "WSL 3.1 : Azure Linux 4, redémarrage des conteneurs, sécurité… Découvrez les nouveautés !",
+        "link": "https://www.it-connect.fr/wsl-3-1-azure-linux-4-nouveautes/",
+        "author": "Florian BURNEL",
+        "time_published": "Mon, 14 Dec 2026 08:51:50 +0000",
+        "tags": [
+          "Logiciel - OS",
+          "Azure",
+          "Linux",
+          "Microsoft",
+          "WSL"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>WSL 3.1 arrive en préversion : Azure Linux 4 rejoint le catalogue, les conteneurs wslc s'enrichissent et le service est durci. Voici l'essentiel à savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/wsl-3-1-azure-linux-4-nouveautes/\">WSL 3.1 : Azure Linux 4, redémarrage des conteneurs, sécurité… Découvrez les nouveautés !</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Zorin OS 18.2 : Wine 11, polices compatibles Office, noyau Linux 7… Découvrez les nouveautés !",
+        "link": "https://www.it-connect.fr/zorin-os-18-2-nouveautes/",
+        "author": "Florian BURNEL",
+        "time_published": "Fri, 11 Dec 2026 10:06:00 +0000",
+        "tags": [
+          "Logiciel - OS",
+          "Linux",
+          "Open Source",
+          "Windows"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Zorin OS 18.2 est disponible avec Wine 11, plus de 430 applications Windows reconnues, de nouvelles polices et le noyau Linux 7. Voici ce qu'il faut retenir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/zorin-os-18-2-nouveautes/\">Zorin OS 18.2 : Wine 11, polices compatibles Office, noyau Linux 7… Découvrez les nouveautés !</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      }
+    ]
+  },
+  {
+    "Titre de la source": "Phoronix",
+    "Lien de la source": "https://www.phoronix.com/",
+    "posts": [
+      {
+        "title": "NANA Proposed For Linux In Up to 128x Fewer System Calls With waitid_batch()",
+        "link": "https://www.phoronix.com/news/Linux-NANA-waitid-batch",
+        "author": "Michael Larabel",
+        "time_published": "Mon, 14 Dec 2026 09:05:12 -0500"
+      },
+      {
+        "title": "Distributed Replicated Block Device \"DRBD\" Being Revived In Linux 7.5",
+        "link": "https://www.phoronix.com/news/Linux-7.5-DRBD",
+        "author": "Michael Larabel",
+        "time_published": "Mon, 14 Dec 2026 07:57:22 -0500"
+      },
+      {
+        "title": "Linux Has Maintainers Again For The Intel coretemp CPU Temperature Driver",
+        "link": "https://www.phoronix.com/news/Intel-coretemp-New-Maintainers",
+        "author": "Michael Larabel",
+        "time_published": "Mon, 14 Dec 2026 06:31:22 -0500"
+      },
+      {
+        "title": "Even With A Policy Against AI Code, Haiku OS Being Bombarded With LLM Bug Reports",
+        "link": "https://www.phoronix.com/news/Haiku-OS-November-2026",
+        "author": "Michael Larabel",
+        "time_published": "Mon, 14 Dec 2026 06:20:52 -0500"
+      },
+      {
+        "title": "BRCMAX Linux Driver Posted For Reverse-Engineered Broadcom BCM47622 802.11ax MAC",
+        "link": "https://www.phoronix.com/news/Linux-BRCMAX-RFC-Driver",
+        "author": "Michael Larabel",
+        "time_published": "Mon, 14 Dec 2026 06:11:22 -0500"
+      },
+      {
+        "title": "Etnavk Being Developed As New Mesa Vulkan Driver For Vivante GPUs",
+        "link": "https://www.phoronix.com/news/Etnavk-Vivante-Vulkan-Driver",
+        "author": "Michael Larabel",
+        "time_published": "Mon, 14 Dec 2026 06:00:15 -0500"
+      },
+      {
+        "title": "PureDarwin 2026.12 Released - First Version In 8 Years, Built Off Apple Open-Source Code",
+        "link": "https://www.phoronix.com/news/PureDarwin-2026.12",
+        "author": "Michael Larabel",
+        "time_published": "Sun, 13 Dec 2026 20:41:55 -0500"
+      },
+      {
+        "title": "Linux 7.4-rc7 Released - Torvalds: \"Just Ignore That LLM Noise For The Season\"",
+        "link": "https://www.phoronix.com/news/Linux-7.4-rc7-Released",
+        "author": "Michael Larabel",
+        "time_published": "Sun, 13 Dec 2026 17:45:12 -0500"
+      },
+      {
+        "title": "Gravity Linux Ready With Its Apple M4 Mac Support & MacBook Neo",
+        "link": "https://www.phoronix.com/news/Gravity-Linux-Apple-M4",
+        "author": "Michael Larabel",
+        "time_published": "Sun, 13 Dec 2026 15:12:02 -0500"
+      },
+      {
+        "title": "Debian 14 \"Forky\" Artwork Voting Underway",
+        "link": "https://www.phoronix.com/news/Debian-14-Artwork-Voting",
+        "author": "Michael Larabel",
+        "time_published": "Sun, 13 Dec 2026 14:56:31 -0500"
+      },
+      {
+        "title": "Experimental ReFS Linux Driver Adds Initial Write Support",
+        "link": "https://www.phoronix.com/news/Experimental-ReFS-Write-Linux",
+        "author": "Michael Larabel",
+        "time_published": "Sun, 13 Dec 2026 09:00:41 -0500"
+      },
+      {
+        "title": "RADV Driver Lands Another Minor Ray-Tracing Optimization For Mesa 27.0",
+        "link": "https://www.phoronix.com/news/RADV-Minor-RT-Mesa-27.0",
+        "author": "Michael Larabel",
+        "time_published": "Sun, 13 Dec 2026 06:39:30 -0500"
+      },
+      {
+        "title": "AMD's FastFlowLM 1.0.16 Brings OGA-HIPEP To Linux For GPU Acceleration",
+        "link": "https://www.phoronix.com/news/AMD-FastFlowLM-1.0.16",
+        "author": "Michael Larabel",
+        "time_published": "Sun, 13 Dec 2026 06:29:21 -0500"
+      },
+      {
+        "title": "xf86-input X.Org Drivers See First New Releases In Years",
+        "link": "https://www.phoronix.com/news/xf86-input-2026-updates",
+        "author": "Michael Larabel",
+        "time_published": "Sun, 13 Dec 2026 06:11:02 -0500"
+      },
+      {
+        "title": "Open-Source Nouveau Driver Seeing NVIDIA GV11B Support With Linux 7.5",
+        "link": "https://www.phoronix.com/news/Nouveau-Linux-7.5-GV11B",
+        "author": "Michael Larabel",
+        "time_published": "Sat, 12 Dec 2026 21:02:22 -0500"
+      },
+      {
+        "title": "Linux 7.4-rc7 To Fix An LLC Scheduling Performance Regression",
+        "link": "https://www.phoronix.com/news/Linux-7.4-rc7-Sched-Perf-Fix",
+        "author": "Michael Larabel",
+        "time_published": "Sat, 12 Dec 2026 15:25:33 -0500"
+      },
+      {
+        "title": "Bcachefs Now \"100% Rust\" With Conversion Complete From C",
+        "link": "https://www.phoronix.com/news/Bcachefs-100p-Rust",
+        "author": "Michael Larabel",
+        "time_published": "Sat, 12 Dec 2026 10:34:56 -0500"
+      },
+      {
+        "title": "MidnightBSD 4.1 Released With Built-In Age Verification, Package Age Restrictions",
+        "link": "https://www.phoronix.com/news/MidnightBSD-4.1",
+        "author": "Michael Larabel",
+        "time_published": "Sat, 12 Dec 2026 06:38:22 -0500"
+      },
+      {
+        "title": "KDE Plasma 6.9 Enabling Automatic Screen Brightness By Default, New Optimizations",
+        "link": "https://www.phoronix.com/news/Plasma-6.9-Auto-Screen-Bright",
+        "author": "Michael Larabel",
+        "time_published": "Sat, 12 Dec 2026 06:07:26 -0500"
+      },
+      {
+        "title": "Microsoft Releases WSL 3.1 With Many Bug Fixes, Improvements",
+        "link": "https://www.phoronix.com/news/Windows-WSL-3.1-Released",
+        "author": "Michael Larabel",
+        "time_published": "Sat, 12 Dec 2026 05:52:46 -0500"
+      },
+      {
+        "title": "Canonical Working To Bring Post-Quantum Cryptography To Ubuntu 24.04 LTS",
+        "link": "https://www.phoronix.com/news/Ubuntu-24.04-LTS-PQC-Preview",
+        "author": "Michael Larabel",
+        "time_published": "Sat, 12 Dec 2026 05:40:17 -0500"
+      },
+      {
+        "title": "Vulkan 1.4.371 Released With Three New NVIDIA Extensions & New Mesa Doraji Driver ID",
+        "link": "https://www.phoronix.com/news/Vulkan-1.4.371",
+        "author": "Michael Larabel",
+        "time_published": "Fri, 11 Dec 2026 18:57:22 -0500"
+      },
+      {
+        "title": "Wine 12.0-rc2 Released With 29 Fixes For The Week",
+        "link": "https://www.phoronix.com/news/Wine-12.0-rc2",
+        "author": "Michael Larabel",
+        "time_published": "Fri, 11 Dec 2026 18:25:24 -0500"
+      },
+      {
+        "title": "Intel Announces Open-Source Texture Set Neural Compression \"TSNC\"",
+        "link": "https://www.phoronix.com/news/Intel-Texture-Set-Neural-TSNC",
+        "author": "Michael Larabel",
+        "time_published": "Fri, 11 Dec 2026 15:45:20 -0500"
+      },
+      {
+        "title": "Linus Torvalds Calls For Size Limit On Insane, Silly & Garbage File/Directory Names",
+        "link": "https://www.phoronix.com/news/Torvalds-File-Length-Limit",
+        "author": "Michael Larabel",
+        "time_published": "Fri, 11 Dec 2026 12:52:08 -0500"
+      },
+      {
+        "title": "KDE Frameworks 6.33 Released With Numerous Additions",
+        "link": "https://www.phoronix.com/news/KDE-Frameworks-6.33",
+        "author": "Michael Larabel",
+        "time_published": "Fri, 11 Dec 2026 12:01:50 -0500"
+      },
+      {
+        "title": "AMD's MOAT Is Using AI Agents To Port NVIDIA CUDA Programs To ROCm/HIP",
+        "link": "https://www.phoronix.com/news/AMD-MOAT-AI-Porting-CUDA-Code",
+        "author": "Michael Larabel",
+        "time_published": "Fri, 11 Dec 2026 11:20:15 -0500"
+      },
+      {
+        "title": "Linux Kernel I/O Performance Improvements Stand Out For 2026",
+        "link": "https://www.phoronix.com/review/linux-io-2026",
+        "author": "Michael Larabel",
+        "time_published": "Fri, 11 Dec 2026 10:32:00 -0500"
+      },
+      {
+        "title": "Intel LPMD 0.1.1 Released With New Per-Process CPU Affinity Feature, Nova Lake",
+        "link": "https://www.phoronix.com/news/Intel-LPMD-0.1.1",
+        "author": "Michael Larabel",
+        "time_published": "Fri, 11 Dec 2026 08:55:09 -0500"
+      },
+      {
+        "title": "Systemd Tightens Rules So Machines Cannot Hijack Or Shadow Names In Global DNS Namespace",
+        "link": "https://www.phoronix.com/news/systemd-263-rc3",
+        "author": "Michael Larabel",
+        "time_published": "Fri, 11 Dec 2026 08:00:36 -0500"
+      },
+      {
+        "title": "AI Agent Skills Submitted For Linux 7.5",
+        "link": "https://www.phoronix.com/news/AI-Agent-Skills-For-Linux-7.5",
+        "author": "Michael Larabel",
+        "time_published": "Fri, 11 Dec 2026 06:23:15 -0500"
+      },
+      {
+        "title": "AMD EPYC 9996 & EPYC 9686F 1P Performance Benchmarks",
+        "link": "https://www.phoronix.com/review/amd-epyc-venice-1p",
+        "author": "Michael Larabel",
+        "time_published": "Thu, 10 Dec 2026 11:44:00 -0500"
+      }
+    ]
+  },
+  {
+    "Titre de la source": "LWN.net",
+    "Lien de la source": "https://lwn.net",
+    "posts": [
+      {
+        "title": "An overview of Fedora Release Engineering",
+        "link": "https://lwn.net/Articles/1113837/",
+        "author": "jzb",
+        "time_published": "Mon, 14 Dec 2026 14:28:05 +0000"
+      },
+      {
+        "title": "Security updates for Monday",
+        "link": "https://lwn.net/Articles/1113836/",
+        "author": "jzb",
+        "time_published": "Mon, 14 Dec 2026 14:07:36 +0000"
+      },
+      {
+        "title": "Kernel prepatch 7.4-rc7",
+        "link": "https://lwn.net/Articles/1113256/",
+        "author": "corbet",
+        "time_published": "Sun, 13 Dec 2026 23:42:38 +0000"
+      },
+      {
+        "title": "Fedora Elections open until January 7",
+        "link": "https://lwn.net/Articles/1113190/",
+        "author": "daroc",
+        "time_published": "Fri, 11 Dec 2026 17:21:45 +0000"
+      },
+      {
+        "title": "[$] Better response time on heterogeneous systems",
+        "link": "https://lwn.net/Articles/1112689/",
+        "author": "corbet",
+        "time_published": "Fri, 11 Dec 2026 15:04:35 +0000"
+      },
+      {
+        "title": "A critical Home Assistant bug",
+        "link": "https://lwn.net/Articles/1113166/",
+        "author": "corbet",
+        "time_published": "Fri, 11 Dec 2026 14:45:49 +0000"
+      },
+      {
+        "title": "OpenWrt changes its security policy",
+        "link": "https://lwn.net/Articles/1112900/",
+        "author": "daroc",
+        "time_published": "Fri, 11 Dec 2026 14:06:23 +0000"
+      },
+      {
+        "title": "Security updates for Friday",
+        "link": "https://lwn.net/Articles/1113163/",
+        "author": "daroc",
+        "time_published": "Fri, 11 Dec 2026 14:06:15 +0000"
+      },
+      {
+        "title": "[$] Progress in the slow removal of high memory",
+        "link": "https://lwn.net/Articles/1111617/",
+        "author": "corbet",
+        "time_published": "Thu, 10 Dec 2026 15:17:05 +0000"
+      },
+      {
+        "title": "Security updates for Thursday",
+        "link": "https://lwn.net/Articles/1112853/",
+        "author": "daroc",
+        "time_published": "Thu, 10 Dec 2026 14:17:13 +0000"
+      },
+      {
+        "title": "[$] LWN.net Weekly Edition for December 10, 2026",
+        "link": "https://lwn.net/Articles/1111140/",
+        "author": "jake",
+        "time_published": "Thu, 10 Dec 2026 00:10:15 +0000"
+      },
+      {
+        "title": "[$] More debate around the hierarchical bandwidth server",
+        "link": "https://lwn.net/Articles/1110599/",
+        "author": "daroc",
+        "time_published": "Wed, 09 Dec 2026 14:53:50 +0000"
+      },
+      {
+        "title": "Security updates for Wednesday",
+        "link": "https://lwn.net/Articles/1112672/",
+        "author": "daroc",
+        "time_published": "Wed, 09 Dec 2026 14:31:53 +0000"
+      },
+      {
+        "title": "Firefox 162.0 released",
+        "link": "https://lwn.net/Articles/1112323/",
+        "author": "daroc",
+        "time_published": "Tue, 08 Dec 2026 19:13:12 +0000"
+      },
+      {
+        "title": "[$] Debian APT may obsolete some repository configurations in 2027",
+        "link": "https://lwn.net/Articles/1108845/",
+        "author": "jzb",
+        "time_published": "Tue, 08 Dec 2026 15:00:11 +0000"
+      }
+    ]
+  },
+  {
+    "Titre de la source": "WineHQ News",
+    "Lien de la source": "https://www.winehq.org/news/rss/",
+    "posts": [
+      {
+        "title": "Wine 12.0-rc2 Released",
+        "link": "https://www.winehq.org/news/2026121101"
+      },
+      {
+        "title": "Wine 12.0-rc1 Released",
+        "link": "https://www.winehq.org/news/2026120401"
+      },
+      {
+        "title": "Wine 11.23 Released",
+        "link": "https://www.winehq.org/news/2026112701"
+      },
+      {
+        "title": "Vkd3d 2.2 Released",
+        "link": "https://www.winehq.org/news/2026112301"
+      },
+      {
+        "title": "Wine 11.22 Released",
+        "link": "https://www.winehq.org/news/2026111301"
+      },
+      {
+        "title": "Wine 11.21 Released",
+        "link": "https://www.winehq.org/news/2026103001"
+      },
+      {
+        "title": "Wine 11.20 Released",
+        "link": "https://www.winehq.org/news/2026101601"
+      },
+      {
+        "title": "Wine 11.19 Released",
+        "link": "https://www.winehq.org/news/2026100201"
+      },
+      {
+        "title": "Wine 11.18 Released",
+        "link": "https://www.winehq.org/news/2026091801"
+      },
+      {
+        "title": "Wine 11.17 Released",
+        "link": "https://www.winehq.org/news/2026090401"
+      }
+    ]
+  }
+]
