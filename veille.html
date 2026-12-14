@@ -38,36 +38,23 @@
       <div class="rss-sidebar">
         <p class="rss-sidebar-titre">📂 Mes flux</p>
 
-        <div id="liste-flux">
-          <div class="flux-item actif" onclick="selectionnerFlux(this,'tous')">
-            
-            <div class="flux-icone">★</div>
-            <span>Tous</span>
-            <div id="liste-flux">
-        
-            <div class="flux-item" onclick="selectionnerFlux(this, 'IT-Connect')">
-                <div class="flux-icone">💻</div>
-                <span>IT-Connect</span>
-            </div>
-        
-            <div class="flux-item" onclick="selectionnerFlux(this, 'Phoronix')">
-                <div class="flux-icone">🐧</div>
-                <span>Phoronix</span>
-            </div>
-        
-            <div class="flux-item" onclick="selectionnerFlux(this, 'LWN.net')">
-                <div class="flux-icone">📰</div>
-                <span>LWN.net</span>
-            </div>
-        
-            <div class="flux-item" onclick="selectionnerFlux(this, 'WineHQ News')">
-                <div class="flux-icone">🍷</div>
-                <span>WineHQ</span>
-            </div>
-        
+      <div id="liste-flux">
+        <div class="flux-item actif" data-source="tous" onclick="selectionnerFlux(this,'tous')">
+          <div class="flux-icone">★</div><span>Tous</span>
         </div>
-          </div>
+        <div class="flux-item" data-source="IT-Connect" onclick="selectionnerFlux(this,'IT-Connect')">
+          <div class="flux-icone">💻</div><span>IT-Connect</span>
         </div>
+        <div class="flux-item" data-source="Phoronix" onclick="selectionnerFlux(this,'Phoronix')">
+          <div class="flux-icone">🐧</div><span>Phoronix</span>
+        </div>
+        <div class="flux-item" data-source="LWN.net" onclick="selectionnerFlux(this,'LWN.net')">
+          <div class="flux-icone">📰</div><span>LWN.net</span>
+        </div>
+        <div class="flux-item" data-source="WineHQ News" onclick="selectionnerFlux(this,'WineHQ News')">
+          <div class="flux-icone">🍷</div><span>WineHQ</span>
+        </div>
+      </div>
 
         <div class="rss-ajout">
           <input class="rss-champ" id="champ-rss" type="text" placeholder="URL flux RSS…"/>
