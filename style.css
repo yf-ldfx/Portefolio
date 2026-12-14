@@ -333,3 +333,18 @@ nav {
   border: 1px solid #aaa;
   flex-shrink: 0;
 }
+.veille-container {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+#liste-flux {
+    grid-column: 1;
+}
+
+.veille-contenu {
+    grid-column: 2;
+    min-width: 0;
+}
