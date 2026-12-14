@@ -40,9 +40,37 @@
 
         <div id="liste-flux">
           <div class="flux-item actif" onclick="selectionnerFlux(this,'tous')">
+            
             <div class="flux-icone">★</div>
             <span>Tous</span>
-            <span class="flux-compte" id="compte-tous">0</span>
+            <div id="liste-flux">
+
+    <div class="flux-item actif" onclick="selectionnerFlux(this, 'tous')">
+        <div class="flux-icone">★</div>
+        <span>Tous</span>
+    </div>
+
+    <div class="flux-item" onclick="selectionnerFlux(this, 'IT-Connect')">
+        <div class="flux-icone">💻</div>
+        <span>IT-Connect</span>
+    </div>
+
+    <div class="flux-item" onclick="selectionnerFlux(this, 'Phoronix')">
+        <div class="flux-icone">🐧</div>
+        <span>Phoronix</span>
+    </div>
+
+    <div class="flux-item" onclick="selectionnerFlux(this, 'LWN.net')">
+        <div class="flux-icone">📰</div>
+        <span>LWN.net</span>
+    </div>
+
+    <div class="flux-item" onclick="selectionnerFlux(this, 'WineHQ News')">
+        <div class="flux-icone">🍷</div>
+        <span>WineHQ</span>
+    </div>
+
+</div>
           </div>
         </div>
 
@@ -51,14 +79,7 @@
           <button class="rss-btn-ajout" onclick="ajouterFlux()">+</button>
         </div>
 
-        <p class="suggestions-titre">Suggestions</p>
-        <span class="suggestion-lien" onclick="ajouterFluxRapide('Dev.to','https://dev.to/feed')">+ Dev.to</span>
-        <span class="suggestion-lien" onclick="ajouterFluxRapide('Hacker News','https://hnrss.org/frontpage')">+ Hacker News</span>
-        <span class="suggestion-lien" onclick="ajouterFluxRapide('GitHub Blog','https://github.blog/feed/')">+ GitHub Blog</span>
-        <span class="suggestion-lien" onclick="ajouterFluxRapide('CSS-Tricks','https://css-tricks.com/feed/')">+ CSS-Tricks</span>
-        <span class="suggestion-lien" onclick="ajouterFluxRapide('Smashing Mag','https://www.smashingmagazine.com/feed/')">+ Smashing Mag</span>
-      </div>
-
+     
       <!-- Zone articles -->
       <div>
         <div class="rss-filtres">
