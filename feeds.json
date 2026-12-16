@@ -4,6 +4,118 @@
     "Lien de la source": "https://www.it-connect.fr",
     "posts": [
       {
+        "title": "NemesIIS Autohunt : ce ver informatique pirate tout seul les serveurs IIS non patchés",
+        "link": "https://www.it-connect.fr/nemesiis-autohunt-ver-serveurs-iis/",
+        "athor": "Florian BURNEL",
+        "time_published": "Wed, 16 Dec 2026 06:58:00 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Cybersécurité",
+          "IIS",
+          "Microsoft",
+          "Vulnérabilité"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>NemesIIS Autohunt, un ver repéré par ESET, exploite la faille CVE-2026-142748 pour pirater les serveurs IIS. La France fait partie de ses cibles prioritaires.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/nemesiis-autohunt-ver-serveurs-iis/\">NemesIIS Autohunt : ce ver informatique pirate tout seul les serveurs IIS non patchés</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Lyria 4 : Google veut faire de son IA un vrai producteur de musique",
+        "link": "https://www.it-connect.fr/lyria-4-google-ia-musique/",
+        "athor": "Florian BURNEL",
+        "time_published": "Wed, 16 Dec 2026 06:29:00 +0000",
+        "tags": [
+          "Web",
+          "Google",
+          "IA"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Lyria 4, le nouveau modèle d'IA musique de Google, compose à partir de vos enregistrements et retouche un seul passage d'un morceau. Voici les nouveautés.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/lyria-4-google-ia-musique/\">Lyria 4 : Google veut faire de son IA un vrai producteur de musique</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "ONLYOFFICE Workspace : la faille CVE-2026-142119 est exploitée pour pirater les serveurs Linux",
+        "link": "https://www.it-connect.fr/cve-2026-142119-onlyoffice-workspace-faille-exploitee/",
+        "athor": "Florian BURNEL",
+        "time_published": "Wed, 16 Dec 2026 05:53:40 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Cybersécurité",
+          "ONLYOFFICE",
+          "Vulnérabilité"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>La faille CVE-2026-142119 d'ONLYOFFICE Workspace permet d'exécuter des commandes sans authentification sous Linux. Elle est exploitée : voici comment réagir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/cve-2026-142119-onlyoffice-workspace-faille-exploitee/\">ONLYOFFICE Workspace : la faille CVE-2026-142119 est exploitée pour pirater les serveurs Linux</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Alimentation d’un PC : pourquoi le nombre de watts ne suffit pas à dimensionner",
+        "link": "https://www.it-connect.fr/alimentation-pc-watts-dimensionner/",
+        "athor": "La Rédaction",
+        "time_published": "Wed, 16 Dec 2026 05:00:00 +0000",
+        "tags": [
+          "Matériel"
+        ],
+        "authors": [
+          "La Rédaction"
+        ],
+        "summary": "<p>Pics transitoires, norme ATX 3.1, rendement 80 PLUS, protections : pourquoi le nombre de watts ne suffit pas pour choisir l'alimentation de votre PC.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/alimentation-pc-watts-dimensionner/\">Alimentation d’un PC : pourquoi le nombre de watts ne suffit pas à dimensionner</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Synology DP340 : comment sauvegarder Proxmox VE avec ActiveProtect ?",
+        "link": "https://www.it-connect.fr/synology-dp340-sauvegarde-proxmox-ve-activeprotect/",
+        "athor": "Florian BURNEL",
+        "time_published": "Tue, 15 Dec 2026 16:00:00 +0000",
+        "tags": [
+          "Proxmox VE",
+          "Tests",
+          "Proxmox",
+          "Sauvegarde",
+          "Synology"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Sauvegarde Proxmox VE avec l'appliance Synology DP340 : préparation de l'hôte, compte de service, ajout dans ActiveProtect, première sauvegarde et limites.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/synology-dp340-sauvegarde-proxmox-ve-activeprotect/\">Synology DP340 : comment sauvegarder Proxmox VE avec ActiveProtect ?</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Hotd0g : cette faille zero-day permet à une app iPhone d’accéder aux données des autres applications",
+        "link": "https://www.it-connect.fr/hotd0g-faille-zero-day-ios-iphone/",
+        "athor": "Florian BURNEL",
+        "time_published": "Tue, 15 Dec 2026 13:55:00 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Apple",
+          "Cybersécurité",
+          "iOS",
+          "Vulnérabilité"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Hotd0g, une faille zero-day d'iOS publiée sur GitHub, permet à une app de lire et modifier les données des autres sur iPhone et iPad. Voici ce que l'on sait.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/hotd0g-faille-zero-day-ios-iphone/\">Hotd0g : cette faille zero-day permet à une app iPhone d’accéder aux données des autres applications</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Microsoft Teams : Rusty Teams, le client open source qui tourne même sous Linux",
+        "link": "https://www.it-connect.fr/rusty-teams-client-teams-open-source-rust/",
+        "athor": "Florian BURNEL",
+        "time_published": "Tue, 15 Dec 2026 12:50:52 +0000",
+        "tags": [
+          "Logiciel - OS",
+          "Linux",
+          "Microsoft",
+          "Open Source",
+          "Teams"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Rusty Teams est un client Microsoft Teams open source en Rust, pour Windows, Linux et macOS, qui se passe du consentement administrateur.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/rusty-teams-client-teams-open-source-rust/\">Microsoft Teams : Rusty Teams, le client open source qui tourne même sous Linux</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
         "title": "L’opération Dystopia frappe le ransomware Akira : plus de 300 serveurs saisis et un suspect arrêté",
         "link": "https://www.it-connect.fr/akira-ransomware-operation-dystopia/",
         "athor": "Florian BURNEL",
@@ -135,121 +247,6 @@
           "Florian BURNEL"
         ],
         "summary": "<p>WSL 3.1 arrive en préversion : Azure Linux 4 rejoint le catalogue, les conteneurs wslc s'enrichissent et le service est durci. Voici l'essentiel à savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/wsl-3-1-azure-linux-4-nouveautes/\">WSL 3.1 : Azure Linux 4, redémarrage des conteneurs, sécurité… Découvrez les nouveautés !</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Home Assistant : l’accès à distance coupé suite à des failles critiques dans orjson, patchez !",
-        "link": "https://www.it-connect.fr/home-assistant-faille-orjson-mise-a-jour-2026-12-2/",
-        "athor": "Florian BURNEL",
-        "time_published": "Mon, 14 Dec 2026 08:05:03 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Cybersécurité",
-          "Smart Home",
-          "Vulnérabilité"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Home Assistant 2026.12.2 corrige des failles critiques dans orjson, et Nabu Casa coupe l'accès à distance des versions plus anciennes. Patchez maintenant.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/home-assistant-faille-orjson-mise-a-jour-2026-12-2/\">Home Assistant : l’accès à distance coupé suite à des failles critiques dans orjson, patchez !</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Cryptographie : comprendre RSA, les courbes elliptiques et le post-quantique",
-        "link": "https://www.it-connect.fr/cryptographie-rsa-courbes-elliptiques-post-quantique/",
-        "athor": "Florian BURNEL",
-        "time_published": "Fri, 11 Dec 2026 16:45:00 +0000",
-        "tags": [
-          "Cybersécurité",
-          "Pour les débutants",
-          "Chiffrement",
-          "Cryptographie"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>RSA, courbes elliptiques, post-quantique : comprenez les bases de la cryptographie et l'actualité du moment suite aux annonces de la NSA et des géants de l'IA.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/cryptographie-rsa-courbes-elliptiques-post-quantique/\">Cryptographie : comprendre RSA, les courbes elliptiques et le post-quantique</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Hiren’s BootCD PE 2.0.0 : Secure Boot, pilotes, 102 outils… Découvrez les nouveautés !",
-        "link": "https://www.it-connect.fr/hirens-bootcd-pe-2-0-0-nouveautes/",
-        "athor": "Florian BURNEL",
-        "time_published": "Fri, 11 Dec 2026 15:41:49 +0000",
-        "tags": [
-          "Logiciel - OS",
-          "Logiciel",
-          "UEFI",
-          "USB",
-          "Windows 11"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Hiren's BootCD PE 2.0.0 est disponible : base Windows 11 PE à jour, démarrage avec Secure Boot, plus de pilotes et des outils revus. Voici l'essentiel à savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/hirens-bootcd-pe-2-0-0-nouveautes/\">Hiren’s BootCD PE 2.0.0 : Secure Boot, pilotes, 102 outils… Découvrez les nouveautés !</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "h2oodwink : une faille critique dans HTTP/2 permet de prendre le contrôle des serveurs Apache",
-        "link": "https://www.it-connect.fr/h2oodwink-faille-apache-cve-2026-137827/",
-        "athor": "Florian BURNEL",
-        "time_published": "Fri, 11 Dec 2026 14:27:05 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Apache",
-          "Cybersécurité",
-          "Vulnérabilité"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>h2oodwink (CVE-2026-137827) : une faille critique dans le module HTTP/2 d'Apache permet d'exécuter du code à distance. Voici comment vous protéger.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/h2oodwink-faille-apache-cve-2026-137827/\">h2oodwink : une faille critique dans HTTP/2 permet de prendre le contrôle des serveurs Apache</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Zorin OS 18.2 : Wine 11, polices compatibles Office, noyau Linux 7… Découvrez les nouveautés !",
-        "link": "https://www.it-connect.fr/zorin-os-18-2-nouveautes/",
-        "athor": "Florian BURNEL",
-        "time_published": "Fri, 11 Dec 2026 10:06:00 +0000",
-        "tags": [
-          "Logiciel - OS",
-          "Linux",
-          "Open Source",
-          "Windows"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Zorin OS 18.2 est disponible avec Wine 11, plus de 430 applications Windows reconnues, de nouvelles polices et le noyau Linux 7. Voici ce qu'il faut retenir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/zorin-os-18-2-nouveautes/\">Zorin OS 18.2 : Wine 11, polices compatibles Office, noyau Linux 7… Découvrez les nouveautés !</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Tuta Drive passe en bêta publique : le stockage en ligne chiffré et post-quantique de Tuta",
-        "link": "https://www.it-connect.fr/tuta-drive-beta-publique-stockage-chiffre-post-quantique/",
-        "athor": "Florian BURNEL",
-        "time_published": "Fri, 11 Dec 2026 09:19:22 +0000",
-        "tags": [
-          "Web",
-          "Chiffrement",
-          "Cloud",
-          "Confidentialité",
-          "Cryptographie"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Tuta Drive, le stockage chiffré de bout en bout de Tuta, passe en bêta publique avec un protocole conçu pour protéger les données des ordinateurs quantiques.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/tuta-drive-beta-publique-stockage-chiffre-post-quantique/\">Tuta Drive passe en bêta publique : le stockage en ligne chiffré et post-quantique de Tuta</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Anthropic interdit d’utiliser Claude pour développer de nouvelles attaques contre le chiffrement",
-        "link": "https://www.it-connect.fr/anthropic-claude-interdit-attaques-chiffrement/",
-        "athor": "Florian BURNEL",
-        "time_published": "Fri, 11 Dec 2026 08:31:00 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Chiffrement",
-          "Cryptographie",
-          "Cybersécurité",
-          "IA"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Anthropic interdit d'utiliser Claude pour développer de nouvelles attaques contre la cryptographie. Ce qui est bloqué, ce qui reste permis : voici la réponse.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/anthropic-claude-interdit-attaques-chiffrement/\">Anthropic interdit d’utiliser Claude pour développer de nouvelles attaques contre le chiffrement</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
       }
     ]
   },
@@ -257,6 +254,66 @@
     "Titre de la source": "Phoronix",
     "Lien de la source": "https://www.phoronix.com/",
     "posts": [
+      {
+        "title": "Fedora 46 Looks To Default To DRM_Log In Place Of FBDEV Emulation For Boot Messages",
+        "link": "https://www.phoronix.com/news/Fedora-46-DRM-Log",
+        "athor": "Michael Larabel",
+        "time_published": "Tue, 15 Dec 2026 20:32:42 -0500"
+      },
+      {
+        "title": "FreeBSD Receiving $450k+ USD For Work On AI-Assisted Vulnerability Discovery",
+        "link": "https://www.phoronix.com/news/FreeBSD-450k-AI-Bug-Hunting",
+        "athor": "Michael Larabel",
+        "time_published": "Tue, 15 Dec 2026 16:11:31 -0500"
+      },
+      {
+        "title": "chipStar 1.4 Brings Experimental Vulkan Back-End For Running AMD HIP Programs",
+        "link": "https://www.phoronix.com/news/chipStar-1.4",
+        "athor": "Michael Larabel",
+        "time_published": "Tue, 15 Dec 2026 13:50:26 -0500"
+      },
+      {
+        "title": "Linux 5.10 LTS To Linux 7.4 Kernel Benchmarks: 24% Geo Mean Improvement At 83% The CPU Power",
+        "link": "https://www.phoronix.com/review/linux-510-linux-74",
+        "athor": "Michael Larabel",
+        "time_published": "Tue, 15 Dec 2026 12:00:00 -0500"
+      },
+      {
+        "title": "Nouveau Patches Aim To Avoid Unnecessarily Waking NVIDIA Laptop GPUs So Often",
+        "link": "https://www.phoronix.com/news/Nouveau-Reduce-Multi-GPU-Wake",
+        "athor": "Michael Larabel",
+        "time_published": "Tue, 15 Dec 2026 09:58:35 -0500"
+      },
+      {
+        "title": "RADV Sees A Nice Performance Boost For VirtIO Usage With Few Lines Of Code",
+        "link": "https://www.phoronix.com/news/RADV-VirtIO-More-2026-Perf",
+        "athor": "Michael Larabel",
+        "time_published": "Tue, 15 Dec 2026 09:38:00 -0500"
+      },
+      {
+        "title": "AMD Moves Their In-House Open-Source OS To Running On Linux 7.3, Other Improvements",
+        "link": "https://www.phoronix.com/news/Ryzen-AI-Dev-Platform-Linux-7.3",
+        "athor": "Michael Larabel",
+        "time_published": "Tue, 15 Dec 2026 06:21:51 -0500"
+      },
+      {
+        "title": "Debian 14 Aims To Release Sooner, Sets Initial Freeze Dates",
+        "link": "https://www.phoronix.com/news/Debian-14-Freeze-Dates",
+        "athor": "Michael Larabel",
+        "time_published": "Tue, 15 Dec 2026 05:55:17 -0500"
+      },
+      {
+        "title": "Go Lays Out New Guidelines For AI/LLM-Based Contributions",
+        "link": "https://www.phoronix.com/news/Go-Guidelines-For-Ai-LLMs",
+        "athor": "Michael Larabel",
+        "time_published": "Tue, 15 Dec 2026 05:45:53 -0500"
+      },
+      {
+        "title": "Libinput 1.33 Released With Click Lock Feature, Left-Right-None Tap",
+        "link": "https://www.phoronix.com/news/libinput-1.33",
+        "athor": "Michael Larabel",
+        "time_published": "Tue, 15 Dec 2026 05:38:00 -0500"
+      },
       {
         "title": "The Apparent End Of The Road For Oracle VirtualBox",
         "link": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
@@ -388,66 +445,6 @@
         "link": "https://www.phoronix.com/news/MidnightBSD-4.1",
         "athor": "Michael Larabel",
         "time_published": "Sat, 12 Dec 2026 06:38:22 -0500"
-      },
-      {
-        "title": "KDE Plasma 6.9 Enabling Automatic Screen Brightness By Default, New Optimizations",
-        "link": "https://www.phoronix.com/news/Plasma-6.9-Auto-Screen-Bright",
-        "athor": "Michael Larabel",
-        "time_published": "Sat, 12 Dec 2026 06:07:26 -0500"
-      },
-      {
-        "title": "Microsoft Releases WSL 3.1 With Many Bug Fixes, Improvements",
-        "link": "https://www.phoronix.com/news/Windows-WSL-3.1-Released",
-        "athor": "Michael Larabel",
-        "time_published": "Sat, 12 Dec 2026 05:52:46 -0500"
-      },
-      {
-        "title": "Canonical Working To Bring Post-Quantum Cryptography To Ubuntu 24.04 LTS",
-        "link": "https://www.phoronix.com/news/Ubuntu-24.04-LTS-PQC-Preview",
-        "athor": "Michael Larabel",
-        "time_published": "Sat, 12 Dec 2026 05:40:17 -0500"
-      },
-      {
-        "title": "Vulkan 1.4.371 Released With Three New NVIDIA Extensions & New Mesa Doraji Driver ID",
-        "link": "https://www.phoronix.com/news/Vulkan-1.4.371",
-        "athor": "Michael Larabel",
-        "time_published": "Fri, 11 Dec 2026 18:57:22 -0500"
-      },
-      {
-        "title": "Wine 12.0-rc2 Released With 29 Fixes For The Week",
-        "link": "https://www.phoronix.com/news/Wine-12.0-rc2",
-        "athor": "Michael Larabel",
-        "time_published": "Fri, 11 Dec 2026 18:25:24 -0500"
-      },
-      {
-        "title": "Intel Announces Open-Source Texture Set Neural Compression \"TSNC\"",
-        "link": "https://www.phoronix.com/news/Intel-Texture-Set-Neural-TSNC",
-        "athor": "Michael Larabel",
-        "time_published": "Fri, 11 Dec 2026 15:45:20 -0500"
-      },
-      {
-        "title": "Linus Torvalds Calls For Size Limit On Insane, Silly & Garbage File/Directory Names",
-        "link": "https://www.phoronix.com/news/Torvalds-File-Length-Limit",
-        "athor": "Michael Larabel",
-        "time_published": "Fri, 11 Dec 2026 12:52:08 -0500"
-      },
-      {
-        "title": "KDE Frameworks 6.33 Released With Numerous Additions",
-        "link": "https://www.phoronix.com/news/KDE-Frameworks-6.33",
-        "athor": "Michael Larabel",
-        "time_published": "Fri, 11 Dec 2026 12:01:50 -0500"
-      },
-      {
-        "title": "AMD's MOAT Is Using AI Agents To Port NVIDIA CUDA Programs To ROCm/HIP",
-        "link": "https://www.phoronix.com/news/AMD-MOAT-AI-Porting-CUDA-Code",
-        "athor": "Michael Larabel",
-        "time_published": "Fri, 11 Dec 2026 11:20:15 -0500"
-      },
-      {
-        "title": "Linux Kernel I/O Performance Improvements Stand Out For 2026",
-        "link": "https://www.phoronix.com/review/linux-io-2026",
-        "athor": "Michael Larabel",
-        "time_published": "Fri, 11 Dec 2026 10:32:00 -0500"
       }
     ]
   },
@@ -455,6 +452,30 @@
     "Titre de la source": "LWN.net",
     "Lien de la source": "https://lwn.net",
     "posts": [
+      {
+        "title": "Kdenlive 26.12 released",
+        "link": "https://lwn.net/Articles/1114207/",
+        "athor": "jzb",
+        "time_published": "Tue, 15 Dec 2026 19:11:27 +0000"
+      },
+      {
+        "title": "Local privilege escalation via AccountsService and shadow-utils",
+        "link": "https://lwn.net/Articles/1114185/",
+        "athor": "jzb",
+        "time_published": "Tue, 15 Dec 2026 14:56:23 +0000"
+      },
+      {
+        "title": "[$] Cancellation support in BPF",
+        "link": "https://lwn.net/Articles/1112695/",
+        "athor": "daroc",
+        "time_published": "Tue, 15 Dec 2026 14:50:44 +0000"
+      },
+      {
+        "title": "Security updates for Tuesday",
+        "link": "https://lwn.net/Articles/1114183/",
+        "athor": "jzb",
+        "time_published": "Tue, 15 Dec 2026 14:18:49 +0000"
+      },
       {
         "title": "[$] openSUSE governance referendum 2026",
         "link": "https://lwn.net/Articles/1112708/",
@@ -520,30 +541,6 @@
         "link": "https://lwn.net/Articles/1111617/",
         "athor": "corbet",
         "time_published": "Thu, 10 Dec 2026 15:17:05 +0000"
-      },
-      {
-        "title": "Security updates for Thursday",
-        "link": "https://lwn.net/Articles/1112853/",
-        "athor": "daroc",
-        "time_published": "Thu, 10 Dec 2026 14:17:13 +0000"
-      },
-      {
-        "title": "[$] LWN.net Weekly Edition for December 10, 2026",
-        "link": "https://lwn.net/Articles/1111140/",
-        "athor": "jake",
-        "time_published": "Thu, 10 Dec 2026 00:10:15 +0000"
-      },
-      {
-        "title": "[$] More debate around the hierarchical bandwidth server",
-        "link": "https://lwn.net/Articles/1110599/",
-        "athor": "daroc",
-        "time_published": "Wed, 09 Dec 2026 14:53:50 +0000"
-      },
-      {
-        "title": "Security updates for Wednesday",
-        "link": "https://lwn.net/Articles/1112672/",
-        "athor": "daroc",
-        "time_published": "Wed, 09 Dec 2026 14:31:53 +0000"
       }
     ]
   },
