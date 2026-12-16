@@ -2,7 +2,7 @@
 Aggregateur RSS pour Portefolio 
 
 Créateur : Yoan Fleury 
-Date dernière modif : 07/12/26
+Date dernière modif : 16/12/26
 
 But : Faire un aggregateur de flux RSS qui s'actualise X temps, et accessible via un bouton sur mon portefolio a volonté 
 
