@@ -25,7 +25,7 @@ var DATA = {
     titre:    "Développeur",
     ville:    "Boucau, France",
     email:    "yoanfleury.ldfx@gmail.com",
-    github:   "github.com/yoanf.btssiobayonne",
+    github:   "github.com/yf-ldfx",
     linkedin: "linkedin.com/in/moi",
     statut:   "Disponible",
     bio:      "Passionné? par le développement depuis petit.",
