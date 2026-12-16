@@ -67,9 +67,4 @@ Dans `data.js`, copie-colle un bloc dans `competences` :
 
 ---
 
-## Hébergement sur GitHub Pages
-
-1. Crée un dépôt GitHub (ex: `mon-portfolio`)
-2. Upload tous les fichiers de ce dossier
-3. Va dans **Settings → Pages → Source → main / root**
-4. Ton site sera disponible sur `https://tonpseudo.github.io/mon-portfolio/`
+Site disponible sur `https://yf-ldfx.github.io/Portefolio/`
