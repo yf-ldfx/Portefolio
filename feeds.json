@@ -4,6 +4,135 @@
     "Lien de la source": "https://www.it-connect.fr",
     "posts": [
       {
+        "title": "GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en suivant les mouvements du pouce",
+        "link": "https://www.it-connect.fr/gpt-6-3-astra-code-iphone-video/",
+        "athor": "Florian BURNEL",
+        "time_published": "Thu, 17 Dec 2026 05:58:15 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Apple",
+          "Cybersécurité",
+          "iPhone",
+          "OpenAI"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>D'après la startup Intelligence, GPT-6.3 Astra a deviné en dix essais le code d'un iPhone dans 4 vidéos sur 5, écran caché. Voici ce que l'on sait.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/gpt-6-3-astra-code-iphone-video/\">GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en suivant les mouvements du pouce</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Portable Markdown : ce nouveau format open source veut concurrencer le PDF",
+        "link": "https://www.it-connect.fr/portable-markdown-format-alternative-pdf/",
+        "athor": "Florian BURNEL",
+        "time_published": "Wed, 16 Dec 2026 17:49:00 +0000",
+        "tags": [
+          "Logiciel - OS",
+          "Développeur",
+          "Open Source"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Portable Markdown (PMD) est un format open source : un fichier texte éditable, avec ses polices et une mise en page fixe comme un PDF.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/portable-markdown-format-alternative-pdf/\">Portable Markdown : ce nouveau format open source veut concurrencer le PDF</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "VirtualBox : le développement presque à l’arrêt, Oracle a-t-il abandonné son hyperviseur ?",
+        "link": "https://www.it-connect.fr/virtualbox-oracle-developpement-ralenti/",
+        "athor": "Florian BURNEL",
+        "time_published": "Wed, 16 Dec 2026 16:57:00 +0000",
+        "tags": [
+          "Logiciel - OS",
+          "Linux",
+          "Open Source",
+          "Virtualbox",
+          "Virtualisation"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Depuis octobre 2026, un seul développeur intègre du code dans VirtualBox et deux anciens de l'équipe auraient quitté Oracle. Voici ce que l'on sait.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/virtualbox-oracle-developpement-ralenti/\">VirtualBox : le développement presque à l’arrêt, Oracle a-t-il abandonné son hyperviseur ?</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Sécurité Active Directory : 7 bonnes résolutions pour 2027 à mettre en œuvre dès maintenant",
+        "link": "https://www.it-connect.fr/securite-active-directory-resolutions-2027/",
+        "athor": "Florian BURNEL",
+        "time_published": "Wed, 16 Dec 2026 16:24:13 +0000",
+        "tags": [
+          "Sécurité & Durcissement AD",
+          "Active Directory",
+          "Cybersécurité",
+          "Mots de passe"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Audit, mots de passe compromis, retour de congés, helpdesk, onboarding : 7 actions concrètes pour sécuriser votre Active Directory avant de démarrer 2027.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/securite-active-directory-resolutions-2027/\">Sécurité Active Directory : 7 bonnes résolutions pour 2027 à mettre en œuvre dès maintenant</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Bon plan Noël 2026 : jusqu’à 60 € de remise sur les serrures connectées WELOCK",
+        "link": "https://www.it-connect.fr/bon-plan-welock-noel-nouvel-an-2026/",
+        "athor": "La Rédaction",
+        "time_published": "Wed, 16 Dec 2026 16:00:00 +0000",
+        "tags": [
+          "Bons Plans",
+          "Bon plan",
+          "Smart Home",
+          "WeLock"
+        ],
+        "authors": [
+          "La Rédaction"
+        ],
+        "summary": "<p>Pour les fêtes, WELOCK propose jusqu'à 60 € de remise sur trois serrures connectées : U81, ToucA51 Pro et PCB41 Plus. Codes promo, prix et conseils de choix.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/bon-plan-welock-noel-nouvel-an-2026/\">Bon plan Noël 2026 : jusqu’à 60 € de remise sur les serrures connectées WELOCK</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Sysmon : Microsoft réécrit son outil de journalisation en Rust avec l’aide de l’IA",
+        "link": "https://www.it-connect.fr/sysmon-15-3-rust-sysinternals/",
+        "athor": "Florian BURNEL",
+        "time_published": "Wed, 16 Dec 2026 15:17:26 +0000",
+        "tags": [
+          "Logiciel - OS",
+          "Cybersécurité",
+          "Microsoft",
+          "Windows 11"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Sysmon 15.3 repose sur une nouvelle implémentation en Rust, réalisée en grande partie avec l'IA agentique. D'autres outils Sysinternals suivront.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/sysmon-15-3-rust-sysinternals/\">Sysmon : Microsoft réécrit son outil de journalisation en Rust avec l’aide de l’IA</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations",
+        "link": "https://www.it-connect.fr/nis-2-loi-resilience-adoptee/",
+        "athor": "Florian BURNEL",
+        "time_published": "Wed, 16 Dec 2026 11:12:00 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "anssi",
+          "Chiffrement",
+          "Cybersécurité"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Le Parlement a définitivement adopté la loi Résilience, qui transpose NIS 2 avec plus de deux ans de retard. Qui est concerné et que faire ? Voici l'essentiel.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/nis-2-loi-resilience-adoptee/\">NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Le top du mini-PC chez VZMORE : les offres de Noël jusqu’à -27 % sur l’iX9 Max et l’AX9 Max",
+        "link": "https://www.it-connect.fr/bon-plan-vzmore-ix9-max-ax9-max-noel-2026/",
+        "athor": "La Rédaction",
+        "time_published": "Wed, 16 Dec 2026 10:35:02 +0000",
+        "tags": [
+          "Bons Plans",
+          "Bon plan",
+          "mini PC",
+          "VZMORE"
+        ],
+        "authors": [
+          "La Rédaction"
+        ],
+        "summary": "<p>Pour Noël, le mini PC VZMORE iX9 Max passe à 839,16 € au lieu de 1 149 € (-27 %) et l'AX9 Max descend à 1 310 €. Voici les codes promo à utiliser sur Amazon.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/bon-plan-vzmore-ix9-max-ax9-max-noel-2026/\">Le top du mini-PC chez VZMORE : les offres de Noël jusqu’à -27 % sur l’iX9 Max et l’AX9 Max</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
         "title": "NemesIIS Autohunt : ce ver informatique pirate tout seul les serveurs IIS non patchés",
         "link": "https://www.it-connect.fr/nemesiis-autohunt-ver-serveurs-iis/",
         "athor": "Florian BURNEL",
@@ -114,139 +243,6 @@
           "Florian BURNEL"
         ],
         "summary": "<p>Rusty Teams est un client Microsoft Teams open source en Rust, pour Windows, Linux et macOS, qui se passe du consentement administrateur.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/rusty-teams-client-teams-open-source-rust/\">Microsoft Teams : Rusty Teams, le client open source qui tourne même sous Linux</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "L’opération Dystopia frappe le ransomware Akira : plus de 300 serveurs saisis et un suspect arrêté",
-        "link": "https://www.it-connect.fr/akira-ransomware-operation-dystopia/",
-        "athor": "Florian BURNEL",
-        "time_published": "Tue, 15 Dec 2026 06:49:00 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Cyberattaque",
-          "Cybersécurité",
-          "Ransomware"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Le 9 décembre 2026, l'opération Dystopia a visé le ransomware Akira : un suspect arrêté en Roumanie et plus de 300 serveurs saisis. Voici l'essentiel à retenir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/akira-ransomware-operation-dystopia/\">L’opération Dystopia frappe le ransomware Akira : plus de 300 serveurs saisis et un suspect arrêté</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Faille Vite (CVE-2026-140097) : une porte dérobée cible les accès Claude Code et Codex",
-        "link": "https://www.it-connect.fr/faille-vite-cve-2026-140097-porte-derobee-claude-code/",
-        "athor": "Florian BURNEL",
-        "time_published": "Tue, 15 Dec 2026 06:00:48 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Claude",
-          "Cybersécurité",
-          "Développeur",
-          "Vulnérabilité"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Une faille critique de Vite (CVE-2026-140097) sert à cacher une porte dérobée qui vole les accès à Claude Code, Codex et Antigravity. Voici ce que l'on sait.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/faille-vite-cve-2026-140097-porte-derobee-claude-code/\">Faille Vite (CVE-2026-140097) : une porte dérobée cible les accès Claude Code et Codex</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "iLovePDF victime d’une cyberattaque : les noms et adresses e-mail d’utilisateurs ont pu être volés",
-        "link": "https://www.it-connect.fr/ilovepdf-cyberattaque-noms-adresses-email/",
-        "athor": "Florian BURNEL",
-        "time_published": "Mon, 14 Dec 2026 18:13:32 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Cyberattaque",
-          "Fuite de données",
-          "PDF",
-          "Phishing"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>iLovePDF confirme une cyberattaque survenue le 3 décembre 2026 : noms, prénoms et e-mails d'utilisateurs ont pu être copiés. Voici ce que l'on sait.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/ilovepdf-cyberattaque-noms-adresses-email/\">iLovePDF victime d’une cyberattaque : les noms et adresses e-mail d’utilisateurs ont pu être volés</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "SoftSeal : une faille Microsoft 365 a permis d’envoyer des e-mails de phishing au nom de 101 marques",
-        "link": "https://www.it-connect.fr/softseal-faille-microsoft-365-phishing/",
-        "athor": "Florian BURNEL",
-        "time_published": "Mon, 14 Dec 2026 17:18:08 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Cybersécurité",
-          "E-mail",
-          "Microsoft 365",
-          "Phishing"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>SoftSeal : une faille de Microsoft 365 a permis d'usurper 101 marques dans des e-mails de phishing validés par SPF et DMARC. Voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/softseal-faille-microsoft-365-phishing/\">SoftSeal : une faille Microsoft 365 a permis d’envoyer des e-mails de phishing au nom de 101 marques</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Proxmox VE : créer un modèle Windows Server 2025 avec Sysprep et Cloudbase-Init",
-        "link": "https://www.it-connect.fr/proxmox-modele-windows-server-cloudbase-init/",
-        "athor": "Florian BURNEL",
-        "time_published": "Mon, 14 Dec 2026 17:00:00 +0000",
-        "tags": [
-          "Proxmox VE",
-          "Proxmox",
-          "Windows Server 2025"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Créez un modèle Windows Server 2025 sur Proxmox VE avec Sysprep et Cloudbase-Init, puis déployez des serveurs prêts à l'emploi et joints au domaine AD.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/proxmox-modele-windows-server-cloudbase-init/\">Proxmox VE : créer un modèle Windows Server 2025 avec Sysprep et Cloudbase-Init</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Windows Server : voici les nouveautés et changements des mises à jour de décembre 2026",
-        "link": "https://www.it-connect.fr/mises-a-jour-decembre-2026-pour-windows-server/",
-        "athor": "Florian BURNEL",
-        "time_published": "Mon, 14 Dec 2026 14:49:27 +0000",
-        "tags": [
-          "Logiciel - OS",
-          "IIS",
-          "Microsoft",
-          "Mise à jour",
-          "Windows Server"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>NemesIIS, zero-day IIS, PowerShell durci : voici les mises à jour de décembre 2026 à installer sur Windows Server, sans oublier celle de .NET Framework.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/mises-a-jour-decembre-2026-pour-windows-server/\">Windows Server : voici les nouveautés et changements des mises à jour de décembre 2026</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Panne Azure : une panne de 11 heures à cause d’un simple agent logiciel",
-        "link": "https://www.it-connect.fr/panne-azure-storage-13-decembre-2026/",
-        "athor": "Florian BURNEL",
-        "time_published": "Mon, 14 Dec 2026 10:23:45 +0000",
-        "tags": [
-          "Entreprise",
-          "Azure",
-          "Cloud",
-          "Microsoft",
-          "Panne"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Le 13 décembre 2026, une panne d'Azure Storage liée à l'agent RDAgent a perturbé VM, bases SQL et Key Vault pendant plus de 11 heures. Voici ce que l'on sait.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/panne-azure-storage-13-decembre-2026/\">Panne Azure : une panne de 11 heures à cause d’un simple agent logiciel</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "WSL 3.1 : Azure Linux 4, redémarrage des conteneurs, sécurité… Découvrez les nouveautés !",
-        "link": "https://www.it-connect.fr/wsl-3-1-azure-linux-4-nouveautes/",
-        "athor": "Florian BURNEL",
-        "time_published": "Mon, 14 Dec 2026 08:51:50 +0000",
-        "tags": [
-          "Logiciel - OS",
-          "Azure",
-          "Linux",
-          "Microsoft",
-          "WSL"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>WSL 3.1 arrive en préversion : Azure Linux 4 rejoint le catalogue, les conteneurs wslc s'enrichissent et le service est durci. Voici l'essentiel à savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/wsl-3-1-azure-linux-4-nouveautes/\">WSL 3.1 : Azure Linux 4, redémarrage des conteneurs, sécurité… Découvrez les nouveautés !</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
       }
     ]
   },
@@ -254,6 +250,78 @@
     "Titre de la source": "Phoronix",
     "Lien de la source": "https://www.phoronix.com/",
     "posts": [
+      {
+        "title": "Linux 7.5 To See Many Exciting Features: AMD RDNA5, Intel GPU D Series Default, AI Agent Skills",
+        "link": "https://www.phoronix.com/news/Linux-7.5-Feature-Preview",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 16 Dec 2026 20:58:21 -0500"
+      },
+      {
+        "title": "Linux Program Loading 2.7x To 11x Faster With Experimental Research",
+        "link": "https://www.phoronix.com/news/Linux-Faster-Program-Loading",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 16 Dec 2026 19:33:41 -0500"
+      },
+      {
+        "title": "RADV Vulkan Driver Sees Fixes For Sparse Support On GCN 1.0 GPUs",
+        "link": "https://www.phoronix.com/news/AMD-GFX6-RADV-Sparse",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 16 Dec 2026 14:14:22 -0500"
+      },
+      {
+        "title": "X.Org Server 26.1 Released As First Major Version In Five Years",
+        "link": "https://www.phoronix.com/news/X.Org-Server-26.1",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 16 Dec 2026 12:52:24 -0500"
+      },
+      {
+        "title": "Linux 7.5's Crypto Library To See Better AES-GCM Performance With AES-NI, AVX2, AVX-512",
+        "link": "https://www.phoronix.com/news/Linux-7.5-AVX2-AVX512-Crypto",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 16 Dec 2026 12:32:33 -0500"
+      },
+      {
+        "title": "Bcachefs 1.40 Benchmarks Show Faster Random Reads But Slower Elsewhere",
+        "link": "https://www.phoronix.com/review/bcachefs-140",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 16 Dec 2026 09:47:34 -0500"
+      },
+      {
+        "title": "XWayland 26.1 Released With Two Years Worth Of Improvements",
+        "link": "https://www.phoronix.com/news/XWayland-26.1-Released",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 16 Dec 2026 09:17:48 -0500"
+      },
+      {
+        "title": "Linux 7.4 Is A Wonderful Christmas Gift For AMD Users With HDMI 2.1, PerfOpt & More",
+        "link": "https://www.phoronix.com/news/Linux-7.4-Feature-Reminder",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 16 Dec 2026 08:48:22 -0500"
+      },
+      {
+        "title": "Generic \"gpu_type\" Proposed For Linux DRM Drivers For Differentiating iGPU vs. dGPU",
+        "link": "https://www.phoronix.com/news/Linux-GPU-Type-Proposal",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 16 Dec 2026 07:19:11 -0500"
+      },
+      {
+        "title": "Batch Entry Freeing Shows Very Nice Improvement For Linuz Zswap Performance",
+        "link": "https://www.phoronix.com/news/Zswap-Batch-Entry-Freeing",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 16 Dec 2026 06:15:47 -0500"
+      },
+      {
+        "title": "Intel Contributes Linear Address Space Separation \"LASS\" Support To KVM",
+        "link": "https://www.phoronix.com/news/Intel-LASS-KVM-Virtualization",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 16 Dec 2026 06:01:48 -0500"
+      },
+      {
+        "title": "Linux 7.5 Introducing Razer PWM Fan Controller Driver",
+        "link": "https://www.phoronix.com/news/Razer-PWM-Fan-Linux-Driver",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 16 Dec 2026 05:47:27 -0500"
+      },
       {
         "title": "Fedora 46 Looks To Default To DRM_Log In Place Of FBDEV Emulation For Boot Messages",
         "link": "https://www.phoronix.com/news/Fedora-46-DRM-Log",
@@ -373,78 +441,6 @@
         "link": "https://www.phoronix.com/news/Etnavk-Vivante-Vulkan-Driver",
         "athor": "Michael Larabel",
         "time_published": "Mon, 14 Dec 2026 06:00:15 -0500"
-      },
-      {
-        "title": "PureDarwin 2026.12 Released - First Version In 8 Years, Built Off Apple Open-Source Code",
-        "link": "https://www.phoronix.com/news/PureDarwin-2026.12",
-        "athor": "Michael Larabel",
-        "time_published": "Sun, 13 Dec 2026 20:41:55 -0500"
-      },
-      {
-        "title": "Linux 7.4-rc7 Released - Torvalds: \"Just Ignore That LLM Noise For The Season\"",
-        "link": "https://www.phoronix.com/news/Linux-7.4-rc7-Released",
-        "athor": "Michael Larabel",
-        "time_published": "Sun, 13 Dec 2026 17:45:12 -0500"
-      },
-      {
-        "title": "Gravity Linux Ready With Its Apple M4 Mac Support & MacBook Neo",
-        "link": "https://www.phoronix.com/news/Gravity-Linux-Apple-M4",
-        "athor": "Michael Larabel",
-        "time_published": "Sun, 13 Dec 2026 15:12:02 -0500"
-      },
-      {
-        "title": "Debian 14 \"Forky\" Artwork Voting Underway",
-        "link": "https://www.phoronix.com/news/Debian-14-Artwork-Voting",
-        "athor": "Michael Larabel",
-        "time_published": "Sun, 13 Dec 2026 14:56:31 -0500"
-      },
-      {
-        "title": "Experimental ReFS Linux Driver Adds Initial Write Support",
-        "link": "https://www.phoronix.com/news/Experimental-ReFS-Write-Linux",
-        "athor": "Michael Larabel",
-        "time_published": "Sun, 13 Dec 2026 09:00:41 -0500"
-      },
-      {
-        "title": "RADV Driver Lands Another Minor Ray-Tracing Optimization For Mesa 27.0",
-        "link": "https://www.phoronix.com/news/RADV-Minor-RT-Mesa-27.0",
-        "athor": "Michael Larabel",
-        "time_published": "Sun, 13 Dec 2026 06:39:30 -0500"
-      },
-      {
-        "title": "AMD's FastFlowLM 1.0.16 Brings OGA-HIPEP To Linux For GPU Acceleration",
-        "link": "https://www.phoronix.com/news/AMD-FastFlowLM-1.0.16",
-        "athor": "Michael Larabel",
-        "time_published": "Sun, 13 Dec 2026 06:29:21 -0500"
-      },
-      {
-        "title": "xf86-input X.Org Drivers See First New Releases In Years",
-        "link": "https://www.phoronix.com/news/xf86-input-2026-updates",
-        "athor": "Michael Larabel",
-        "time_published": "Sun, 13 Dec 2026 06:11:02 -0500"
-      },
-      {
-        "title": "Open-Source Nouveau Driver Seeing NVIDIA GV11B Support With Linux 7.5",
-        "link": "https://www.phoronix.com/news/Nouveau-Linux-7.5-GV11B",
-        "athor": "Michael Larabel",
-        "time_published": "Sat, 12 Dec 2026 21:02:22 -0500"
-      },
-      {
-        "title": "Linux 7.4-rc7 To Fix An LLC Scheduling Performance Regression",
-        "link": "https://www.phoronix.com/news/Linux-7.4-rc7-Sched-Perf-Fix",
-        "athor": "Michael Larabel",
-        "time_published": "Sat, 12 Dec 2026 15:25:33 -0500"
-      },
-      {
-        "title": "Bcachefs Now \"100% Rust\" With Conversion Complete From C",
-        "link": "https://www.phoronix.com/news/Bcachefs-100p-Rust",
-        "athor": "Michael Larabel",
-        "time_published": "Sat, 12 Dec 2026 10:34:56 -0500"
-      },
-      {
-        "title": "MidnightBSD 4.1 Released With Built-In Age Verification, Package Age Restrictions",
-        "link": "https://www.phoronix.com/news/MidnightBSD-4.1",
-        "athor": "Michael Larabel",
-        "time_published": "Sat, 12 Dec 2026 06:38:22 -0500"
       }
     ]
   },
@@ -452,6 +448,30 @@
     "Titre de la source": "LWN.net",
     "Lien de la source": "https://lwn.net",
     "posts": [
+      {
+        "title": "[$] LWN.net Weekly Edition for December 17, 2026",
+        "link": "https://lwn.net/Articles/1112856/",
+        "athor": "daroc",
+        "time_published": "Thu, 17 Dec 2026 00:15:32 +0000"
+      },
+      {
+        "title": "[$] Late-bound argument defaults for Python",
+        "link": "https://lwn.net/Articles/1112333/",
+        "athor": "jake",
+        "time_published": "Wed, 16 Dec 2026 15:53:02 +0000"
+      },
+      {
+        "title": "A Gentle Introduction to Xenomai (Sigma Star)",
+        "link": "https://lwn.net/Articles/1114418/",
+        "athor": "corbet",
+        "time_published": "Wed, 16 Dec 2026 15:07:32 +0000"
+      },
+      {
+        "title": "Security updates for Wednesday",
+        "link": "https://lwn.net/Articles/1114412/",
+        "athor": "jzb",
+        "time_published": "Wed, 16 Dec 2026 13:59:48 +0000"
+      },
       {
         "title": "Kdenlive 26.12 released",
         "link": "https://lwn.net/Articles/1114207/",
@@ -517,30 +537,6 @@
         "link": "https://lwn.net/Articles/1112689/",
         "athor": "corbet",
         "time_published": "Fri, 11 Dec 2026 15:04:35 +0000"
-      },
-      {
-        "title": "A critical Home Assistant bug",
-        "link": "https://lwn.net/Articles/1113166/",
-        "athor": "corbet",
-        "time_published": "Fri, 11 Dec 2026 14:45:49 +0000"
-      },
-      {
-        "title": "OpenWrt changes its security policy",
-        "link": "https://lwn.net/Articles/1112900/",
-        "athor": "daroc",
-        "time_published": "Fri, 11 Dec 2026 14:06:23 +0000"
-      },
-      {
-        "title": "Security updates for Friday",
-        "link": "https://lwn.net/Articles/1113163/",
-        "athor": "daroc",
-        "time_published": "Fri, 11 Dec 2026 14:06:15 +0000"
-      },
-      {
-        "title": "[$] Progress in the slow removal of high memory",
-        "link": "https://lwn.net/Articles/1111617/",
-        "athor": "corbet",
-        "time_published": "Thu, 10 Dec 2026 15:17:05 +0000"
       }
     ]
   },
