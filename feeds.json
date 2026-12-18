@@ -4,6 +4,54 @@
     "Lien de la source": "https://www.it-connect.fr",
     "posts": [
       {
+        "title": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
+        "link": "https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/",
+        "athor": "Florian BURNEL",
+        "time_published": "Thu, 17 Dec 2026 15:08:21 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Cybersécurité",
+          "Fortinet",
+          "Vulnérabilité"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>La faille critique CVE-2026-142383 de FortiWeb est exploitée pour créer des comptes admins pirates, qui survivent au patch. Voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/\">FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer",
+        "link": "https://www.it-connect.fr/skillspector-auditer-securite-skills-agents-ia/",
+        "athor": "Mickael Dorigny",
+        "time_published": "Thu, 17 Dec 2026 08:15:00 +0000",
+        "tags": [
+          "Blue Team",
+          "IA",
+          "Cybersécurité",
+          "Sécurité"
+        ],
+        "authors": [
+          "Mickael Dorigny"
+        ],
+        "summary": "<p>Un skill peut-il voler vos identifiants ou exécuter du code sur votre poste ? Testez SkillSpector, le scanner open source de NVIDIA pour agents IA.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/skillspector-auditer-securite-skills-agents-ia/\">SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database",
+        "link": "https://www.it-connect.fr/oracle24shell-cve-2026-127507-oracle-database/",
+        "athor": "Florian BURNEL",
+        "time_published": "Thu, 17 Dec 2026 08:10:28 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "BDD",
+          "Cybersécurité",
+          "Vulnérabilité"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Oracle24Shell (CVE-2026-127507) permet d'exécuter des commandes sur un serveur Oracle Database sans identifiant. Elle a 24 ans : voici comment s'en protéger.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/oracle24shell-cve-2026-127507-oracle-database/\">Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
         "title": "GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en suivant les mouvements du pouce",
         "link": "https://www.it-connect.fr/gpt-6-3-astra-code-iphone-video/",
         "athor": "Florian BURNEL",
@@ -192,57 +240,6 @@
           "La Rédaction"
         ],
         "summary": "<p>Pics transitoires, norme ATX 3.1, rendement 80 PLUS, protections : pourquoi le nombre de watts ne suffit pas pour choisir l'alimentation de votre PC.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/alimentation-pc-watts-dimensionner/\">Alimentation d’un PC : pourquoi le nombre de watts ne suffit pas à dimensionner</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Synology DP340 : comment sauvegarder Proxmox VE avec ActiveProtect ?",
-        "link": "https://www.it-connect.fr/synology-dp340-sauvegarde-proxmox-ve-activeprotect/",
-        "athor": "Florian BURNEL",
-        "time_published": "Tue, 15 Dec 2026 16:00:00 +0000",
-        "tags": [
-          "Proxmox VE",
-          "Tests",
-          "Proxmox",
-          "Sauvegarde",
-          "Synology"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Sauvegarde Proxmox VE avec l'appliance Synology DP340 : préparation de l'hôte, compte de service, ajout dans ActiveProtect, première sauvegarde et limites.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/synology-dp340-sauvegarde-proxmox-ve-activeprotect/\">Synology DP340 : comment sauvegarder Proxmox VE avec ActiveProtect ?</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Hotd0g : cette faille zero-day permet à une app iPhone d’accéder aux données des autres applications",
-        "link": "https://www.it-connect.fr/hotd0g-faille-zero-day-ios-iphone/",
-        "athor": "Florian BURNEL",
-        "time_published": "Tue, 15 Dec 2026 13:55:00 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Apple",
-          "Cybersécurité",
-          "iOS",
-          "Vulnérabilité"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Hotd0g, une faille zero-day d'iOS publiée sur GitHub, permet à une app de lire et modifier les données des autres sur iPhone et iPad. Voici ce que l'on sait.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/hotd0g-faille-zero-day-ios-iphone/\">Hotd0g : cette faille zero-day permet à une app iPhone d’accéder aux données des autres applications</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Microsoft Teams : Rusty Teams, le client open source qui tourne même sous Linux",
-        "link": "https://www.it-connect.fr/rusty-teams-client-teams-open-source-rust/",
-        "athor": "Florian BURNEL",
-        "time_published": "Tue, 15 Dec 2026 12:50:52 +0000",
-        "tags": [
-          "Logiciel - OS",
-          "Linux",
-          "Microsoft",
-          "Open Source",
-          "Teams"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Rusty Teams est un client Microsoft Teams open source en Rust, pour Windows, Linux et macOS, qui se passe du consentement administrateur.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/rusty-teams-client-teams-open-source-rust/\">Microsoft Teams : Rusty Teams, le client open source qui tourne même sous Linux</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
       }
     ]
   },
@@ -250,6 +247,78 @@
     "Titre de la source": "Phoronix",
     "Lien de la source": "https://www.phoronix.com/",
     "posts": [
+      {
+        "title": "Intel Xe3 Graphics On Linux See Up To +12.6% Performance From One Line Of Code",
+        "link": "https://www.phoronix.com/news/Intel-Xe3-Subgroup-32",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 17 Dec 2026 20:56:46 -0500"
+      },
+      {
+        "title": "Intel Releases Slim Bootloader 26.06 With New Platform Support & Capabilities",
+        "link": "https://www.phoronix.com/news/Slim-Bootloader-26.06",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 17 Dec 2026 16:13:21 -0500"
+      },
+      {
+        "title": "Ubuntu 27.04 Snapshot 2 Released For Testing",
+        "link": "https://www.phoronix.com/news/Ubuntu-27.04-Snapshot-2",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 17 Dec 2026 14:43:26 -0500"
+      },
+      {
+        "title": "macOS 27 vs. Linux Performance With The Apple M4 On Gravity Linux",
+        "link": "https://www.phoronix.com/review/macos-gravity-linux-m4",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 17 Dec 2026 11:04:15 -0500"
+      },
+      {
+        "title": "systemd 263 Released With Initial Rust Code & Other New Additions",
+        "link": "https://www.phoronix.com/news/systemd-263",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 17 Dec 2026 10:13:01 -0500"
+      },
+      {
+        "title": "AMD GFX1260 Appears In LLVM Git For Future AMD APU With Instinct 400 Like Capabilities",
+        "link": "https://www.phoronix.com/news/AMD-GFX1260-LLVM",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 17 Dec 2026 09:35:50 -0500"
+      },
+      {
+        "title": "PHP 8.6.1 Released With Latest Critical Security Fixes",
+        "link": "https://www.phoronix.com/news/PHP-8.6.1-Released",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 17 Dec 2026 09:30:25 -0500"
+      },
+      {
+        "title": "Ubuntu Core Manager To Help In Managing Snap-Focused Ubuntu Core Setups",
+        "link": "https://www.phoronix.com/news/Ubuntu-Core-Manager",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 17 Dec 2026 08:57:41 -0500"
+      },
+      {
+        "title": "Former VirtualBox Developers Looking At Creating A Fork So It Won't \"Perish\"",
+        "link": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 17 Dec 2026 06:21:08 -0500"
+      },
+      {
+        "title": "GCC 17 Compiler Merges ACEv2 + AVX10.3, Intel Razor Lake & Coral Rapids Support",
+        "link": "https://www.phoronix.com/news/GCC-17-Adds-Razor-Lake-Coral",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 17 Dec 2026 06:11:37 -0500"
+      },
+      {
+        "title": "Nine Months Have Now Passed Without Activity For Intel's IWD",
+        "link": "https://www.phoronix.com/news/Intel-IWD-Nine-Months-Nothing",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 17 Dec 2026 05:54:23 -0500"
+      },
+      {
+        "title": "Snapdragon X2 Powered HP OmniBook 5 16 Seeing EC Linux Driver",
+        "link": "https://www.phoronix.com/news/HP-OmniBook-5-EC-Driver",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 17 Dec 2026 05:41:34 -0500"
+      },
       {
         "title": "Linux 7.5 To See Many Exciting Features: AMD RDNA5, Intel GPU D Series Default, AI Agent Skills",
         "link": "https://www.phoronix.com/news/Linux-7.5-Feature-Preview",
@@ -369,78 +438,6 @@
         "link": "https://www.phoronix.com/news/Debian-14-Freeze-Dates",
         "athor": "Michael Larabel",
         "time_published": "Tue, 15 Dec 2026 05:55:17 -0500"
-      },
-      {
-        "title": "Go Lays Out New Guidelines For AI/LLM-Based Contributions",
-        "link": "https://www.phoronix.com/news/Go-Guidelines-For-Ai-LLMs",
-        "athor": "Michael Larabel",
-        "time_published": "Tue, 15 Dec 2026 05:45:53 -0500"
-      },
-      {
-        "title": "Libinput 1.33 Released With Click Lock Feature, Left-Right-None Tap",
-        "link": "https://www.phoronix.com/news/libinput-1.33",
-        "athor": "Michael Larabel",
-        "time_published": "Tue, 15 Dec 2026 05:38:00 -0500"
-      },
-      {
-        "title": "The Apparent End Of The Road For Oracle VirtualBox",
-        "link": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 14 Dec 2026 20:37:39 -0500"
-      },
-      {
-        "title": "FreeBSD 15.2 Released With Post-Quantum Cryptography Support, Driver Improvements",
-        "link": "https://www.phoronix.com/news/FreeBSD-15.2-RELEASE",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 14 Dec 2026 20:12:56 -0500"
-      },
-      {
-        "title": "Snapdragon X2 Elite Extreme Linux Performance Shines With The ASUS Zenbook A16",
-        "link": "https://www.phoronix.com/review/zenbook-a16-snapdragon-x2-elite",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 14 Dec 2026 16:56:02 -0500"
-      },
-      {
-        "title": "Raspberry Pi 4 Networking To Support Jumbo Frames In Linux 7.5 For Better Performance",
-        "link": "https://www.phoronix.com/news/Raspberry-Pi-4-Jumbo-Frames",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 14 Dec 2026 11:57:59 -0500"
-      },
-      {
-        "title": "NANA Proposed For Linux In Up to 128x Fewer System Calls With waitid_batch()",
-        "link": "https://www.phoronix.com/news/Linux-NANA-waitid-batch",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 14 Dec 2026 09:05:12 -0500"
-      },
-      {
-        "title": "Distributed Replicated Block Device \"DRBD\" Being Revived In Linux 7.5",
-        "link": "https://www.phoronix.com/news/Linux-7.5-DRBD",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 14 Dec 2026 07:57:22 -0500"
-      },
-      {
-        "title": "Linux Has Maintainers Again For The Intel coretemp CPU Temperature Driver",
-        "link": "https://www.phoronix.com/news/Intel-coretemp-New-Maintainers",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 14 Dec 2026 06:31:22 -0500"
-      },
-      {
-        "title": "Even With A Policy Against AI Code, Haiku OS Being Bombarded With LLM Bug Reports",
-        "link": "https://www.phoronix.com/news/Haiku-OS-November-2026",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 14 Dec 2026 06:20:52 -0500"
-      },
-      {
-        "title": "BRCMAX Linux Driver Posted For Reverse-Engineered Broadcom BCM47622 802.11ax MAC",
-        "link": "https://www.phoronix.com/news/Linux-BRCMAX-RFC-Driver",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 14 Dec 2026 06:11:22 -0500"
-      },
-      {
-        "title": "Etnavk Being Developed As New Mesa Vulkan Driver For Vivante GPUs",
-        "link": "https://www.phoronix.com/news/Etnavk-Vivante-Vulkan-Driver",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 14 Dec 2026 06:00:15 -0500"
       }
     ]
   },
@@ -448,6 +445,30 @@
     "Titre de la source": "LWN.net",
     "Lien de la source": "https://lwn.net",
     "posts": [
+      {
+        "title": "Systemd v263 released",
+        "link": "https://lwn.net/Articles/1114741/",
+        "athor": "jzb",
+        "time_published": "Thu, 17 Dec 2026 15:53:34 +0000"
+      },
+      {
+        "title": "[$] The trouble with FUSE mounts in user namespaces",
+        "link": "https://lwn.net/Articles/1112005/",
+        "athor": "corbet",
+        "time_published": "Thu, 17 Dec 2026 15:27:30 +0000"
+      },
+      {
+        "title": "X.Org Xservers 26.1.0 released",
+        "link": "https://lwn.net/Articles/1114733/",
+        "athor": "jzb",
+        "time_published": "Thu, 17 Dec 2026 14:57:55 +0000"
+      },
+      {
+        "title": "Security updates for Thursday",
+        "link": "https://lwn.net/Articles/1114731/",
+        "athor": "jzb",
+        "time_published": "Thu, 17 Dec 2026 14:07:47 +0000"
+      },
       {
         "title": "[$] LWN.net Weekly Edition for December 17, 2026",
         "link": "https://lwn.net/Articles/1112856/",
@@ -513,30 +534,6 @@
         "link": "https://lwn.net/Articles/1113837/",
         "athor": "jzb",
         "time_published": "Mon, 14 Dec 2026 14:28:05 +0000"
-      },
-      {
-        "title": "Security updates for Monday",
-        "link": "https://lwn.net/Articles/1113836/",
-        "athor": "jzb",
-        "time_published": "Mon, 14 Dec 2026 14:07:36 +0000"
-      },
-      {
-        "title": "Kernel prepatch 7.4-rc7",
-        "link": "https://lwn.net/Articles/1113256/",
-        "athor": "corbet",
-        "time_published": "Sun, 13 Dec 2026 23:42:38 +0000"
-      },
-      {
-        "title": "Fedora Elections open until January 7",
-        "link": "https://lwn.net/Articles/1113190/",
-        "athor": "daroc",
-        "time_published": "Fri, 11 Dec 2026 17:21:45 +0000"
-      },
-      {
-        "title": "[$] Better response time on heterogeneous systems",
-        "link": "https://lwn.net/Articles/1112689/",
-        "athor": "corbet",
-        "time_published": "Fri, 11 Dec 2026 15:04:35 +0000"
       }
     ]
   },
