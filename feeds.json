@@ -248,6 +248,72 @@
     "Lien de la source": "https://www.phoronix.com/",
     "posts": [
       {
+        "title": "KDE Plasma 6.9's KWin Ends 2026 With Nice Multi-GPU Improvement",
+        "link": "https://www.phoronix.com/news/KDE-Plasma-6.9-More-Multi-GPU",
+        "athor": "Michael Larabel",
+        "time_published": "Fri, 18 Dec 2026 20:51:12 -0500"
+      },
+      {
+        "title": "Wine 12.0-rc3 Brings 50 Bug Fixes, Including For A 19 Year Old Bug",
+        "link": "https://www.phoronix.com/news/Wine-12.0-rc3-Released",
+        "athor": "Michael Larabel",
+        "time_published": "Fri, 18 Dec 2026 18:55:18 -0500"
+      },
+      {
+        "title": "GCC 16 To Serve As The Default Compiler In Ubuntu 27.04",
+        "link": "https://www.phoronix.com/news/Ubuntu-27.04-Default-GCC-16",
+        "athor": "Michael Larabel",
+        "time_published": "Fri, 18 Dec 2026 14:00:37 -0500"
+      },
+      {
+        "title": "Snapdragon X2 Linux Seeing Significant Performance Gains With Upcoming Kernel Patches",
+        "link": "https://www.phoronix.com/review/snapdragon-x2-linux-next",
+        "athor": "Michael Larabel",
+        "time_published": "Fri, 18 Dec 2026 10:58:03 -0500"
+      },
+      {
+        "title": "Rust SR-IOV & VFIO Infrastructure Coming For Linux 7.5",
+        "link": "https://www.phoronix.com/news/Linux-7.5-Rust-SR-IOV-VFIO",
+        "athor": "Michael Larabel",
+        "time_published": "Fri, 18 Dec 2026 09:35:08 -0500"
+      },
+      {
+        "title": "ARM64 BTI Being Re-Enabled For Linux 7.5, Cleanups From \"Ongoing AI Onslaught\"",
+        "link": "https://www.phoronix.com/news/Linux-7.5-ARM64",
+        "athor": "Michael Larabel",
+        "time_published": "Fri, 18 Dec 2026 08:52:45 -0500"
+      },
+      {
+        "title": "Linux Mint 27 Released, Based On Ubuntu 26.04 LTS + Good Wayland Support",
+        "link": "https://www.phoronix.com/news/Linux-Mint-27-Released",
+        "athor": "Michael Larabel",
+        "time_published": "Fri, 18 Dec 2026 07:48:04 -0500"
+      },
+      {
+        "title": "Intel's Slim Bootloader 26.12 Released With Panther Lake & Wildcat Lake Support",
+        "link": "https://www.phoronix.com/news/Slim-Bootloader-26.12",
+        "athor": "Michael Larabel",
+        "time_published": "Fri, 18 Dec 2026 07:29:11 -0500"
+      },
+      {
+        "title": "Clear Linux Dev's Sandcastle OS Ships Updated Installer, Better GNOME Experience",
+        "link": "https://www.phoronix.com/news/Sandcastle-OS-December-2026",
+        "athor": "Michael Larabel",
+        "time_published": "Fri, 18 Dec 2026 06:10:34 -0500"
+      },
+      {
+        "title": "OpenCL 3.1.3 Released With Cooperative Matrix Extension",
+        "link": "https://www.phoronix.com/news/OpenCL-3.1.3-Released",
+        "athor": "Michael Larabel",
+        "time_published": "Fri, 18 Dec 2026 06:00:08 -0500"
+      },
+      {
+        "title": "DragonflyBSD 6.6-rc1 Tagged For Long Overdue Update",
+        "link": "https://www.phoronix.com/news/DragonFlyBSD-6.6-RC1",
+        "athor": "Michael Larabel",
+        "time_published": "Fri, 18 Dec 2026 05:40:54 -0500"
+      },
+      {
         "title": "Intel Xe3 Graphics On Linux See Up To +12.6% Performance From One Line Of Code",
         "link": "https://www.phoronix.com/news/Intel-Xe3-Subgroup-32",
         "athor": "Michael Larabel",
@@ -372,72 +438,6 @@
         "link": "https://www.phoronix.com/news/Linux-GPU-Type-Proposal",
         "athor": "Michael Larabel",
         "time_published": "Wed, 16 Dec 2026 07:19:11 -0500"
-      },
-      {
-        "title": "Batch Entry Freeing Shows Very Nice Improvement For Linuz Zswap Performance",
-        "link": "https://www.phoronix.com/news/Zswap-Batch-Entry-Freeing",
-        "athor": "Michael Larabel",
-        "time_published": "Wed, 16 Dec 2026 06:15:47 -0500"
-      },
-      {
-        "title": "Intel Contributes Linear Address Space Separation \"LASS\" Support To KVM",
-        "link": "https://www.phoronix.com/news/Intel-LASS-KVM-Virtualization",
-        "athor": "Michael Larabel",
-        "time_published": "Wed, 16 Dec 2026 06:01:48 -0500"
-      },
-      {
-        "title": "Linux 7.5 Introducing Razer PWM Fan Controller Driver",
-        "link": "https://www.phoronix.com/news/Razer-PWM-Fan-Linux-Driver",
-        "athor": "Michael Larabel",
-        "time_published": "Wed, 16 Dec 2026 05:47:27 -0500"
-      },
-      {
-        "title": "Fedora 46 Looks To Default To DRM_Log In Place Of FBDEV Emulation For Boot Messages",
-        "link": "https://www.phoronix.com/news/Fedora-46-DRM-Log",
-        "athor": "Michael Larabel",
-        "time_published": "Tue, 15 Dec 2026 20:32:42 -0500"
-      },
-      {
-        "title": "FreeBSD Receiving $450k+ USD For Work On AI-Assisted Vulnerability Discovery",
-        "link": "https://www.phoronix.com/news/FreeBSD-450k-AI-Bug-Hunting",
-        "athor": "Michael Larabel",
-        "time_published": "Tue, 15 Dec 2026 16:11:31 -0500"
-      },
-      {
-        "title": "chipStar 1.4 Brings Experimental Vulkan Back-End For Running AMD HIP Programs",
-        "link": "https://www.phoronix.com/news/chipStar-1.4",
-        "athor": "Michael Larabel",
-        "time_published": "Tue, 15 Dec 2026 13:50:26 -0500"
-      },
-      {
-        "title": "Linux 5.10 LTS To Linux 7.4 Kernel Benchmarks: 24% Geo Mean Improvement At 83% The CPU Power",
-        "link": "https://www.phoronix.com/review/linux-510-linux-74",
-        "athor": "Michael Larabel",
-        "time_published": "Tue, 15 Dec 2026 12:00:00 -0500"
-      },
-      {
-        "title": "Nouveau Patches Aim To Avoid Unnecessarily Waking NVIDIA Laptop GPUs So Often",
-        "link": "https://www.phoronix.com/news/Nouveau-Reduce-Multi-GPU-Wake",
-        "athor": "Michael Larabel",
-        "time_published": "Tue, 15 Dec 2026 09:58:35 -0500"
-      },
-      {
-        "title": "RADV Sees A Nice Performance Boost For VirtIO Usage With Few Lines Of Code",
-        "link": "https://www.phoronix.com/news/RADV-VirtIO-More-2026-Perf",
-        "athor": "Michael Larabel",
-        "time_published": "Tue, 15 Dec 2026 09:38:00 -0500"
-      },
-      {
-        "title": "AMD Moves Their In-House Open-Source OS To Running On Linux 7.3, Other Improvements",
-        "link": "https://www.phoronix.com/news/Ryzen-AI-Dev-Platform-Linux-7.3",
-        "athor": "Michael Larabel",
-        "time_published": "Tue, 15 Dec 2026 06:21:51 -0500"
-      },
-      {
-        "title": "Debian 14 Aims To Release Sooner, Sets Initial Freeze Dates",
-        "link": "https://www.phoronix.com/news/Debian-14-Freeze-Dates",
-        "athor": "Michael Larabel",
-        "time_published": "Tue, 15 Dec 2026 05:55:17 -0500"
       }
     ]
   },
@@ -445,6 +445,30 @@
     "Titre de la source": "LWN.net",
     "Lien de la source": "https://lwn.net",
     "posts": [
+      {
+        "title": "Nocera: BlueZ news 2026",
+        "link": "https://lwn.net/Articles/1115151/",
+        "athor": "jzb",
+        "time_published": "Fri, 18 Dec 2026 19:36:24 +0000"
+      },
+      {
+        "title": "[$] Git prepares for its 3.0 release",
+        "link": "https://lwn.net/Articles/1113183/",
+        "athor": "daroc",
+        "time_published": "Fri, 18 Dec 2026 14:53:37 +0000"
+      },
+      {
+        "title": "Linux Mint 27 released",
+        "link": "https://lwn.net/Articles/1115134/",
+        "athor": "jzb",
+        "time_published": "Fri, 18 Dec 2026 14:35:11 +0000"
+      },
+      {
+        "title": "Security updates for Friday",
+        "link": "https://lwn.net/Articles/1115133/",
+        "athor": "jzb",
+        "time_published": "Fri, 18 Dec 2026 14:20:01 +0000"
+      },
       {
         "title": "Systemd v263 released",
         "link": "https://lwn.net/Articles/1114741/",
@@ -510,30 +534,6 @@
         "link": "https://lwn.net/Articles/1112695/",
         "athor": "daroc",
         "time_published": "Tue, 15 Dec 2026 14:50:44 +0000"
-      },
-      {
-        "title": "Security updates for Tuesday",
-        "link": "https://lwn.net/Articles/1114183/",
-        "athor": "jzb",
-        "time_published": "Tue, 15 Dec 2026 14:18:49 +0000"
-      },
-      {
-        "title": "[$] openSUSE governance referendum 2026",
-        "link": "https://lwn.net/Articles/1112708/",
-        "athor": "jzb",
-        "time_published": "Mon, 14 Dec 2026 17:02:34 +0000"
-      },
-      {
-        "title": "Five stable kernels for Monday",
-        "link": "https://lwn.net/Articles/1113853/",
-        "athor": "jzb",
-        "time_published": "Mon, 14 Dec 2026 16:24:30 +0000"
-      },
-      {
-        "title": "An overview of Fedora Release Engineering",
-        "link": "https://lwn.net/Articles/1113837/",
-        "athor": "jzb",
-        "time_published": "Mon, 14 Dec 2026 14:28:05 +0000"
       }
     ]
   },
@@ -541,6 +541,10 @@
     "Titre de la source": "WineHQ News",
     "Lien de la source": "https://www.winehq.org/news/rss/",
     "posts": [
+      {
+        "title": "Wine 12.0-rc3 Released",
+        "link": "https://www.winehq.org/news/2026121801"
+      },
       {
         "title": "Wine 12.0-rc2 Released",
         "link": "https://www.winehq.org/news/2026121101"
@@ -576,10 +580,6 @@
       {
         "title": "Wine 11.18 Released",
         "link": "https://www.winehq.org/news/2026091801"
-      },
-      {
-        "title": "Wine 11.17 Released",
-        "link": "https://www.winehq.org/news/2026090401"
       }
     ]
   }
