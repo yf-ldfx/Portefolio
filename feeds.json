@@ -248,6 +248,54 @@
     "Lien de la source": "https://www.phoronix.com/",
     "posts": [
       {
+        "title": "Linux 7.5 To Drop Its BIOS Memory Corruption Checker - It's Been Broken 5+ Years",
+        "link": "https://www.phoronix.com/news/Linux-Dropping-BIOS-Mem-Check",
+        "athor": "Michael Larabel",
+        "time_published": "Sat, 19 Dec 2026 20:37:47 -0500"
+      },
+      {
+        "title": "SDL 3.6 Beta Released With New APIs, Wayland Improvements",
+        "link": "https://www.phoronix.com/news/SDL-3.6-Beta",
+        "athor": "Michael Larabel",
+        "time_published": "Sat, 19 Dec 2026 15:53:11 -0500"
+      },
+      {
+        "title": "Torvalds Adjusts His Speculative Helpers: \"Pointing Fingers At Incompetent Compilers\"",
+        "link": "https://www.phoronix.com/news/Torvalds-Fixes-Speculative-Help",
+        "athor": "Michael Larabel",
+        "time_published": "Sat, 19 Dec 2026 15:35:02 -0500"
+      },
+      {
+        "title": "SVT-AV2 Available For Testing As First Open-Source AV2 Encoder",
+        "link": "https://www.phoronix.com/news/SVT-AV2-Available",
+        "athor": "Michael Larabel",
+        "time_published": "Sat, 19 Dec 2026 09:39:05 -0500"
+      },
+      {
+        "title": "Linux 7.5 AMD EDAC Driver Ready For Zen 6 Clients With ECC Memory",
+        "link": "https://www.phoronix.com/news/Linux-7.5-EDAC",
+        "athor": "Michael Larabel",
+        "time_published": "Sat, 19 Dec 2026 08:42:27 -0500"
+      },
+      {
+        "title": "Btrfs Ready With More Performance Enhancements In Linux 7.5",
+        "link": "https://www.phoronix.com/news/Linux-7.5-Btrfs",
+        "athor": "Michael Larabel",
+        "time_published": "Sat, 19 Dec 2026 08:24:15 -0500"
+      },
+      {
+        "title": "GNOME Settings Finally Has An Option For Setting Default Terminal",
+        "link": "https://www.phoronix.com/news/GNOME-Settings-Default-Terminal",
+        "athor": "Michael Larabel",
+        "time_published": "Sat, 19 Dec 2026 06:10:26 -0500"
+      },
+      {
+        "title": "AMD Sends In Last Minute Fixes & New Hardware Updates For Linux 7.5",
+        "link": "https://www.phoronix.com/news/Linux-7.5-Last-Minute-AMDGPU",
+        "athor": "Michael Larabel",
+        "time_published": "Sat, 19 Dec 2026 06:02:00 -0500"
+      },
+      {
         "title": "KDE Plasma 6.9's KWin Ends 2026 With Nice Multi-GPU Improvement",
         "link": "https://www.phoronix.com/news/KDE-Plasma-6.9-More-Multi-GPU",
         "athor": "Michael Larabel",
@@ -390,54 +438,6 @@
         "link": "https://www.phoronix.com/news/Linux-7.5-Feature-Preview",
         "athor": "Michael Larabel",
         "time_published": "Wed, 16 Dec 2026 20:58:21 -0500"
-      },
-      {
-        "title": "Linux Program Loading 2.7x To 11x Faster With Experimental Research",
-        "link": "https://www.phoronix.com/news/Linux-Faster-Program-Loading",
-        "athor": "Michael Larabel",
-        "time_published": "Wed, 16 Dec 2026 19:33:41 -0500"
-      },
-      {
-        "title": "RADV Vulkan Driver Sees Fixes For Sparse Support On GCN 1.0 GPUs",
-        "link": "https://www.phoronix.com/news/AMD-GFX6-RADV-Sparse",
-        "athor": "Michael Larabel",
-        "time_published": "Wed, 16 Dec 2026 14:14:22 -0500"
-      },
-      {
-        "title": "X.Org Server 26.1 Released As First Major Version In Five Years",
-        "link": "https://www.phoronix.com/news/X.Org-Server-26.1",
-        "athor": "Michael Larabel",
-        "time_published": "Wed, 16 Dec 2026 12:52:24 -0500"
-      },
-      {
-        "title": "Linux 7.5's Crypto Library To See Better AES-GCM Performance With AES-NI, AVX2, AVX-512",
-        "link": "https://www.phoronix.com/news/Linux-7.5-AVX2-AVX512-Crypto",
-        "athor": "Michael Larabel",
-        "time_published": "Wed, 16 Dec 2026 12:32:33 -0500"
-      },
-      {
-        "title": "Bcachefs 1.40 Benchmarks Show Faster Random Reads But Slower Elsewhere",
-        "link": "https://www.phoronix.com/review/bcachefs-140",
-        "athor": "Michael Larabel",
-        "time_published": "Wed, 16 Dec 2026 09:47:34 -0500"
-      },
-      {
-        "title": "XWayland 26.1 Released With Two Years Worth Of Improvements",
-        "link": "https://www.phoronix.com/news/XWayland-26.1-Released",
-        "athor": "Michael Larabel",
-        "time_published": "Wed, 16 Dec 2026 09:17:48 -0500"
-      },
-      {
-        "title": "Linux 7.4 Is A Wonderful Christmas Gift For AMD Users With HDMI 2.1, PerfOpt & More",
-        "link": "https://www.phoronix.com/news/Linux-7.4-Feature-Reminder",
-        "athor": "Michael Larabel",
-        "time_published": "Wed, 16 Dec 2026 08:48:22 -0500"
-      },
-      {
-        "title": "Generic \"gpu_type\" Proposed For Linux DRM Drivers For Differentiating iGPU vs. dGPU",
-        "link": "https://www.phoronix.com/news/Linux-GPU-Type-Proposal",
-        "athor": "Michael Larabel",
-        "time_published": "Wed, 16 Dec 2026 07:19:11 -0500"
       }
     ]
   },
@@ -445,6 +445,12 @@
     "Titre de la source": "LWN.net",
     "Lien de la source": "https://lwn.net",
     "posts": [
+      {
+        "title": "Stable kernels for Saturday",
+        "link": "https://lwn.net/Articles/1115166/",
+        "athor": "corbet",
+        "time_published": "Sat, 19 Dec 2026 20:00:46 +0000"
+      },
       {
         "title": "Nocera: BlueZ news 2026",
         "link": "https://lwn.net/Articles/1115151/",
@@ -528,12 +534,6 @@
         "link": "https://lwn.net/Articles/1114185/",
         "athor": "jzb",
         "time_published": "Tue, 15 Dec 2026 14:56:23 +0000"
-      },
-      {
-        "title": "[$] Cancellation support in BPF",
-        "link": "https://lwn.net/Articles/1112695/",
-        "athor": "daroc",
-        "time_published": "Tue, 15 Dec 2026 14:50:44 +0000"
       }
     ]
   },
