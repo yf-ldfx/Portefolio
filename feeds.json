@@ -248,6 +248,54 @@
     "Lien de la source": "https://www.phoronix.com/",
     "posts": [
       {
+        "title": "GNU Linux-Libre 7.4 Released, \"Free The Firmware\" Call To Reverse Engineer More Firmware",
+        "link": "https://www.phoronix.com/news/GNU-Linux-Libre-7.4-gnu",
+        "athor": "Michael Larabel",
+        "time_published": "Sun, 20 Dec 2026 20:17:27 -0500"
+      },
+      {
+        "title": "Linux 7.4 Released With Greater Performance, AMD HDMI 2.1 By Default & New Hardware",
+        "link": "https://www.phoronix.com/news/Linux-7.4-Released",
+        "athor": "Michael Larabel",
+        "time_published": "Sun, 20 Dec 2026 15:53:35 -0500"
+      },
+      {
+        "title": "CXL 3.0's Back-Invalidate \"BI\" & HDM-DB Features Ready For Linux 7.5",
+        "link": "https://www.phoronix.com/news/CXL-3.0-Back-Invalidate-Linux",
+        "athor": "Michael Larabel",
+        "time_published": "Sun, 20 Dec 2026 15:02:14 -0500"
+      },
+      {
+        "title": "KSMBD Brings Some Very Nice Performance Improvements For Linux 7.5",
+        "link": "https://www.phoronix.com/news/Linux-7.5-KSMBD",
+        "athor": "Michael Larabel",
+        "time_published": "Sun, 20 Dec 2026 13:55:57 -0500"
+      },
+      {
+        "title": "Oxygen Labs Project Experimenting With New KDE Styling Concepts",
+        "link": "https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling",
+        "athor": "Michael Larabel",
+        "time_published": "Sun, 20 Dec 2026 06:35:22 -0500"
+      },
+      {
+        "title": "FUSE Bringing Atomic Open To Linux 7.5",
+        "link": "https://www.phoronix.com/news/Linux-7.5-FUSE",
+        "athor": "Michael Larabel",
+        "time_published": "Sun, 20 Dec 2026 06:11:42 -0500"
+      },
+      {
+        "title": "Darling Gets More Of The Older macOS Games Running On Linux Plus MacPaint 1.0",
+        "link": "https://www.phoronix.com/news/Darling-Old-macOS-Games-Linux",
+        "athor": "Michael Larabel",
+        "time_published": "Sun, 20 Dec 2026 06:01:11 -0500"
+      },
+      {
+        "title": "Nouveau Sees Last Minute Improvements/Fixes For Linux 7.5",
+        "link": "https://www.phoronix.com/news/Linux-7.5-Final-drm-misc-next",
+        "athor": "Michael Larabel",
+        "time_published": "Sun, 20 Dec 2026 05:50:25 -0500"
+      },
+      {
         "title": "Linux 7.5 To Drop Its BIOS Memory Corruption Checker - It's Been Broken 5+ Years",
         "link": "https://www.phoronix.com/news/Linux-Dropping-BIOS-Mem-Check",
         "athor": "Michael Larabel",
@@ -390,54 +438,6 @@
         "link": "https://www.phoronix.com/news/systemd-263",
         "athor": "Michael Larabel",
         "time_published": "Thu, 17 Dec 2026 10:13:01 -0500"
-      },
-      {
-        "title": "AMD GFX1260 Appears In LLVM Git For Future AMD APU With Instinct 400 Like Capabilities",
-        "link": "https://www.phoronix.com/news/AMD-GFX1260-LLVM",
-        "athor": "Michael Larabel",
-        "time_published": "Thu, 17 Dec 2026 09:35:50 -0500"
-      },
-      {
-        "title": "PHP 8.6.1 Released With Latest Critical Security Fixes",
-        "link": "https://www.phoronix.com/news/PHP-8.6.1-Released",
-        "athor": "Michael Larabel",
-        "time_published": "Thu, 17 Dec 2026 09:30:25 -0500"
-      },
-      {
-        "title": "Ubuntu Core Manager To Help In Managing Snap-Focused Ubuntu Core Setups",
-        "link": "https://www.phoronix.com/news/Ubuntu-Core-Manager",
-        "athor": "Michael Larabel",
-        "time_published": "Thu, 17 Dec 2026 08:57:41 -0500"
-      },
-      {
-        "title": "Former VirtualBox Developers Looking At Creating A Fork So It Won't \"Perish\"",
-        "link": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
-        "athor": "Michael Larabel",
-        "time_published": "Thu, 17 Dec 2026 06:21:08 -0500"
-      },
-      {
-        "title": "GCC 17 Compiler Merges ACEv2 + AVX10.3, Intel Razor Lake & Coral Rapids Support",
-        "link": "https://www.phoronix.com/news/GCC-17-Adds-Razor-Lake-Coral",
-        "athor": "Michael Larabel",
-        "time_published": "Thu, 17 Dec 2026 06:11:37 -0500"
-      },
-      {
-        "title": "Nine Months Have Now Passed Without Activity For Intel's IWD",
-        "link": "https://www.phoronix.com/news/Intel-IWD-Nine-Months-Nothing",
-        "athor": "Michael Larabel",
-        "time_published": "Thu, 17 Dec 2026 05:54:23 -0500"
-      },
-      {
-        "title": "Snapdragon X2 Powered HP OmniBook 5 16 Seeing EC Linux Driver",
-        "link": "https://www.phoronix.com/news/HP-OmniBook-5-EC-Driver",
-        "athor": "Michael Larabel",
-        "time_published": "Thu, 17 Dec 2026 05:41:34 -0500"
-      },
-      {
-        "title": "Linux 7.5 To See Many Exciting Features: AMD RDNA5, Intel GPU D Series Default, AI Agent Skills",
-        "link": "https://www.phoronix.com/news/Linux-7.5-Feature-Preview",
-        "athor": "Michael Larabel",
-        "time_published": "Wed, 16 Dec 2026 20:58:21 -0500"
       }
     ]
   },
@@ -445,6 +445,18 @@
     "Titre de la source": "LWN.net",
     "Lien de la source": "https://lwn.net",
     "posts": [
+      {
+        "title": "The 7.4 kernel has been released",
+        "link": "https://lwn.net/Articles/1115143/",
+        "athor": "corbet",
+        "time_published": "Sun, 20 Dec 2026 21:16:49 +0000"
+      },
+      {
+        "title": "Stable kernel for Sunday with one fix",
+        "link": "https://lwn.net/Articles/1115194/",
+        "athor": "jzb",
+        "time_published": "Sun, 20 Dec 2026 17:40:20 +0000"
+      },
       {
         "title": "Stable kernels for Saturday",
         "link": "https://lwn.net/Articles/1115166/",
@@ -522,18 +534,6 @@
         "link": "https://lwn.net/Articles/1114412/",
         "athor": "jzb",
         "time_published": "Wed, 16 Dec 2026 13:59:48 +0000"
-      },
-      {
-        "title": "Kdenlive 26.12 released",
-        "link": "https://lwn.net/Articles/1114207/",
-        "athor": "jzb",
-        "time_published": "Tue, 15 Dec 2026 19:11:27 +0000"
-      },
-      {
-        "title": "Local privilege escalation via AccountsService and shadow-utils",
-        "link": "https://lwn.net/Articles/1114185/",
-        "athor": "jzb",
-        "time_published": "Tue, 15 Dec 2026 14:56:23 +0000"
       }
     ]
   },
