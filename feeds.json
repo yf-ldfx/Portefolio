@@ -4,6 +4,234 @@
     "Lien de la source": "https://www.it-connect.fr",
     "posts": [
       {
+        "title": "immich 4.0 est là : connexion par passkey, photos HDR… Quelles sont les nouveautés ?",
+        "link": "https://www.it-connect.fr/immich-4-0-nouveautes/",
+        "athor": "Florian BURNEL",
+        "time_published": "Wed, 23 Dec 2026 07:50:00 +0000",
+        "tags": [
+          "Logiciel - OS",
+          "Docker",
+          "NAS",
+          "Open Source"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>immich 4.0 ajoute la connexion par passkey, les aperçus HDR et les notifications Apprise. Voici les nouveautés et les breaking changes à connaître.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/immich-4-0-nouveautes/\">immich 4.0 est là : connexion par passkey, photos HDR… Quelles sont les nouveautés ?</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Windows 11 : Microsoft va supprimer le BIOS Legacy, plus moyen de se passer de l’UEFI",
+        "link": "https://www.it-connect.fr/windows-11-fin-bios-legacy-uefi/",
+        "athor": "Florian BURNEL",
+        "time_published": "Wed, 23 Dec 2026 06:00:00 +0000",
+        "tags": [
+          "Logiciel - OS",
+          "Hyper-V",
+          "Microsoft",
+          "UEFI",
+          "Windows 11"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>La prochaine version de Windows 11 et de Windows Server ne démarrera plus en BIOS Legacy. PC, VM Hyper-V de génération 1, PXE : ce changement est impactant.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/windows-11-fin-bios-legacy-uefi/\">Windows 11 : Microsoft va supprimer le BIOS Legacy, plus moyen de se passer de l’UEFI</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "RCS2Shell : des messages RCS piégés permettaient de pirater Google Messages, sans aucun clic",
+        "link": "https://www.it-connect.fr/rcs2shell-faille-google-messages-rcs/",
+        "athor": "Florian BURNEL",
+        "time_published": "Wed, 23 Dec 2026 05:00:00 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Android",
+          "Cybersécurité",
+          "Google",
+          "Vulnérabilité"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>RCS2Shell permettait d'exécuter du code dans Google Messages avec de simples messages RCS, sans aucun clic. Voici comment vous protéger de cette faille.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/rcs2shell-faille-google-messages-rcs/\">RCS2Shell : des messages RCS piégés permettaient de pirater Google Messages, sans aucun clic</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "DigiCert : un script voleur de cartes bancaires découvert sur la page de paiement du site officiel",
+        "link": "https://www.it-connect.fr/digicert-skimmer-cartes-bancaires-quickfetch/",
+        "athor": "Florian BURNEL",
+        "time_published": "Wed, 23 Dec 2026 04:25:00 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Cyberattaque",
+          "Cybersécurité"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Un script voleur de cartes bancaires a été découvert dans le panier d'achat de DigiCert, via un service de traduction piégé. Voici ce que l'on sait.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/digicert-skimmer-cartes-bancaires-quickfetch/\">DigiCert : un script voleur de cartes bancaires découvert sur la page de paiement du site officiel</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)",
+        "link": "https://www.it-connect.fr/proxmox-ve-cve-2026-157312-console-acces-root/",
+        "athor": "Florian BURNEL",
+        "time_published": "Tue, 22 Dec 2026 23:15:02 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Cybersécurité",
+          "Proxmox",
+          "Virtualisation",
+          "Vulnérabilité"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Des failles critiques dans Proxmox VE permettent de devenir root sur l'hyperviseur à partir d'une simple console, dont la CVE-2026-157312. Les patchs sont là.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/proxmox-ve-cve-2026-157312-console-acces-root/\">Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "CCIJP : les adresses, photos et pseudos de journalistes dérobés lors d’une cyberattaque",
+        "link": "https://www.it-connect.fr/ccijp-cyberattaque-fuite-donnees-journalistes/",
+        "athor": "Florian BURNEL",
+        "time_published": "Tue, 22 Dec 2026 21:59:00 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Cyberattaque",
+          "Cybersécurité",
+          "Fuite de données"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>La CCIJP confirme une cyberattaque : adresses, photos et pseudonymes de journalistes ont été volés. 156 839 comptes sont touchés, voici ce que l'on sait.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/ccijp-cyberattaque-fuite-donnees-journalistes/\">CCIJP : les adresses, photos et pseudos de journalistes dérobés lors d’une cyberattaque</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Test VZMORE iX9 Max : un mini PC Intel Core Ultra 9 par une marque prometteuse",
+        "link": "https://www.it-connect.fr/test-vzmore-ix9-max/",
+        "athor": "Florian BURNEL",
+        "time_published": "Tue, 22 Dec 2026 20:00:00 +0000",
+        "tags": [
+          "Tests",
+          "Hardware",
+          "mini PC",
+          "Review",
+          "Test"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Test complet du VZMORE iX9 Max : Core Ultra 9 185H, 24 Go de LPDDR5, SSD 1 To PCIe 4.0, double 2,5 GbE et USB4. Performances, IA locale et avis.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/test-vzmore-ix9-max/\">Test VZMORE iX9 Max : un mini PC Intel Core Ultra 9 par une marque prometteuse</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "WhatsApp : Meta commence à déployer le chiffrement post-quantique pour vos messages",
+        "link": "https://www.it-connect.fr/whatsapp-chiffrement-post-quantique/",
+        "athor": "Florian BURNEL",
+        "time_published": "Tue, 22 Dec 2026 19:32:00 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Chiffrement",
+          "Cryptographie",
+          "Cybersécurité",
+          "WhatsApp"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Meta commence à intégrer le chiffrement post-quantique aux messages WhatsApp. Messages concernés, calendrier et raisons : voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/whatsapp-chiffrement-post-quantique/\">WhatsApp : Meta commence à déployer le chiffrement post-quantique pour vos messages</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Licence Microsoft 365 Copilot : ce qui est inclus et ce qui est facturé en Copilot Credits",
+        "link": "https://www.it-connect.fr/licence-microsoft-365-copilot-credits/",
+        "athor": "Clément HAUROGNÉ",
+        "time_published": "Tue, 22 Dec 2026 19:00:00 +0000",
+        "tags": [
+          "Microsoft 365",
+          "Copilot",
+          "IA",
+          "Microsoft"
+        ],
+        "authors": [
+          "Clément HAUROGNÉ"
+        ],
+        "summary": "<p>Que comprend la licence Microsoft 365 Copilot et quels services sont facturés en Copilot Credits ? Tarifs, modes d'achat, suivi des coûts : on fait le point.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/licence-microsoft-365-copilot-credits/\">Licence Microsoft 365 Copilot : ce qui est inclus et ce qui est facturé en Copilot Credits</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle d’un routeur sans mot de passe",
+        "link": "https://www.it-connect.fr/faille-openwrt-uhttpd-acces-root/",
+        "athor": "Florian BURNEL",
+        "time_published": "Tue, 22 Dec 2026 16:15:00 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Cybersécurité",
+          "Réseau",
+          "Routeur",
+          "Vulnérabilité"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Une faille critique vieille de 13 ans permet de prendre le contrôle d'un routeur OpenWrt sans mot de passe. Versions concernées, correctif : voici l'essentiel.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/faille-openwrt-uhttpd-acces-root/\">OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle d’un routeur sans mot de passe</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Offres de Noël chez GoDeal24 : Office 2024 Standard à 20.99€ et Windows 11 Pro à 12.25€",
+        "link": "https://www.it-connect.fr/bon-plan-des-promos-sur-les-licences-office-2021-windows-10-et-windows-11/",
+        "athor": "La Rédaction",
+        "time_published": "Tue, 22 Dec 2026 15:52:17 +0000",
+        "tags": [
+          "Bons Plans",
+          "Bon plan"
+        ],
+        "authors": [
+          "La Rédaction"
+        ],
+        "summary": "<p>Notre partenaire GoDeal24 propose une nouvelle vente flash avec des prix très intéressants sur les licences Windows 11, Office 2024 et même Windows 10 LTSC.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/bon-plan-des-promos-sur-les-licences-office-2021-windows-10-et-windows-11/\">Offres de Noël chez GoDeal24 : Office 2024 Standard à 20.99€ et Windows 11 Pro à 12.25€</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "iOS 27.3.1 : Apple corrige une faille zero-day dans l’outil de sauvegarde de l’iPhone (CVE-2026-145459)",
+        "link": "https://www.it-connect.fr/ios-27-3-1-faille-zero-day-cve-2026-145459/",
+        "athor": "Florian BURNEL",
+        "time_published": "Tue, 22 Dec 2026 15:30:27 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Apple",
+          "Cybersécurité",
+          "iOS",
+          "Vulnérabilité"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Apple a publié iOS 27.3.1 pour corriger la CVE-2026-145459, une faille zero-day dans l'outil de sauvegardes de l'iPhone et de l'iPad. Elle a été exploitée.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/ios-27-3-1-faille-zero-day-cve-2026-145459/\">iOS 27.3.1 : Apple corrige une faille zero-day dans l’outil de sauvegarde de l’iPhone (CVE-2026-145459)</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Swaks : le couteau suisse pour tester un serveur SMTP en ligne de commande",
+        "link": "https://www.it-connect.fr/swaks-tester-serveur-smtp/",
+        "athor": "Florian BURNEL",
+        "time_published": "Tue, 22 Dec 2026 08:45:00 +0000",
+        "tags": [
+          "Commandes et Système",
+          "Linux",
+          "SMTP"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Découvrez Swaks sur Linux pour tester un serveur SMTP en ligne de commande : envoyer un e-mail de test, avec ou sans pièce jointe, authentification, etc.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/swaks-tester-serveur-smtp/\">Swaks : le couteau suisse pour tester un serveur SMTP en ligne de commande</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Komodo 2.4 passe au post-quantique : où en sont Portainer, Arcane et Dockhand ?",
+        "link": "https://www.it-connect.fr/komodo-2-4-post-quantique-portainer-arcane-dockhand/",
+        "athor": "Florian BURNEL",
+        "time_published": "Tue, 22 Dec 2026 08:45:00 +0000",
+        "tags": [
+          "Logiciel - OS",
+          "Chiffrement",
+          "Cryptographie",
+          "Docker",
+          "Open Source"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Komodo 2.4 protège ses agents avec ML-KEM et ML-DSA et chiffre ses secrets. Portainer, Arcane et Dockhand en sont-ils au même point ? On fait le point !</p>\n<p>Le post <a href=\"https://www.it-connect.fr/komodo-2-4-post-quantique-portainer-arcane-dockhand/\">Komodo 2.4 passe au post-quantique : où en sont Portainer, Arcane et Dockhand ?</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
         "title": "Dirty Wrap (CVE-2026-145930) : cette faille Linux donne un accès root en une seconde",
         "link": "https://www.it-connect.fr/dirty-wrap-cve-2026-145930-faille-linux-root/",
         "athor": "Florian BURNEL",
@@ -18,239 +246,6 @@
           "Florian BURNEL"
         ],
         "summary": "<p>Dirty Wrap (CVE-2026-145930) permet à un utilisateur local de devenir root sur Linux. Systèmes affectés, correctifs, contournement : voici l'essentiel.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/dirty-wrap-cve-2026-145930-faille-linux-root/\">Dirty Wrap (CVE-2026-145930) : cette faille Linux donne un accès root en une seconde</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "GPT-6.3 Astra a aidé un étudiant à reconstituer les papiers broyés d’Epstein",
-        "link": "https://www.it-connect.fr/gpt-6-3-astra-documents-broyeur-reconstitues/",
-        "athor": "Florian BURNEL",
-        "time_published": "Tue, 22 Dec 2026 06:00:00 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Confidentialité",
-          "Cybersécurité",
-          "IA",
-          "OpenAI"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Un étudiant de Stanford a utilisé GPT-6.3 Astra pour reconstituer les papiers broyés d'Epstein, là où le FBI s'était arrêté à 22 %. Voici ce que l'on sait.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/gpt-6-3-astra-documents-broyeur-reconstitues/\">GPT-6.3 Astra a aidé un étudiant à reconstituer les papiers broyés d’Epstein</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Ivanti ITSM : le Cloud suspendu après un vol d’identifiants, des tenants Microsoft 365 visés",
-        "link": "https://www.it-connect.fr/ivanti-itsm-cyberattaque-microsoft-365/",
-        "athor": "Florian BURNEL",
-        "time_published": "Tue, 22 Dec 2026 00:39:00 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Cyberattaque",
-          "Cybersécurité",
-          "IA",
-          "Microsoft 365"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Ivanti a suspendu son service ITSM dans le Cloud. Suite à une cyberattaque, des identifiants de clients ont été dérobés et utilisés contre Microsoft 365.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/ivanti-itsm-cyberattaque-microsoft-365/\">Ivanti ITSM : le Cloud suspendu après un vol d’identifiants, des tenants Microsoft 365 visés</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Rattle : Anthropic dévoile un langage inspiré de Rust, mais pour quoi faire ?",
-        "link": "https://www.it-connect.fr/anthropic-rattle-langage-programmation-rust/",
-        "athor": "Florian BURNEL",
-        "time_published": "Mon, 21 Dec 2026 23:32:52 +0000",
-        "tags": [
-          "Logiciel - OS",
-          "Développeur",
-          "IA",
-          "Open Source"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Anthropic a publié Rattle, un langage open source inspiré de Rust, conçu pour prouver mathématiquement que le code respecte son contrat.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/anthropic-rattle-langage-programmation-rust/\">Rattle : Anthropic dévoile un langage inspiré de Rust, mais pour quoi faire ?</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source",
-        "link": "https://www.it-connect.fr/openai-gpt-6-2-cyber-firmwares/",
-        "athor": "Florian BURNEL",
-        "time_published": "Mon, 21 Dec 2026 22:34:02 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Cybersécurité",
-          "IA",
-          "OpenAI"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>GPT-6.2 Cyber, la nouvelle IA d'OpenAI spécialisée en cybersécurité, trouve des failles dans des firmwares et les corrige sans le code source.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/openai-gpt-6-2-cyber-firmwares/\">GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Linux 7.4 : Binder en Rust, ext4 plus rapide, fin d’Hyper-V 2012… Découvrez les nouveautés !",
-        "link": "https://www.it-connect.fr/linux-7-4-nouveautes-rust-binder-ext4/",
-        "athor": "Florian BURNEL",
-        "time_published": "Mon, 21 Dec 2026 21:19:00 +0000",
-        "tags": [
-          "Logiciel - OS",
-          "Android",
-          "Hyper-V",
-          "Linux",
-          "Open Source"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Linux 7.4 est disponible : le pilote Binder d'Android passe entièrement à Rust, ext4 accélère et Hyper-V 2012 est abandonné. Voici l'essentiel.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/linux-7-4-nouveautes-rust-binder-ext4/\">Linux 7.4 : Binder en Rust, ext4 plus rapide, fin d’Hyper-V 2012… Découvrez les nouveautés !</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "NetBird protège ses tunnels WireGuard avec un échange de clés post-quantique (ML-KEM)",
-        "link": "https://www.it-connect.fr/netbird-ml-kem-post-quantique-wireguard/",
-        "athor": "Florian BURNEL",
-        "time_published": "Mon, 21 Dec 2026 20:28:07 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Chiffrement",
-          "Cryptographie",
-          "VPN",
-          "WireGuard"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>NetBird 0.85 ajoute un échange de clés post-quantique ML-KEM à ses tunnels WireGuard. Voici comment activer cette option et ses limites actuelles.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/netbird-ml-kem-post-quantique-wireguard/\">NetBird protège ses tunnels WireGuard avec un échange de clés post-quantique (ML-KEM)</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Apache et mod_php : deux failles critiques vieilles de plus de 20 ans corrigées dans PHP",
-        "link": "https://www.it-connect.fr/faille-php-mod-php-cve-2026-151113-cve-2026-150630/",
-        "athor": "Florian BURNEL",
-        "time_published": "Mon, 21 Dec 2026 19:07:00 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Apache",
-          "Cybersécurité",
-          "PHP",
-          "Vulnérabilité"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Deux failles critiques de mod_php (CVE-2026-151113 et CVE-2026-150630) sont corrigées dans PHP. Voici comment savoir si votre serveur Apache est concerné.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/faille-php-mod-php-cve-2026-151113-cve-2026-150630/\">Apache et mod_php : deux failles critiques vieilles de plus de 20 ans corrigées dans PHP</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Proton Translate : le traducteur gratuit et sans logs de Proton face à Google Traduction et DeepL",
-        "link": "https://www.it-connect.fr/proton-translate-traducteur-ia-gratuit/",
-        "athor": "Florian BURNEL",
-        "time_published": "Mon, 21 Dec 2026 18:10:00 +0000",
-        "tags": [
-          "Web",
-          "Confidentialité",
-          "IA",
-          "ProtonMail"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Proton lance Proton Translate, un traducteur gratuit basé sur son IA Lumo, utilisable sans compte et sans logs. Découvrez cette alternative à DeepL et Google.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/proton-translate-traducteur-ia-gratuit/\">Proton Translate : le traducteur gratuit et sans logs de Proton face à Google Traduction et DeepL</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Keycloak : la faille critique CVE-2026-127227 serait exploitée pour pirater des comptes",
-        "link": "https://www.it-connect.fr/keycloak-cve-2026-127227-faille-exploitee/",
-        "athor": "Florian BURNEL",
-        "time_published": "Mon, 21 Dec 2026 17:30:53 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Authentification",
-          "Cybersécurité",
-          "Vulnérabilité"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>La faille critique CVE-2026-127227 permet de prendre le contrôle de comptes Keycloak, admins compris, sans mot de passe ni MFA. Voici l'essentiel à savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/keycloak-cve-2026-127227-faille-exploitee/\">Keycloak : la faille critique CVE-2026-127227 serait exploitée pour pirater des comptes</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "NAS Synology : comment le connecter à un réseau NetBird avec Docker ?",
-        "link": "https://www.it-connect.fr/netbird-synology-client-docker/",
-        "athor": "Florian BURNEL",
-        "time_published": "Mon, 21 Dec 2026 17:01:35 +0000",
-        "tags": [
-          "Stockage & NAS",
-          "Docker",
-          "NAS",
-          "Synology",
-          "VPN",
-          "WireGuard",
-          "Zero Trust"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Installez le client NetBird sur un NAS Synology avec Docker : module TUN, setup key, accès à DSM sans port ouvert et NAS en routing peer.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/netbird-synology-client-docker/\">NAS Synology : comment le connecter à un réseau NetBird avec Docker ?</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
-        "link": "https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/",
-        "athor": "Florian BURNEL",
-        "time_published": "Thu, 17 Dec 2026 15:08:21 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Cybersécurité",
-          "Fortinet",
-          "Vulnérabilité"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>La faille critique CVE-2026-142383 de FortiWeb est exploitée pour créer des comptes admins pirates, qui survivent au patch. Voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/\">FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer",
-        "link": "https://www.it-connect.fr/skillspector-auditer-securite-skills-agents-ia/",
-        "athor": "Mickael Dorigny",
-        "time_published": "Thu, 17 Dec 2026 08:15:00 +0000",
-        "tags": [
-          "Blue Team",
-          "IA",
-          "Cybersécurité",
-          "Sécurité"
-        ],
-        "authors": [
-          "Mickael Dorigny"
-        ],
-        "summary": "<p>Un skill peut-il voler vos identifiants ou exécuter du code sur votre poste ? Testez SkillSpector, le scanner open source de NVIDIA pour agents IA.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/skillspector-auditer-securite-skills-agents-ia/\">SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database",
-        "link": "https://www.it-connect.fr/oracle24shell-cve-2026-127507-oracle-database/",
-        "athor": "Florian BURNEL",
-        "time_published": "Thu, 17 Dec 2026 08:10:28 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "BDD",
-          "Cybersécurité",
-          "Vulnérabilité"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Oracle24Shell (CVE-2026-127507) permet d'exécuter des commandes sur un serveur Oracle Database sans identifiant. Elle a 24 ans : voici comment s'en protéger.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/oracle24shell-cve-2026-127507-oracle-database/\">Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en suivant les mouvements du pouce",
-        "link": "https://www.it-connect.fr/gpt-6-3-astra-code-iphone-video/",
-        "athor": "Florian BURNEL",
-        "time_published": "Thu, 17 Dec 2026 05:58:15 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Apple",
-          "Cybersécurité",
-          "iPhone",
-          "OpenAI"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>D'après la startup Intelligence, GPT-6.3 Astra a deviné en dix essais le code d'un iPhone dans 4 vidéos sur 5, écran caché. Voici ce que l'on sait.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/gpt-6-3-astra-code-iphone-video/\">GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en suivant les mouvements du pouce</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
       }
     ]
   },
@@ -258,6 +253,96 @@
     "Titre de la source": "Phoronix",
     "Lien de la source": "https://www.phoronix.com/",
     "posts": [
+      {
+        "title": "AMD EPYC Squeezing More Performance With Linux 7.5 Scheduler Update",
+        "link": "https://www.phoronix.com/news/Linux-7.5-Scheduler-Win",
+        "athor": "Michael Larabel",
+        "time_published": "Tue, 22 Dec 2026 20:32:58 -0500"
+      },
+      {
+        "title": "Microsoft Releases New LiteBox For Its Security-Focused, Open-Source Library OS",
+        "link": "https://www.phoronix.com/news/Microsoft-LiteBox-0.2",
+        "athor": "Michael Larabel",
+        "time_published": "Tue, 22 Dec 2026 17:53:00 -0500"
+      },
+      {
+        "title": "Linux 7.5 Makes Dynamic Debug Many Times Faster",
+        "link": "https://www.phoronix.com/news/Linux-7.5-Dynamic-Debug",
+        "athor": "Michael Larabel",
+        "time_published": "Tue, 22 Dec 2026 16:45:00 -0500"
+      },
+      {
+        "title": "New Media Driver In Linux 7.5 Provides Two More Options For USB HD Video Capturing",
+        "link": "https://www.phoronix.com/news/Linux-7.5-Media",
+        "athor": "Michael Larabel",
+        "time_published": "Tue, 22 Dec 2026 15:35:51 -0500"
+      },
+      {
+        "title": "Platform Profile Handling Overhauled In Linux 7.5",
+        "link": "https://www.phoronix.com/news/Linux-7.5-Platform-Profile",
+        "athor": "Michael Larabel",
+        "time_published": "Tue, 22 Dec 2026 14:50:57 -0500"
+      },
+      {
+        "title": "Apple M4 Linux Performance vs. AMD Ryzen AI vs. NVIDIA GB10 Benchmarks",
+        "link": "https://www.phoronix.com/review/apple-m4-amd-nvidia-linux",
+        "athor": "Michael Larabel",
+        "time_published": "Tue, 22 Dec 2026 10:55:27 -0500"
+      },
+      {
+        "title": "Linux 7.3 Confirmed As This Year's LTS Kernel",
+        "link": "https://www.phoronix.com/news/Linux-7.3-LTS-Confirmed",
+        "athor": "Michael Larabel",
+        "time_published": "Tue, 22 Dec 2026 09:44:02 -0500"
+      },
+      {
+        "title": "Aurora Silicon Beta Brings Linux To Apple M1 To M6 SoCs",
+        "link": "https://www.phoronix.com/news/Aurora-Silicon-Beta",
+        "athor": "Michael Larabel",
+        "time_published": "Tue, 22 Dec 2026 09:10:03 -0500"
+      },
+      {
+        "title": "Google VROOOM: New Vulkan Rust Driver In Development",
+        "link": "https://www.phoronix.com/news/Google-VROOOM-Vulkan",
+        "athor": "Michael Larabel",
+        "time_published": "Tue, 22 Dec 2026 08:39:04 -0500"
+      },
+      {
+        "title": "Linux 7.5 Power Management Enables CPPC Boost By Default, OSPM Nominal Perf Reg",
+        "link": "https://www.phoronix.com/news/Linux-7.5-Power-Management",
+        "athor": "Michael Larabel",
+        "time_published": "Tue, 22 Dec 2026 08:24:55 -0500"
+      },
+      {
+        "title": "Arch Linux AUR Will Reopen \"When It's Ready\"",
+        "link": "https://www.phoronix.com/news/Arch-Linux-AUR-When-Ready",
+        "athor": "Michael Larabel",
+        "time_published": "Tue, 22 Dec 2026 07:36:26 -0500"
+      },
+      {
+        "title": "Mesa 26.3.3 Released As One Of Their Largest Point Releases Ever",
+        "link": "https://www.phoronix.com/news/Mesa-26.3.3-Released",
+        "athor": "Michael Larabel",
+        "time_published": "Tue, 22 Dec 2026 06:17:28 -0500"
+      },
+      {
+        "title": "Linux 7.5 Kernel Will Be Compiling Faster With Latest Kbuild Optimizations",
+        "link": "https://www.phoronix.com/news/Linux-7.5-Kbuild-Perf",
+        "athor": "Michael Larabel",
+        "time_published": "Tue, 22 Dec 2026 06:09:00 -0500"
+      },
+      {
+        "title": "CachyOS Squeezing More Performance Out Of Its Linux 7.4 Kernel",
+        "link": "https://www.phoronix.com/news/CachyOS-More-LInux-7.4-Perf",
+        "athor": "Michael Larabel",
+        "time_published": "Tue, 22 Dec 2026 05:54:06 -0500"
+      },
+      {
+        "title": "Linux 7.5 Ready For New AMD CPUs With More EILVT Registers",
+        "link": "https://www.phoronix.com/news/Linux-7.5-More-AMD-EILVT",
+        "athor": "Michael Larabel",
+        "time_published": "Tue, 22 Dec 2026 05:38:19 -0500"
+      },
       {
         "title": "Linux 7.5 Prepares Attestation Subsystem",
         "link": "https://www.phoronix.com/news/Linux-7.5-Attestation-Subsystem",
@@ -359,96 +444,6 @@
         "link": "https://www.phoronix.com/news/GNU-Linux-Libre-7.4-gnu",
         "athor": "Michael Larabel",
         "time_published": "Sun, 20 Dec 2026 20:17:27 -0500"
-      },
-      {
-        "title": "Linux 7.4 Released With Greater Performance, AMD HDMI 2.1 By Default & New Hardware",
-        "link": "https://www.phoronix.com/news/Linux-7.4-Released",
-        "athor": "Michael Larabel",
-        "time_published": "Sun, 20 Dec 2026 15:53:35 -0500"
-      },
-      {
-        "title": "CXL 3.0's Back-Invalidate \"BI\" & HDM-DB Features Ready For Linux 7.5",
-        "link": "https://www.phoronix.com/news/CXL-3.0-Back-Invalidate-Linux",
-        "athor": "Michael Larabel",
-        "time_published": "Sun, 20 Dec 2026 15:02:14 -0500"
-      },
-      {
-        "title": "KSMBD Brings Some Very Nice Performance Improvements For Linux 7.5",
-        "link": "https://www.phoronix.com/news/Linux-7.5-KSMBD",
-        "athor": "Michael Larabel",
-        "time_published": "Sun, 20 Dec 2026 13:55:57 -0500"
-      },
-      {
-        "title": "Oxygen Labs Project Experimenting With New KDE Styling Concepts",
-        "link": "https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling",
-        "athor": "Michael Larabel",
-        "time_published": "Sun, 20 Dec 2026 06:35:22 -0500"
-      },
-      {
-        "title": "FUSE Bringing Atomic Open To Linux 7.5",
-        "link": "https://www.phoronix.com/news/Linux-7.5-FUSE",
-        "athor": "Michael Larabel",
-        "time_published": "Sun, 20 Dec 2026 06:11:42 -0500"
-      },
-      {
-        "title": "Darling Gets More Of The Older macOS Games Running On Linux Plus MacPaint 1.0",
-        "link": "https://www.phoronix.com/news/Darling-Old-macOS-Games-Linux",
-        "athor": "Michael Larabel",
-        "time_published": "Sun, 20 Dec 2026 06:01:11 -0500"
-      },
-      {
-        "title": "Nouveau Sees Last Minute Improvements/Fixes For Linux 7.5",
-        "link": "https://www.phoronix.com/news/Linux-7.5-Final-drm-misc-next",
-        "athor": "Michael Larabel",
-        "time_published": "Sun, 20 Dec 2026 05:50:25 -0500"
-      },
-      {
-        "title": "Linux 7.5 To Drop Its BIOS Memory Corruption Checker - It's Been Broken 5+ Years",
-        "link": "https://www.phoronix.com/news/Linux-Dropping-BIOS-Mem-Check",
-        "athor": "Michael Larabel",
-        "time_published": "Sat, 19 Dec 2026 20:37:47 -0500"
-      },
-      {
-        "title": "SDL 3.6 Beta Released With New APIs, Wayland Improvements",
-        "link": "https://www.phoronix.com/news/SDL-3.6-Beta",
-        "athor": "Michael Larabel",
-        "time_published": "Sat, 19 Dec 2026 15:53:11 -0500"
-      },
-      {
-        "title": "Torvalds Adjusts His Speculative Helpers: \"Pointing Fingers At Incompetent Compilers\"",
-        "link": "https://www.phoronix.com/news/Torvalds-Fixes-Speculative-Help",
-        "athor": "Michael Larabel",
-        "time_published": "Sat, 19 Dec 2026 15:35:02 -0500"
-      },
-      {
-        "title": "SVT-AV2 Available For Testing As First Open-Source AV2 Encoder",
-        "link": "https://www.phoronix.com/news/SVT-AV2-Available",
-        "athor": "Michael Larabel",
-        "time_published": "Sat, 19 Dec 2026 09:39:05 -0500"
-      },
-      {
-        "title": "Linux 7.5 AMD EDAC Driver Ready For Zen 6 Clients With ECC Memory",
-        "link": "https://www.phoronix.com/news/Linux-7.5-EDAC",
-        "athor": "Michael Larabel",
-        "time_published": "Sat, 19 Dec 2026 08:42:27 -0500"
-      },
-      {
-        "title": "Btrfs Ready With More Performance Enhancements In Linux 7.5",
-        "link": "https://www.phoronix.com/news/Linux-7.5-Btrfs",
-        "athor": "Michael Larabel",
-        "time_published": "Sat, 19 Dec 2026 08:24:15 -0500"
-      },
-      {
-        "title": "GNOME Settings Finally Has An Option For Setting Default Terminal",
-        "link": "https://www.phoronix.com/news/GNOME-Settings-Default-Terminal",
-        "athor": "Michael Larabel",
-        "time_published": "Sat, 19 Dec 2026 06:10:26 -0500"
-      },
-      {
-        "title": "Snapdragon X2 Linux Seeing Significant Performance Gains With Upcoming Kernel Patches",
-        "link": "https://www.phoronix.com/review/snapdragon-x2-linux-next",
-        "athor": "Michael Larabel",
-        "time_published": "Fri, 18 Dec 2026 10:58:03 -0500"
       }
     ]
   },
@@ -456,6 +451,42 @@
     "Titre de la source": "LWN.net",
     "Lien de la source": "https://lwn.net",
     "posts": [
+      {
+        "title": "Unpatched vulnerability affecting Forgejo instances",
+        "link": "https://lwn.net/Articles/1115798/",
+        "athor": "jzb",
+        "time_published": "Tue, 22 Dec 2026 21:55:36 +0000"
+      },
+      {
+        "title": "Zotero 11 released",
+        "link": "https://lwn.net/Articles/1115788/",
+        "athor": "jzb",
+        "time_published": "Tue, 22 Dec 2026 16:14:34 +0000"
+      },
+      {
+        "title": "[$] Finding human contributors in the age of LLMs",
+        "link": "https://lwn.net/Articles/1114205/",
+        "athor": "jzb",
+        "time_published": "Tue, 22 Dec 2026 14:47:13 +0000"
+      },
+      {
+        "title": "openSUSE governance referendum 2026 results",
+        "link": "https://lwn.net/Articles/1115784/",
+        "athor": "jzb",
+        "time_published": "Tue, 22 Dec 2026 14:45:40 +0000"
+      },
+      {
+        "title": "Stenberg: curl 2026 unwrapped with graphs",
+        "link": "https://lwn.net/Articles/1115783/",
+        "athor": "jzb",
+        "time_published": "Tue, 22 Dec 2026 14:20:24 +0000"
+      },
+      {
+        "title": "Security updates for Tuesday",
+        "link": "https://lwn.net/Articles/1115782/",
+        "athor": "jzb",
+        "time_published": "Tue, 22 Dec 2026 14:06:39 +0000"
+      },
       {
         "title": "OpenWrt 25.12.7 fixes critical vulnerability",
         "link": "https://lwn.net/Articles/1115634/",
@@ -509,42 +540,6 @@
         "link": "https://lwn.net/Articles/1115151/",
         "athor": "jzb",
         "time_published": "Fri, 18 Dec 2026 19:36:24 +0000"
-      },
-      {
-        "title": "[$] Git prepares for its 3.0 release",
-        "link": "https://lwn.net/Articles/1113183/",
-        "athor": "daroc",
-        "time_published": "Fri, 18 Dec 2026 14:53:37 +0000"
-      },
-      {
-        "title": "Linux Mint 27 released",
-        "link": "https://lwn.net/Articles/1115134/",
-        "athor": "jzb",
-        "time_published": "Fri, 18 Dec 2026 14:35:11 +0000"
-      },
-      {
-        "title": "Security updates for Friday",
-        "link": "https://lwn.net/Articles/1115133/",
-        "athor": "jzb",
-        "time_published": "Fri, 18 Dec 2026 14:20:01 +0000"
-      },
-      {
-        "title": "Systemd v263 released",
-        "link": "https://lwn.net/Articles/1114741/",
-        "athor": "jzb",
-        "time_published": "Thu, 17 Dec 2026 15:53:34 +0000"
-      },
-      {
-        "title": "[$] The trouble with FUSE mounts in user namespaces",
-        "link": "https://lwn.net/Articles/1112005/",
-        "athor": "corbet",
-        "time_published": "Thu, 17 Dec 2026 15:27:30 +0000"
-      },
-      {
-        "title": "X.Org Xservers 26.1.0 released",
-        "link": "https://lwn.net/Articles/1114733/",
-        "athor": "jzb",
-        "time_published": "Thu, 17 Dec 2026 14:57:55 +0000"
       }
     ]
   },
