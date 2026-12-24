@@ -4,6 +4,103 @@
     "Lien de la source": "https://www.it-connect.fr",
     "posts": [
       {
+        "title": "Windows XP : Microsoft remixe le fond d’écran Bliss pour Windows 11, avec une version nuit",
+        "link": "https://www.it-connect.fr/fond-ecran-bliss-windows-xp-windows-11/",
+        "athor": "Florian BURNEL",
+        "time_published": "Thu, 24 Dec 2026 06:00:00 +0000",
+        "tags": [
+          "Logiciel - OS",
+          "Microsoft",
+          "Windows 11"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Microsoft a publié deux fonds d'écran gratuits pour Windows 11, inspirés du Bliss de Windows XP : version jour, version nuit. Voici où les télécharger en 5K.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/fond-ecran-bliss-windows-xp-windows-11/\">Windows XP : Microsoft remixe le fond d’écran Bliss pour Windows 11, avec une version nuit</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Microsoft Edge pourra synchroniser vos mots de passe avec Copilot à partir de janvier 2027",
+        "link": "https://www.it-connect.fr/edge-copilot-synchronisation-mots-de-passe/",
+        "athor": "Florian BURNEL",
+        "time_published": "Wed, 23 Dec 2026 21:17:24 +0000",
+        "tags": [
+          "Web",
+          "Copilot",
+          "Edge",
+          "Microsoft",
+          "Mots de passe"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Microsoft va proposer de synchroniser les mots de passe d'Edge avec l'application Copilot dès mi-janvier 2027. Voici les réglages à vérifier en entreprise.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/edge-copilot-synchronisation-mots-de-passe/\">Microsoft Edge pourra synchroniser vos mots de passe avec Copilot à partir de janvier 2027</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
+        "link": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
+        "athor": "Florian BURNEL",
+        "time_published": "Wed, 23 Dec 2026 18:20:00 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Cybersécurité",
+          "Debian",
+          "Linux",
+          "Vulnérabilité"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>548 CVE pour le noyau Linux en une seule journée, dont une faille vieille de 14 ans dans TUN et un bug iSCSI. Voici les versions à installer.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/\">Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Claude Code : comment connecter votre compte Canva via MCP ?",
+        "link": "https://www.it-connect.fr/claude-code-comment-connecter-votre-compte-canva-via-mcp/",
+        "athor": "Mickael Dorigny",
+        "time_published": "Wed, 23 Dec 2026 17:00:00 +0000",
+        "tags": [
+          "IA",
+          "Claude",
+          "ClaudeCode"
+        ],
+        "authors": [
+          "Mickael Dorigny"
+        ],
+        "summary": "<p>Envie de créer des designs Canva depuis votre terminal ? Suivez ce guide pour configurer le serveur MCP officiel avec Claude Code.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/claude-code-comment-connecter-votre-compte-canva-via-mcp/\">Claude Code : comment connecter votre compte Canva via MCP ?</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "PowerToys 0.103 est disponible : Microsoft améliore la stabilité et la Palette de commandes",
+        "link": "https://www.it-connect.fr/powertoys-0-103-nouveautes/",
+        "athor": "Florian BURNEL",
+        "time_published": "Wed, 23 Dec 2026 10:25:00 +0000",
+        "tags": [
+          "Logiciel - OS",
+          "Microsoft",
+          "PowerToys",
+          "Windows"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>PowerToys 0.103 corrige plus de 24 bugs et blocages, ajoute un menu à la Palette de commandes et colle vos images en JPG. Voici les nouveautés.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/powertoys-0-103-nouveautes/\">PowerToys 0.103 est disponible : Microsoft améliore la stabilité et la Palette de commandes</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Magnolia : une future alternative européenne à Let’s Encrypt, avec des certificats post-quantiques gratuits",
+        "link": "https://www.it-connect.fr/magnolia-alternative-europeenne-lets-encrypt-post-quantique/",
+        "athor": "Florian BURNEL",
+        "time_published": "Wed, 23 Dec 2026 08:55:00 +0000",
+        "tags": [
+          "Web",
+          "Chiffrement",
+          "Cryptographie",
+          "HTTPS",
+          "Let's Encrypt"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Magnolia, une autorité de certification européenne, délivrera des certificats TLS post-quantiques gratuits via ACME. Voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/magnolia-alternative-europeenne-lets-encrypt-post-quantique/\">Magnolia : une future alternative européenne à Let’s Encrypt, avec des certificats post-quantiques gratuits</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
         "title": "immich 4.0 est là : connexion par passkey, photos HDR… Quelles sont les nouveautés ?",
         "link": "https://www.it-connect.fr/immich-4-0-nouveautes/",
         "athor": "Florian BURNEL",
@@ -150,102 +247,6 @@
           "Clément HAUROGNÉ"
         ],
         "summary": "<p>Que comprend la licence Microsoft 365 Copilot et quels services sont facturés en Copilot Credits ? Tarifs, modes d'achat, suivi des coûts : on fait le point.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/licence-microsoft-365-copilot-credits/\">Licence Microsoft 365 Copilot : ce qui est inclus et ce qui est facturé en Copilot Credits</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle d’un routeur sans mot de passe",
-        "link": "https://www.it-connect.fr/faille-openwrt-uhttpd-acces-root/",
-        "athor": "Florian BURNEL",
-        "time_published": "Tue, 22 Dec 2026 16:15:00 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Cybersécurité",
-          "Réseau",
-          "Routeur",
-          "Vulnérabilité"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Une faille critique vieille de 13 ans permet de prendre le contrôle d'un routeur OpenWrt sans mot de passe. Versions concernées, correctif : voici l'essentiel.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/faille-openwrt-uhttpd-acces-root/\">OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle d’un routeur sans mot de passe</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Offres de Noël chez GoDeal24 : Office 2024 Standard à 20.99€ et Windows 11 Pro à 12.25€",
-        "link": "https://www.it-connect.fr/bon-plan-des-promos-sur-les-licences-office-2021-windows-10-et-windows-11/",
-        "athor": "La Rédaction",
-        "time_published": "Tue, 22 Dec 2026 15:52:17 +0000",
-        "tags": [
-          "Bons Plans",
-          "Bon plan"
-        ],
-        "authors": [
-          "La Rédaction"
-        ],
-        "summary": "<p>Notre partenaire GoDeal24 propose une nouvelle vente flash avec des prix très intéressants sur les licences Windows 11, Office 2024 et même Windows 10 LTSC.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/bon-plan-des-promos-sur-les-licences-office-2021-windows-10-et-windows-11/\">Offres de Noël chez GoDeal24 : Office 2024 Standard à 20.99€ et Windows 11 Pro à 12.25€</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "iOS 27.3.1 : Apple corrige une faille zero-day dans l’outil de sauvegarde de l’iPhone (CVE-2026-145459)",
-        "link": "https://www.it-connect.fr/ios-27-3-1-faille-zero-day-cve-2026-145459/",
-        "athor": "Florian BURNEL",
-        "time_published": "Tue, 22 Dec 2026 15:30:27 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Apple",
-          "Cybersécurité",
-          "iOS",
-          "Vulnérabilité"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Apple a publié iOS 27.3.1 pour corriger la CVE-2026-145459, une faille zero-day dans l'outil de sauvegardes de l'iPhone et de l'iPad. Elle a été exploitée.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/ios-27-3-1-faille-zero-day-cve-2026-145459/\">iOS 27.3.1 : Apple corrige une faille zero-day dans l’outil de sauvegarde de l’iPhone (CVE-2026-145459)</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Swaks : le couteau suisse pour tester un serveur SMTP en ligne de commande",
-        "link": "https://www.it-connect.fr/swaks-tester-serveur-smtp/",
-        "athor": "Florian BURNEL",
-        "time_published": "Tue, 22 Dec 2026 08:45:00 +0000",
-        "tags": [
-          "Commandes et Système",
-          "Linux",
-          "SMTP"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Découvrez Swaks sur Linux pour tester un serveur SMTP en ligne de commande : envoyer un e-mail de test, avec ou sans pièce jointe, authentification, etc.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/swaks-tester-serveur-smtp/\">Swaks : le couteau suisse pour tester un serveur SMTP en ligne de commande</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Komodo 2.4 passe au post-quantique : où en sont Portainer, Arcane et Dockhand ?",
-        "link": "https://www.it-connect.fr/komodo-2-4-post-quantique-portainer-arcane-dockhand/",
-        "athor": "Florian BURNEL",
-        "time_published": "Tue, 22 Dec 2026 08:45:00 +0000",
-        "tags": [
-          "Logiciel - OS",
-          "Chiffrement",
-          "Cryptographie",
-          "Docker",
-          "Open Source"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Komodo 2.4 protège ses agents avec ML-KEM et ML-DSA et chiffre ses secrets. Portainer, Arcane et Dockhand en sont-ils au même point ? On fait le point !</p>\n<p>Le post <a href=\"https://www.it-connect.fr/komodo-2-4-post-quantique-portainer-arcane-dockhand/\">Komodo 2.4 passe au post-quantique : où en sont Portainer, Arcane et Dockhand ?</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Dirty Wrap (CVE-2026-145930) : cette faille Linux donne un accès root en une seconde",
-        "link": "https://www.it-connect.fr/dirty-wrap-cve-2026-145930-faille-linux-root/",
-        "athor": "Florian BURNEL",
-        "time_published": "Tue, 22 Dec 2026 07:13:00 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Cybersécurité",
-          "Linux",
-          "Vulnérabilité"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Dirty Wrap (CVE-2026-145930) permet à un utilisateur local de devenir root sur Linux. Systèmes affectés, correctifs, contournement : voici l'essentiel.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/dirty-wrap-cve-2026-145930-faille-linux-root/\">Dirty Wrap (CVE-2026-145930) : cette faille Linux donne un accès root en une seconde</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
       }
     ]
   },
@@ -253,6 +254,84 @@
     "Titre de la source": "Phoronix",
     "Lien de la source": "https://www.phoronix.com/",
     "posts": [
+      {
+        "title": "Linux 7.5 Drops Most ARM32 Board Files, Adds Apple M4 Pro/Max + M5 & Qualcomm Maili",
+        "link": "https://www.phoronix.com/news/Linux-7.5-SoC",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 23 Dec 2026 20:43:22 -0500"
+      },
+      {
+        "title": "GNU Coreutils 9.13 Released With Some Nice Performance Improvements",
+        "link": "https://www.phoronix.com/news/GNU-Coreutils-9.13",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 23 Dec 2026 18:40:08 -0500"
+      },
+      {
+        "title": "Linux 7.5 Makes Kernel Stack Traces More Straight-Away Useful With New Option",
+        "link": "https://www.phoronix.com/news/Linux-7.5-Non-MM",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 23 Dec 2026 17:02:48 -0500"
+      },
+      {
+        "title": "Running Linux On The Apple M6 Mac Mini Is Surprisingly Successful",
+        "link": "https://www.phoronix.com/review/apple-m6-mac-mini-linux",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 23 Dec 2026 14:12:07 -0500"
+      },
+      {
+        "title": "Linux 7.5 Networking Merges Initial Infrastructure For QUIC, More WiFi 8",
+        "link": "https://www.phoronix.com/news/Linux-7.5-Networking",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 23 Dec 2026 12:24:15 -0500"
+      },
+      {
+        "title": "MGLRU-FG Makes It Into Linux 7.5 For Some Very Nice Performance Gains",
+        "link": "https://www.phoronix.com/news/Linux-7.5-MGLRU-FG",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 23 Dec 2026 10:55:15 -0500"
+      },
+      {
+        "title": "Windows 11 Arm64 vs. Linux Performance On The Qualcomm Snapdragon X2 Elite Extreme",
+        "link": "https://www.phoronix.com/review/windows-linux-arm64-snapdragon-x2",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 23 Dec 2026 09:25:10 -0500"
+      },
+      {
+        "title": "AI Assistant Helps Uncover New GCC Compiler Optimizations For Old AMD Bulldozer CPUs",
+        "link": "https://www.phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 23 Dec 2026 08:40:29 -0500"
+      },
+      {
+        "title": "HDMI 2.1 FRL Open-Source Patches Posted For Rockchip RK3576 and RK3588 SoCs",
+        "link": "https://www.phoronix.com/news/HDMI-2.1-FRL-Rockchip",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 23 Dec 2026 08:30:28 -0500"
+      },
+      {
+        "title": "Linux 7.5 IOMMU Fixes A Big NVMe Throughput Regression Since Linux 7.3",
+        "link": "https://www.phoronix.com/news/Linux-7.5-IOMMU",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 23 Dec 2026 07:42:22 -0500"
+      },
+      {
+        "title": "Linux Live Update Orchestrator Now Supports Preserving PCI Devices Across Kernel Updates",
+        "link": "https://www.phoronix.com/news/Linux-7.5-LUO",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 23 Dec 2026 06:08:38 -0500"
+      },
+      {
+        "title": "Linux 7.5 Introduces RXArray Module As Part Of New Rust Code",
+        "link": "https://www.phoronix.com/news/Linux-7.5-Rust",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 23 Dec 2026 05:55:00 -0500"
+      },
+      {
+        "title": "MSI Mystic Light Driver, Razer Fan Driver & Other New Sensor Support In Linux 7.5",
+        "link": "https://www.phoronix.com/news/Linux-7.5-HWMON",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 23 Dec 2026 05:41:42 -0500"
+      },
       {
         "title": "AMD EPYC Squeezing More Performance With Linux 7.5 Scheduler Update",
         "link": "https://www.phoronix.com/news/Linux-7.5-Scheduler-Win",
@@ -366,84 +445,6 @@
         "link": "https://www.phoronix.com/news/Linux-7.5-No-Zen-6-VMScape",
         "athor": "Michael Larabel",
         "time_published": "Mon, 21 Dec 2026 17:42:29 -0500"
-      },
-      {
-        "title": "Linux Now 2~3x Faster For Writing To Cheap USB Flash Drives With FAT32",
-        "link": "https://www.phoronix.com/news/Linux-Faster-Writes-Cheap-Flash",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 21 Dec 2026 15:06:31 -0500"
-      },
-      {
-        "title": "Linux 7.5 Gets Rid Of The Long Obsolete OMFS File-System",
-        "link": "https://www.phoronix.com/news/Linux-7.5-Drops-OMFS",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 21 Dec 2026 14:35:22 -0500"
-      },
-      {
-        "title": "Git 2.98 Released In Closing In On Git 3.0",
-        "link": "https://www.phoronix.com/news/Git-2.98-Released",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 21 Dec 2026 12:51:08 -0500"
-      },
-      {
-        "title": "Faster 4K Direct I/O Reads With Linux 7.5",
-        "link": "https://www.phoronix.com/news/Linux-7.5-Faster-4K-Direct-Read",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 21 Dec 2026 12:39:53 -0500"
-      },
-      {
-        "title": "UK IPO Opinions Sought In DisplayLink Patent Dispute With Open-Source Vino Driver",
-        "link": "https://www.phoronix.com/news/DisplayLink-Vino-UK-IPO-Opinion",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 21 Dec 2026 12:17:51 -0500"
-      },
-      {
-        "title": "Benchmarking The AI+Rust Created NVDRIVER Against Nouveau vs. NVIDIA R620 Linux GPU Drivers",
-        "link": "https://www.phoronix.com/review/nvdriver-benchmarks",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 21 Dec 2026 09:40:00 -0500"
-      },
-      {
-        "title": "Linux 7.5 Introducing The Ability To Create + Open Directory In One Go",
-        "link": "https://www.phoronix.com/news/Linux-7.5-Create-Open-Directory",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 21 Dec 2026 08:27:57 -0500"
-      },
-      {
-        "title": "AMD's Open-Source FastFlowLM 1.0.17 Now Fully MIT Licensed Throughout",
-        "link": "https://www.phoronix.com/news/AMD-FastFlowLM-1.0.17",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 21 Dec 2026 07:37:32 -0500"
-      },
-      {
-        "title": "Linux 7.5 Makes It 8~21% Faster Listing Big Directories",
-        "link": "https://www.phoronix.com/news/Linux-7.5-Listing-Big-Directory",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 21 Dec 2026 06:22:00 -0500"
-      },
-      {
-        "title": "Darktable 5.8 Released With Wayland Wide Gamut & HDR Support, MCP Server",
-        "link": "https://www.phoronix.com/news/Darktable-5.8-Released",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 21 Dec 2026 06:18:51 -0500"
-      },
-      {
-        "title": "Linux 7.5 Merges Optimization Yielding 18x Time Reduction For Landlock Operation",
-        "link": "https://www.phoronix.com/news/Linux-7.5-Landlock-18x",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 21 Dec 2026 06:07:20 -0500"
-      },
-      {
-        "title": "Intel oneDNN 3.15 Promotes RISC-V From Experimental To Production",
-        "link": "https://www.phoronix.com/news/Intel-oneDNN-3.15",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 21 Dec 2026 05:50:41 -0500"
-      },
-      {
-        "title": "GNU Linux-Libre 7.4 Released, \"Free The Firmware\" Call To Reverse Engineer More Firmware",
-        "link": "https://www.phoronix.com/news/GNU-Linux-Libre-7.4-gnu",
-        "athor": "Michael Larabel",
-        "time_published": "Sun, 20 Dec 2026 20:17:27 -0500"
       }
     ]
   },
@@ -451,6 +452,42 @@
     "Titre de la source": "LWN.net",
     "Lien de la source": "https://lwn.net",
     "posts": [
+      {
+        "title": "[$] LWN.net Weekly Edition for December 24, 2026",
+        "link": "https://lwn.net/Articles/1114481/",
+        "athor": "jzb",
+        "time_published": "Thu, 24 Dec 2026 02:04:13 +0000"
+      },
+      {
+        "title": "[$] LWN's 2026 retrospective",
+        "link": "https://lwn.net/Articles/1113188/",
+        "athor": "corbet",
+        "time_published": "Wed, 23 Dec 2026 17:30:02 +0000"
+      },
+      {
+        "title": "[$] 25 years of iterables and iterators in Python",
+        "link": "https://lwn.net/Articles/1115141/",
+        "athor": "jake",
+        "time_published": "Wed, 23 Dec 2026 14:38:37 +0000"
+      },
+      {
+        "title": "Larson: How does your timezone affect CVE dwell times?",
+        "link": "https://lwn.net/Articles/1116171/",
+        "athor": "jzb",
+        "time_published": "Wed, 23 Dec 2026 14:37:56 +0000"
+      },
+      {
+        "title": "Security updates for Wednesday",
+        "link": "https://lwn.net/Articles/1116170/",
+        "athor": "jzb",
+        "time_published": "Wed, 23 Dec 2026 14:11:12 +0000"
+      },
+      {
+        "title": "Two stable kernels to spread holiday cheer",
+        "link": "https://lwn.net/Articles/1115828/",
+        "athor": "jzb",
+        "time_published": "Wed, 23 Dec 2026 14:01:53 +0000"
+      },
       {
         "title": "Unpatched vulnerability affecting Forgejo instances",
         "link": "https://lwn.net/Articles/1115798/",
@@ -504,42 +541,6 @@
         "link": "https://lwn.net/Articles/1114209/",
         "athor": "corbet",
         "time_published": "Mon, 21 Dec 2026 15:19:30 +0000"
-      },
-      {
-        "title": "Darktable 5.8.0 released",
-        "link": "https://lwn.net/Articles/1115620/",
-        "athor": "jzb",
-        "time_published": "Mon, 21 Dec 2026 14:25:28 +0000"
-      },
-      {
-        "title": "Security updates for Monday",
-        "link": "https://lwn.net/Articles/1115619/",
-        "athor": "jzb",
-        "time_published": "Mon, 21 Dec 2026 14:15:50 +0000"
-      },
-      {
-        "title": "The 7.4 kernel has been released",
-        "link": "https://lwn.net/Articles/1115143/",
-        "athor": "corbet",
-        "time_published": "Sun, 20 Dec 2026 21:16:49 +0000"
-      },
-      {
-        "title": "Stable kernel for Sunday with one fix",
-        "link": "https://lwn.net/Articles/1115194/",
-        "athor": "jzb",
-        "time_published": "Sun, 20 Dec 2026 17:40:20 +0000"
-      },
-      {
-        "title": "Stable kernels for Saturday",
-        "link": "https://lwn.net/Articles/1115166/",
-        "athor": "corbet",
-        "time_published": "Sat, 19 Dec 2026 20:00:46 +0000"
-      },
-      {
-        "title": "Nocera: BlueZ news 2026",
-        "link": "https://lwn.net/Articles/1115151/",
-        "athor": "jzb",
-        "time_published": "Fri, 18 Dec 2026 19:36:24 +0000"
       }
     ]
   },
