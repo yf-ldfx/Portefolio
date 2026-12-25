@@ -255,6 +255,102 @@
     "Lien de la source": "https://www.phoronix.com/",
     "posts": [
       {
+        "title": "SVT-AV2 v0.1 Tagged As First Official Release",
+        "link": "https://www.phoronix.com/news/SVT-AV2-0.1",
+        "athor": "Michael Larabel",
+        "time_published": "Fri, 25 Dec 2026 02:00:00 -0500"
+      },
+      {
+        "title": "Happy Holidays 2026",
+        "link": "https://www.phoronix.com/news/Happy-Holidays-2026",
+        "athor": "Michael Larabel",
+        "time_published": "Fri, 25 Dec 2026 00:00:01 -0500"
+      },
+      {
+        "title": "Distrobox 2.0 Released Following Rewrite In Go",
+        "link": "https://www.phoronix.com/news/Distrobox-2.0-Released",
+        "athor": "Michael Larabel",
+        "time_published": "Fri, 25 Dec 2026 00:00:00 -0500"
+      },
+      {
+        "title": "LZ4 Faces A Deluge Of AI Changes: Big Performance Gains But Big Long-Term Concerns",
+        "link": "https://www.phoronix.com/news/LZ4-1.12-Released",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 24 Dec 2026 19:27:39 -0500"
+      },
+      {
+        "title": "67 Lines Of Code Deleted In Linux 7.5 Helps Performance For AMD Zen 4 & Older",
+        "link": "https://www.phoronix.com/news/Linux-7.5-x86-mm",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 24 Dec 2026 17:36:25 -0500"
+      },
+      {
+        "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma",
+        "link": "https://www.phoronix.com/news/KDE-Tokamak-Design-Style",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 24 Dec 2026 15:50:00 -0500"
+      },
+      {
+        "title": "Coreboot 26.12 Released With Updated AI Rules, New AMD EPYC Motherboards",
+        "link": "https://www.phoronix.com/news/Coreboot-26.12-Released",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 24 Dec 2026 15:35:27 -0500"
+      },
+      {
+        "title": "New ARM/ARM64 CRC Optimizations Merged For Linux 7.5",
+        "link": "https://www.phoronix.com/news/Linux-7.5-CRC",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 24 Dec 2026 13:41:19 -0500"
+      },
+      {
+        "title": "CachyOS Ending 2026 With Some Performance Improvements, Some Regressions",
+        "link": "https://www.phoronix.com/review/cachyos-december-2026",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 24 Dec 2026 10:18:15 -0500"
+      },
+      {
+        "title": "Rust 1.101 Released With Per-Function Configurable Optimizations",
+        "link": "https://www.phoronix.com/news/Rust-1.101",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 24 Dec 2026 09:25:48 -0500"
+      },
+      {
+        "title": "AMD Explores Upstreaming HIPIFY Into LLVM",
+        "link": "https://www.phoronix.com/news/AMD-HIPIFY-Upstream-LLVM-RFC",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 24 Dec 2026 09:11:22 -0500"
+      },
+      {
+        "title": "Linux 7.5 Lands Improvement For File Deduplication Tools",
+        "link": "https://www.phoronix.com/news/Linux-7.5-File-Dedupe",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 24 Dec 2026 08:50:36 -0500"
+      },
+      {
+        "title": "Mediated vGPU Driver For NVIDIA GSP-Based GPUs Rejected For The Linux Kernel",
+        "link": "https://www.phoronix.com/news/Mediated-vGPU-Driver-No",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 24 Dec 2026 08:03:59 -0500"
+      },
+      {
+        "title": "Linux 7.5 Adds Ability To Dump Data To SPI Memory During Kernel Panic",
+        "link": "https://www.phoronix.com/news/Linux-7.5-SPI",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 24 Dec 2026 06:12:57 -0500"
+      },
+      {
+        "title": "Mold 3.1 High Speed Linker Now Supports macOS & Windows With Very Fast Results",
+        "link": "https://www.phoronix.com/news/Mold-3.1-Linker",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 24 Dec 2026 05:59:11 -0500"
+      },
+      {
+        "title": "Linux 7.5 Power Supply Code Introduces Liquid Detection",
+        "link": "https://www.phoronix.com/news/Linux-Power-Liquid-Detection",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 24 Dec 2026 05:51:01 -0500"
+      },
+      {
         "title": "Linux 7.5 Drops Most ARM32 Board Files, Adds Apple M4 Pro/Max + M5 & Qualcomm Maili",
         "link": "https://www.phoronix.com/news/Linux-7.5-SoC",
         "athor": "Michael Larabel",
@@ -349,102 +445,6 @@
         "link": "https://www.phoronix.com/news/Linux-7.5-Dynamic-Debug",
         "athor": "Michael Larabel",
         "time_published": "Tue, 22 Dec 2026 16:45:00 -0500"
-      },
-      {
-        "title": "New Media Driver In Linux 7.5 Provides Two More Options For USB HD Video Capturing",
-        "link": "https://www.phoronix.com/news/Linux-7.5-Media",
-        "athor": "Michael Larabel",
-        "time_published": "Tue, 22 Dec 2026 15:35:51 -0500"
-      },
-      {
-        "title": "Platform Profile Handling Overhauled In Linux 7.5",
-        "link": "https://www.phoronix.com/news/Linux-7.5-Platform-Profile",
-        "athor": "Michael Larabel",
-        "time_published": "Tue, 22 Dec 2026 14:50:57 -0500"
-      },
-      {
-        "title": "Apple M4 Linux Performance vs. AMD Ryzen AI vs. NVIDIA GB10 Benchmarks",
-        "link": "https://www.phoronix.com/review/apple-m4-amd-nvidia-linux",
-        "athor": "Michael Larabel",
-        "time_published": "Tue, 22 Dec 2026 10:55:27 -0500"
-      },
-      {
-        "title": "Linux 7.3 Confirmed As This Year's LTS Kernel",
-        "link": "https://www.phoronix.com/news/Linux-7.3-LTS-Confirmed",
-        "athor": "Michael Larabel",
-        "time_published": "Tue, 22 Dec 2026 09:44:02 -0500"
-      },
-      {
-        "title": "Aurora Silicon Beta Brings Linux To Apple M1 To M6 SoCs",
-        "link": "https://www.phoronix.com/news/Aurora-Silicon-Beta",
-        "athor": "Michael Larabel",
-        "time_published": "Tue, 22 Dec 2026 09:10:03 -0500"
-      },
-      {
-        "title": "Google VROOOM: New Vulkan Rust Driver In Development",
-        "link": "https://www.phoronix.com/news/Google-VROOOM-Vulkan",
-        "athor": "Michael Larabel",
-        "time_published": "Tue, 22 Dec 2026 08:39:04 -0500"
-      },
-      {
-        "title": "Linux 7.5 Power Management Enables CPPC Boost By Default, OSPM Nominal Perf Reg",
-        "link": "https://www.phoronix.com/news/Linux-7.5-Power-Management",
-        "athor": "Michael Larabel",
-        "time_published": "Tue, 22 Dec 2026 08:24:55 -0500"
-      },
-      {
-        "title": "Arch Linux AUR Will Reopen \"When It's Ready\"",
-        "link": "https://www.phoronix.com/news/Arch-Linux-AUR-When-Ready",
-        "athor": "Michael Larabel",
-        "time_published": "Tue, 22 Dec 2026 07:36:26 -0500"
-      },
-      {
-        "title": "Mesa 26.3.3 Released As One Of Their Largest Point Releases Ever",
-        "link": "https://www.phoronix.com/news/Mesa-26.3.3-Released",
-        "athor": "Michael Larabel",
-        "time_published": "Tue, 22 Dec 2026 06:17:28 -0500"
-      },
-      {
-        "title": "Linux 7.5 Kernel Will Be Compiling Faster With Latest Kbuild Optimizations",
-        "link": "https://www.phoronix.com/news/Linux-7.5-Kbuild-Perf",
-        "athor": "Michael Larabel",
-        "time_published": "Tue, 22 Dec 2026 06:09:00 -0500"
-      },
-      {
-        "title": "CachyOS Squeezing More Performance Out Of Its Linux 7.4 Kernel",
-        "link": "https://www.phoronix.com/news/CachyOS-More-LInux-7.4-Perf",
-        "athor": "Michael Larabel",
-        "time_published": "Tue, 22 Dec 2026 05:54:06 -0500"
-      },
-      {
-        "title": "Linux 7.5 Ready For New AMD CPUs With More EILVT Registers",
-        "link": "https://www.phoronix.com/news/Linux-7.5-More-AMD-EILVT",
-        "athor": "Michael Larabel",
-        "time_published": "Tue, 22 Dec 2026 05:38:19 -0500"
-      },
-      {
-        "title": "Linux 7.5 Prepares Attestation Subsystem",
-        "link": "https://www.phoronix.com/news/Linux-7.5-Attestation-Subsystem",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 21 Dec 2026 21:00:44 -0500"
-      },
-      {
-        "title": "Linux 7.5 KCSAN To Help Detect Data Races In The Rust Kernel Code",
-        "link": "https://www.phoronix.com/news/Linux-7.5-KCSAN-Rust",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 21 Dec 2026 20:35:15 -0500"
-      },
-      {
-        "title": "Intel's Open-Source Mesa Graphics Driver Code Enables FP8 For Nova Lake P / Xe35",
-        "link": "https://www.phoronix.com/news/Intel-Mesa-Xe35-FP8",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 21 Dec 2026 20:20:02 -0500"
-      },
-      {
-        "title": "Linux 7.5 Merges Change To Confirm AMD Zen 6 CPUs Not Affected By VMScape",
-        "link": "https://www.phoronix.com/news/Linux-7.5-No-Zen-6-VMScape",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 21 Dec 2026 17:42:29 -0500"
       }
     ]
   },
@@ -452,6 +452,30 @@
     "Titre de la source": "LWN.net",
     "Lien de la source": "https://lwn.net",
     "posts": [
+      {
+        "title": "Rust version 1.101.0 released",
+        "link": "https://lwn.net/Articles/1116414/",
+        "athor": "daroc",
+        "time_published": "Thu, 24 Dec 2026 16:03:22 +0000"
+      },
+      {
+        "title": "[$] The beginning of the 7.5 merge window",
+        "link": "https://lwn.net/Articles/1115624/",
+        "athor": "corbet",
+        "time_published": "Thu, 24 Dec 2026 14:26:02 +0000"
+      },
+      {
+        "title": "GNU coreutils 9.13 released",
+        "link": "https://lwn.net/Articles/1116407/",
+        "athor": "jzb",
+        "time_published": "Thu, 24 Dec 2026 14:25:36 +0000"
+      },
+      {
+        "title": "Security updates for Thursday",
+        "link": "https://lwn.net/Articles/1116405/",
+        "athor": "jzb",
+        "time_published": "Thu, 24 Dec 2026 14:03:54 +0000"
+      },
       {
         "title": "[$] LWN.net Weekly Edition for December 24, 2026",
         "link": "https://lwn.net/Articles/1114481/",
@@ -517,30 +541,6 @@
         "link": "https://lwn.net/Articles/1115783/",
         "athor": "jzb",
         "time_published": "Tue, 22 Dec 2026 14:20:24 +0000"
-      },
-      {
-        "title": "Security updates for Tuesday",
-        "link": "https://lwn.net/Articles/1115782/",
-        "athor": "jzb",
-        "time_published": "Tue, 22 Dec 2026 14:06:39 +0000"
-      },
-      {
-        "title": "OpenWrt 25.12.7 fixes critical vulnerability",
-        "link": "https://lwn.net/Articles/1115634/",
-        "athor": "jzb",
-        "time_published": "Mon, 21 Dec 2026 19:48:17 +0000"
-      },
-      {
-        "title": "Git 2.98.0 released",
-        "link": "https://lwn.net/Articles/1115628/",
-        "athor": "jzb",
-        "time_published": "Mon, 21 Dec 2026 18:07:43 +0000"
-      },
-      {
-        "title": "[$] Some 7.4 kernel development statistics",
-        "link": "https://lwn.net/Articles/1114209/",
-        "athor": "corbet",
-        "time_published": "Mon, 21 Dec 2026 15:19:30 +0000"
       }
     ]
   },
