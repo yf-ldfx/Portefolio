@@ -4,6 +4,22 @@
     "Lien de la source": "https://www.it-connect.fr",
     "posts": [
       {
+        "title": "Microsoft Patch Tuesday : retour sur 2026, une année exceptionnelle avec 6 498 failles corrigées",
+        "link": "https://www.it-connect.fr/patch-tuesday-bilan-2026/",
+        "athor": "Florian BURNEL",
+        "time_published": "Sat, 26 Dec 2026 07:00:00 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Cybersécurité",
+          "Microsoft",
+          "Patch Tuesday"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>En 2026, Microsoft a corrigé 6 498 failles lors de ses Patch Tuesday, près de six fois plus qu'en 2025. Bilan chiffré, graphiques et prévisions pour 2027.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/patch-tuesday-bilan-2026/\">Microsoft Patch Tuesday : retour sur 2026, une année exceptionnelle avec 6 498 failles corrigées</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
         "title": "Windows XP : Microsoft remixe le fond d’écran Bliss pour Windows 11, avec une version nuit",
         "link": "https://www.it-connect.fr/fond-ecran-bliss-windows-xp-windows-11/",
         "athor": "Florian BURNEL",
@@ -231,22 +247,6 @@
           "Florian BURNEL"
         ],
         "summary": "<p>Meta commence à intégrer le chiffrement post-quantique aux messages WhatsApp. Messages concernés, calendrier et raisons : voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/whatsapp-chiffrement-post-quantique/\">WhatsApp : Meta commence à déployer le chiffrement post-quantique pour vos messages</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Licence Microsoft 365 Copilot : ce qui est inclus et ce qui est facturé en Copilot Credits",
-        "link": "https://www.it-connect.fr/licence-microsoft-365-copilot-credits/",
-        "athor": "Clément HAUROGNÉ",
-        "time_published": "Tue, 22 Dec 2026 19:00:00 +0000",
-        "tags": [
-          "Microsoft 365",
-          "Copilot",
-          "IA",
-          "Microsoft"
-        ],
-        "authors": [
-          "Clément HAUROGNÉ"
-        ],
-        "summary": "<p>Que comprend la licence Microsoft 365 Copilot et quels services sont facturés en Copilot Credits ? Tarifs, modes d'achat, suivi des coûts : on fait le point.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/licence-microsoft-365-copilot-credits/\">Licence Microsoft 365 Copilot : ce qui est inclus et ce qui est facturé en Copilot Credits</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
       }
     ]
   },
@@ -255,16 +255,58 @@
     "Lien de la source": "https://www.phoronix.com/",
     "posts": [
       {
-        "title": "SVT-AV2 v0.1 Tagged As First Official Release",
-        "link": "https://www.phoronix.com/news/SVT-AV2-0.1",
+        "title": "Linux 7.5 Hears A Lot Of Sound Driver Activity From AI/LLMs",
+        "link": "https://www.phoronix.com/news/Linux-7.5-Sound",
         "athor": "Michael Larabel",
-        "time_published": "Fri, 25 Dec 2026 02:00:00 -0500"
+        "time_published": "Fri, 25 Dec 2026 20:38:36 -0500"
+      },
+      {
+        "title": "Google's GFXSTREAM For Vulkan In VMs Removed For Mesa 27.0 To Focus On Venus",
+        "link": "https://www.phoronix.com/news/Mesa-27.0-Drops-GFXSTREAM",
+        "athor": "Michael Larabel",
+        "time_published": "Fri, 25 Dec 2026 15:45:15 -0500"
+      },
+      {
+        "title": "AMD Enhanced SMT Protection For Guest VMs Now Present In Linux 7.5",
+        "link": "https://www.phoronix.com/news/AMD-Guest-ESMTP-Linux-7.5",
+        "athor": "Michael Larabel",
+        "time_published": "Fri, 25 Dec 2026 13:35:51 -0500"
+      },
+      {
+        "title": "OpenZFS 2.4 vs. Bcachefs 1.40 vs. Linux 7.4's EXT4 / F2FS / Btrfs / XFS Benchmarks",
+        "link": "https://www.phoronix.com/review/bcachefs-openzfs-2026",
+        "athor": "Michael Larabel",
+        "time_published": "Fri, 25 Dec 2026 10:28:00 -0500"
+      },
+      {
+        "title": "Ruby 4.1 Released With Faster ZJIT, Lower RAM Use & PQC",
+        "link": "https://www.phoronix.com/news/Ruby-4.1-Released",
+        "athor": "Michael Larabel",
+        "time_published": "Fri, 25 Dec 2026 09:00:00 -0500"
       },
       {
         "title": "Happy Holidays 2026",
         "link": "https://www.phoronix.com/news/Happy-Holidays-2026",
         "athor": "Michael Larabel",
-        "time_published": "Fri, 25 Dec 2026 00:00:01 -0500"
+        "time_published": "Fri, 25 Dec 2026 08:45:01 -0500"
+      },
+      {
+        "title": "Linux 7.5 Adapts To Intel TDX Modules Growing Too Large",
+        "link": "https://www.phoronix.com/news/Linux-7.5-Intel-TDX",
+        "athor": "Michael Larabel",
+        "time_published": "Fri, 25 Dec 2026 08:29:00 -0500"
+      },
+      {
+        "title": "Linux 7.5 Finally Makes It Easy To Check RISC-V RVA23 Support",
+        "link": "https://www.phoronix.com/news/Linux-7.5-RISC-V",
+        "athor": "Michael Larabel",
+        "time_published": "Fri, 25 Dec 2026 08:08:00 -0500"
+      },
+      {
+        "title": "SVT-AV2 v0.1 Tagged As First Official Release",
+        "link": "https://www.phoronix.com/news/SVT-AV2-0.1",
+        "athor": "Michael Larabel",
+        "time_published": "Fri, 25 Dec 2026 02:00:00 -0500"
       },
       {
         "title": "Distrobox 2.0 Released Following Rewrite In Go",
@@ -403,48 +445,6 @@
         "link": "https://www.phoronix.com/news/HDMI-2.1-FRL-Rockchip",
         "athor": "Michael Larabel",
         "time_published": "Wed, 23 Dec 2026 08:30:28 -0500"
-      },
-      {
-        "title": "Linux 7.5 IOMMU Fixes A Big NVMe Throughput Regression Since Linux 7.3",
-        "link": "https://www.phoronix.com/news/Linux-7.5-IOMMU",
-        "athor": "Michael Larabel",
-        "time_published": "Wed, 23 Dec 2026 07:42:22 -0500"
-      },
-      {
-        "title": "Linux Live Update Orchestrator Now Supports Preserving PCI Devices Across Kernel Updates",
-        "link": "https://www.phoronix.com/news/Linux-7.5-LUO",
-        "athor": "Michael Larabel",
-        "time_published": "Wed, 23 Dec 2026 06:08:38 -0500"
-      },
-      {
-        "title": "Linux 7.5 Introduces RXArray Module As Part Of New Rust Code",
-        "link": "https://www.phoronix.com/news/Linux-7.5-Rust",
-        "athor": "Michael Larabel",
-        "time_published": "Wed, 23 Dec 2026 05:55:00 -0500"
-      },
-      {
-        "title": "MSI Mystic Light Driver, Razer Fan Driver & Other New Sensor Support In Linux 7.5",
-        "link": "https://www.phoronix.com/news/Linux-7.5-HWMON",
-        "athor": "Michael Larabel",
-        "time_published": "Wed, 23 Dec 2026 05:41:42 -0500"
-      },
-      {
-        "title": "AMD EPYC Squeezing More Performance With Linux 7.5 Scheduler Update",
-        "link": "https://www.phoronix.com/news/Linux-7.5-Scheduler-Win",
-        "athor": "Michael Larabel",
-        "time_published": "Tue, 22 Dec 2026 20:32:58 -0500"
-      },
-      {
-        "title": "Microsoft Releases New LiteBox For Its Security-Focused, Open-Source Library OS",
-        "link": "https://www.phoronix.com/news/Microsoft-LiteBox-0.2",
-        "athor": "Michael Larabel",
-        "time_published": "Tue, 22 Dec 2026 17:53:00 -0500"
-      },
-      {
-        "title": "Linux 7.5 Makes Dynamic Debug Many Times Faster",
-        "link": "https://www.phoronix.com/news/Linux-7.5-Dynamic-Debug",
-        "athor": "Michael Larabel",
-        "time_published": "Tue, 22 Dec 2026 16:45:00 -0500"
       }
     ]
   },
@@ -452,6 +452,24 @@
     "Titre de la source": "LWN.net",
     "Lien de la source": "https://lwn.net",
     "posts": [
+      {
+        "title": "Ruby 4.1 released",
+        "link": "https://lwn.net/Articles/1116502/",
+        "athor": "jzb",
+        "time_published": "Fri, 25 Dec 2026 17:25:31 +0000"
+      },
+      {
+        "title": "Anacron backdoor discovered in Debian",
+        "link": "https://lwn.net/Articles/1116500/",
+        "athor": "jzb",
+        "time_published": "Fri, 25 Dec 2026 17:18:31 +0000"
+      },
+      {
+        "title": "Security updates for Friday",
+        "link": "https://lwn.net/Articles/1116495/",
+        "athor": "jzb",
+        "time_published": "Fri, 25 Dec 2026 14:24:02 +0000"
+      },
       {
         "title": "Rust version 1.101.0 released",
         "link": "https://lwn.net/Articles/1116414/",
@@ -523,24 +541,6 @@
         "link": "https://lwn.net/Articles/1115788/",
         "athor": "jzb",
         "time_published": "Tue, 22 Dec 2026 16:14:34 +0000"
-      },
-      {
-        "title": "[$] Finding human contributors in the age of LLMs",
-        "link": "https://lwn.net/Articles/1114205/",
-        "athor": "jzb",
-        "time_published": "Tue, 22 Dec 2026 14:47:13 +0000"
-      },
-      {
-        "title": "openSUSE governance referendum 2026 results",
-        "link": "https://lwn.net/Articles/1115784/",
-        "athor": "jzb",
-        "time_published": "Tue, 22 Dec 2026 14:45:40 +0000"
-      },
-      {
-        "title": "Stenberg: curl 2026 unwrapped with graphs",
-        "link": "https://lwn.net/Articles/1115783/",
-        "athor": "jzb",
-        "time_published": "Tue, 22 Dec 2026 14:20:24 +0000"
       }
     ]
   },
