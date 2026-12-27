@@ -4,6 +4,54 @@
     "Lien de la source": "https://www.it-connect.fr",
     "posts": [
       {
+        "title": "Kali Linux 2026.4 : GNOME 51, cinq nouveaux outils… Découvrez les nouveautés !",
+        "link": "https://www.it-connect.fr/kali-linux-2026-4-nouveautes/",
+        "athor": "Florian BURNEL",
+        "time_published": "Sat, 26 Dec 2026 22:00:00 +0000",
+        "tags": [
+          "Logiciel - OS",
+          "Cybersécurité",
+          "Kali Linux"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Kali Linux 2026.4 est disponible avec GNOME 51, un menu des applications repensé et cinq nouveaux outils. Voici les nouveautés et la mise à jour à faire.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/kali-linux-2026-4-nouveautes/\">Kali Linux 2026.4 : GNOME 51, cinq nouveaux outils… Découvrez les nouveautés !</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Linux : une porte dérobée est restée cachée un an dans Anacron, êtes-vous concerné ?",
+        "link": "https://www.it-connect.fr/anacron-porte-derobee-linux-cve-2026-159651/",
+        "athor": "Florian BURNEL",
+        "time_published": "Sat, 26 Dec 2026 20:50:00 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Cybersécurité",
+          "Debian",
+          "Linux",
+          "Ubuntu"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Google a découvert une porte dérobée dans Anacron (CVE-2026-159651). Debian testing, Ubuntu 26.10 et Kali Linux sont touchés : êtes-vous concerné ?</p>\n<p>Le post <a href=\"https://www.it-connect.fr/anacron-porte-derobee-linux-cve-2026-159651/\">Linux : une porte dérobée est restée cachée un an dans Anacron, êtes-vous concerné ?</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "ZeroTier piraté : pourquoi il faut recréer vos réseaux VPN ?",
+        "link": "https://www.it-connect.fr/zerotier-piratage-cles-controleur/",
+        "athor": "Florian BURNEL",
+        "time_published": "Sat, 26 Dec 2026 20:08:49 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Cyberattaque",
+          "Cybersécurité",
+          "VPN"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>ZeroTier a subi une intrusion : les clés qui servent à gérer vos réseaux virtuels ont pu être exposées. Voici pourquoi il est conseillé de les recréer.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/zerotier-piratage-cles-controleur/\">ZeroTier piraté : pourquoi il faut recréer vos réseaux VPN ?</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
         "title": "Microsoft Patch Tuesday : retour sur 2026, une année exceptionnelle avec 6 498 failles corrigées",
         "link": "https://www.it-connect.fr/patch-tuesday-bilan-2026/",
         "athor": "Florian BURNEL",
@@ -197,56 +245,6 @@
           "Florian BURNEL"
         ],
         "summary": "<p>Des failles critiques dans Proxmox VE permettent de devenir root sur l'hyperviseur à partir d'une simple console, dont la CVE-2026-157312. Les patchs sont là.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/proxmox-ve-cve-2026-157312-console-acces-root/\">Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "CCIJP : les adresses, photos et pseudos de journalistes dérobés lors d’une cyberattaque",
-        "link": "https://www.it-connect.fr/ccijp-cyberattaque-fuite-donnees-journalistes/",
-        "athor": "Florian BURNEL",
-        "time_published": "Tue, 22 Dec 2026 21:59:00 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Cyberattaque",
-          "Cybersécurité",
-          "Fuite de données"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>La CCIJP confirme une cyberattaque : adresses, photos et pseudonymes de journalistes ont été volés. 156 839 comptes sont touchés, voici ce que l'on sait.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/ccijp-cyberattaque-fuite-donnees-journalistes/\">CCIJP : les adresses, photos et pseudos de journalistes dérobés lors d’une cyberattaque</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Test VZMORE iX9 Max : un mini PC Intel Core Ultra 9 par une marque prometteuse",
-        "link": "https://www.it-connect.fr/test-vzmore-ix9-max/",
-        "athor": "Florian BURNEL",
-        "time_published": "Tue, 22 Dec 2026 20:00:00 +0000",
-        "tags": [
-          "Tests",
-          "Hardware",
-          "mini PC",
-          "Review",
-          "Test"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Test complet du VZMORE iX9 Max : Core Ultra 9 185H, 24 Go de LPDDR5, SSD 1 To PCIe 4.0, double 2,5 GbE et USB4. Performances, IA locale et avis.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/test-vzmore-ix9-max/\">Test VZMORE iX9 Max : un mini PC Intel Core Ultra 9 par une marque prometteuse</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "WhatsApp : Meta commence à déployer le chiffrement post-quantique pour vos messages",
-        "link": "https://www.it-connect.fr/whatsapp-chiffrement-post-quantique/",
-        "athor": "Florian BURNEL",
-        "time_published": "Tue, 22 Dec 2026 19:32:00 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Chiffrement",
-          "Cryptographie",
-          "Cybersécurité",
-          "WhatsApp"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Meta commence à intégrer le chiffrement post-quantique aux messages WhatsApp. Messages concernés, calendrier et raisons : voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/whatsapp-chiffrement-post-quantique/\">WhatsApp : Meta commence à déployer le chiffrement post-quantique pour vos messages</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
       }
     ]
   },
@@ -254,6 +252,60 @@
     "Titre de la source": "Phoronix",
     "Lien de la source": "https://www.phoronix.com/",
     "posts": [
+      {
+        "title": "Shotcut 27.1 Alpha Introduces New Vulkan GPU Pipeline, New Optional AI Features",
+        "link": "https://www.phoronix.com/news/Shotcut-27.1-Alpha",
+        "athor": "Michael Larabel",
+        "time_published": "Sat, 26 Dec 2026 20:28:20 -0500"
+      },
+      {
+        "title": "Microsoft Helps Optimize Linux Boot Process For Many-Core Systems",
+        "link": "https://www.phoronix.com/news/Linux-7.5-Workqueue",
+        "athor": "Michael Larabel",
+        "time_published": "Sat, 26 Dec 2026 18:11:06 -0500"
+      },
+      {
+        "title": "NTFS Driver Lands O_TMPFILE Support & Many Fixes For Linux 7.5",
+        "link": "https://www.phoronix.com/news/Linux-7.5-NTFS",
+        "athor": "Michael Larabel",
+        "time_published": "Sat, 26 Dec 2026 14:55:00 -0500"
+      },
+      {
+        "title": "Omarchy's Easy Install Process On Qualcomm Snapdragon X2 Hardware",
+        "link": "https://www.phoronix.com/review/omarchy-snapdragon-x2",
+        "athor": "Michael Larabel",
+        "time_published": "Sat, 26 Dec 2026 09:39:09 -0500"
+      },
+      {
+        "title": "Linux 7.5 Crypto Improvements For Modern Intel & AMD CPUs",
+        "link": "https://www.phoronix.com/news/Linux-7.5-Crypto",
+        "athor": "Michael Larabel",
+        "time_published": "Sat, 26 Dec 2026 08:16:51 -0500"
+      },
+      {
+        "title": "Mesa's ACO Compiler Begins Seeing AMD GFX13 / RDNA5 Enablement",
+        "link": "https://www.phoronix.com/news/ACO-AMD-GFX13-Enablement",
+        "athor": "Michael Larabel",
+        "time_published": "Sat, 26 Dec 2026 06:28:09 -0500"
+      },
+      {
+        "title": "Linux 7.5 Introduces New Drivers For Logitech & HP HyperX Headsets",
+        "link": "https://www.phoronix.com/news/Linux-7.5-HID",
+        "athor": "Michael Larabel",
+        "time_published": "Sat, 26 Dec 2026 06:15:55 -0500"
+      },
+      {
+        "title": "Linux 7.5 Merges Driver Override Restrictions, Torvalds: \"I'm Just A Monkey On Crack\"",
+        "link": "https://www.phoronix.com/news/Linux-7.5-Driver-Core",
+        "athor": "Michael Larabel",
+        "time_published": "Sat, 26 Dec 2026 06:00:51 -0500"
+      },
+      {
+        "title": "Happy Holidays 2026",
+        "link": "https://www.phoronix.com/news/Happy-Holidays-2026",
+        "athor": "Michael Larabel",
+        "time_published": "Fri, 25 Dec 2026 21:00:01 -0500"
+      },
       {
         "title": "Linux 7.5 Hears A Lot Of Sound Driver Activity From AI/LLMs",
         "link": "https://www.phoronix.com/news/Linux-7.5-Sound",
@@ -283,12 +335,6 @@
         "link": "https://www.phoronix.com/news/Ruby-4.1-Released",
         "athor": "Michael Larabel",
         "time_published": "Fri, 25 Dec 2026 09:00:00 -0500"
-      },
-      {
-        "title": "Happy Holidays 2026",
-        "link": "https://www.phoronix.com/news/Happy-Holidays-2026",
-        "athor": "Michael Larabel",
-        "time_published": "Fri, 25 Dec 2026 08:45:01 -0500"
       },
       {
         "title": "Linux 7.5 Adapts To Intel TDX Modules Growing Too Large",
@@ -397,54 +443,6 @@
         "link": "https://www.phoronix.com/news/Linux-7.5-SoC",
         "athor": "Michael Larabel",
         "time_published": "Wed, 23 Dec 2026 20:43:22 -0500"
-      },
-      {
-        "title": "GNU Coreutils 9.13 Released With Some Nice Performance Improvements",
-        "link": "https://www.phoronix.com/news/GNU-Coreutils-9.13",
-        "athor": "Michael Larabel",
-        "time_published": "Wed, 23 Dec 2026 18:40:08 -0500"
-      },
-      {
-        "title": "Linux 7.5 Makes Kernel Stack Traces More Straight-Away Useful With New Option",
-        "link": "https://www.phoronix.com/news/Linux-7.5-Non-MM",
-        "athor": "Michael Larabel",
-        "time_published": "Wed, 23 Dec 2026 17:02:48 -0500"
-      },
-      {
-        "title": "Running Linux On The Apple M6 Mac Mini Is Surprisingly Successful",
-        "link": "https://www.phoronix.com/review/apple-m6-mac-mini-linux",
-        "athor": "Michael Larabel",
-        "time_published": "Wed, 23 Dec 2026 14:12:07 -0500"
-      },
-      {
-        "title": "Linux 7.5 Networking Merges Initial Infrastructure For QUIC, More WiFi 8",
-        "link": "https://www.phoronix.com/news/Linux-7.5-Networking",
-        "athor": "Michael Larabel",
-        "time_published": "Wed, 23 Dec 2026 12:24:15 -0500"
-      },
-      {
-        "title": "MGLRU-FG Makes It Into Linux 7.5 For Some Very Nice Performance Gains",
-        "link": "https://www.phoronix.com/news/Linux-7.5-MGLRU-FG",
-        "athor": "Michael Larabel",
-        "time_published": "Wed, 23 Dec 2026 10:55:15 -0500"
-      },
-      {
-        "title": "Windows 11 Arm64 vs. Linux Performance On The Qualcomm Snapdragon X2 Elite Extreme",
-        "link": "https://www.phoronix.com/review/windows-linux-arm64-snapdragon-x2",
-        "athor": "Michael Larabel",
-        "time_published": "Wed, 23 Dec 2026 09:25:10 -0500"
-      },
-      {
-        "title": "AI Assistant Helps Uncover New GCC Compiler Optimizations For Old AMD Bulldozer CPUs",
-        "link": "https://www.phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches",
-        "athor": "Michael Larabel",
-        "time_published": "Wed, 23 Dec 2026 08:40:29 -0500"
-      },
-      {
-        "title": "HDMI 2.1 FRL Open-Source Patches Posted For Rockchip RK3576 and RK3588 SoCs",
-        "link": "https://www.phoronix.com/news/HDMI-2.1-FRL-Rockchip",
-        "athor": "Michael Larabel",
-        "time_published": "Wed, 23 Dec 2026 08:30:28 -0500"
       }
     ]
   },
