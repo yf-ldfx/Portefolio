@@ -4,6 +4,134 @@
     "Lien de la source": "https://www.it-connect.fr",
     "posts": [
       {
+        "title": "Calendrier de l’Avent 2026 : le récap’ des 24 outils open source à découvrir",
+        "link": "https://www.it-connect.fr/calendrier-avent-2026-24-outils-open-source/",
+        "athor": "Florian BURNEL",
+        "time_published": "Mon, 28 Dec 2026 08:00:00 +0000",
+        "tags": [
+          "Logiciel - OS",
+          "Open Source"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Sysadmin, cybersécurité, auto-hébergement : retrouvez les 24 outils open source présentés dans mon calendrier de l'Avent 2026, avec les liens utiles.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/calendrier-avent-2026-24-outils-open-source/\">Calendrier de l’Avent 2026 : le récap’ des 24 outils open source à découvrir</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Home Assistant Installer : l’outil officiel pour créer votre serveur domotique",
+        "link": "https://www.it-connect.fr/home-assistant-installer-application-officielle/",
+        "athor": "Florian BURNEL",
+        "time_published": "Mon, 28 Dec 2026 06:15:00 +0000",
+        "tags": [
+          "Logiciel - OS",
+          "Open Source",
+          "Proxmox",
+          "Smart Home"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Home Assistant Installer 1.0 est disponible pour Windows, macOS et Linux. Raspberry Pi, mini PC, VM sur Proxmox VE : voici l'essentiel à savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/home-assistant-installer-application-officielle/\">Home Assistant Installer : l’outil officiel pour créer votre serveur domotique</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "authentik (CVE-2026-160086) : des exploits circulent, avez-vous installé le correctif de novembre ?",
+        "link": "https://www.it-connect.fr/faille-authentik-cve-2026-160086/",
+        "athor": "Florian BURNEL",
+        "time_published": "Mon, 28 Dec 2026 05:00:00 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Cybersécurité",
+          "Nginx",
+          "Open Source",
+          "Vulnérabilité"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Une faille critique dans authentik (CVE-2026-160086) permet d'accéder à une application protégée, sans compte. Voici les versions à installer.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/faille-authentik-cve-2026-160086/\">authentik (CVE-2026-160086) : des exploits circulent, avez-vous installé le correctif de novembre ?</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Les créateurs d’OpenCode lancent Blood, un langage de programmation à l’heure des agents IA",
+        "link": "https://www.it-connect.fr/blood-langage-programmation-opencode/",
+        "athor": "Florian BURNEL",
+        "time_published": "Sun, 27 Dec 2026 18:39:00 +0000",
+        "tags": [
+          "Logiciel - OS",
+          "Développeur",
+          "IA",
+          "Open Source"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Anomaly, l'équipe derrière OpenCode, lance Blood, un langage système open source proche de Rust. Fonctionnement, outils et limites, voici ce que l'on sait.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/blood-langage-programmation-opencode/\">Les créateurs d’OpenCode lancent Blood, un langage de programmation à l’heure des agents IA</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Mac M5 : Asahi Linux démarre, mais ne dites pas encore adieu à macOS",
+        "link": "https://www.it-connect.fr/asahi-linux-mac-m5-noyau-linux-7-5/",
+        "athor": "Florian BURNEL",
+        "time_published": "Sun, 27 Dec 2026 17:16:50 +0000",
+        "tags": [
+          "Logiciel - OS",
+          "Apple",
+          "Linux",
+          "Mac"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Les Mac M5 arrivent dans le noyau Linux 7.5 grâce à Asahi Linux, et les Mac M3 profitent des VM accélérées. Voici l'essentiel à savoir sur ces nouveautés.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/asahi-linux-mac-m5-noyau-linux-7-5/\">Mac M5 : Asahi Linux démarre, mais ne dites pas encore adieu à macOS</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Cette faille corrigée par iOS 27.3.1 permettait de pirater un iPhone via AirDrop",
+        "link": "https://www.it-connect.fr/airdrop-faille-zero-click-iphone-cve-2026-114015/",
+        "athor": "Florian BURNEL",
+        "time_published": "Sun, 27 Dec 2026 16:00:00 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Apple",
+          "Cybersécurité",
+          "iOS",
+          "Vulnérabilité"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Un fichier tel qu'un PDF envoyé par AirDrop pouvait mener à la prise de contrôle d'un iPhone, sans aucun clic. iOS 27.3.1 corrige la faille : patchez.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/airdrop-faille-zero-click-iphone-cve-2026-114015/\">Cette faille corrigée par iOS 27.3.1 permettait de pirater un iPhone via AirDrop</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "MongoDB (CVE-2026-155101) : cette faille critique permet de changer le mot de passe de l’administrateur",
+        "link": "https://www.it-connect.fr/faille-mongodb-ops-manager-cve-2026-155101/",
+        "athor": "Florian BURNEL",
+        "time_published": "Sun, 27 Dec 2026 13:28:00 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Cybersécurité",
+          "Vulnérabilité"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Une faille critique dans MongoDB Ops Manager (CVE-2026-155101) permet de changer le mot de passe de l'administrateur. Voici les versions à installer.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/faille-mongodb-ops-manager-cve-2026-155101/\">MongoDB (CVE-2026-155101) : cette faille critique permet de changer le mot de passe de l’administrateur</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Faille SMB dans Windows (CVE-2026-126983) : pas encore de correctif, voici comment vous protéger",
+        "link": "https://www.it-connect.fr/faille-smb-windows-cve-2026-126983/",
+        "athor": "Florian BURNEL",
+        "time_published": "Sun, 27 Dec 2026 12:00:00 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Cybersécurité",
+          "Microsoft",
+          "SMB",
+          "Vulnérabilité"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>La CVE-2026-126983 permet de falsifier la signature SMB sur Windows 11 et Windows Server. En attendant le correctif, voici comment vous protéger.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/faille-smb-windows-cve-2026-126983/\">Faille SMB dans Windows (CVE-2026-126983) : pas encore de correctif, voici comment vous protéger</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
         "title": "Kali Linux 2026.4 : GNOME 51, cinq nouveaux outils… Découvrez les nouveautés !",
         "link": "https://www.it-connect.fr/kali-linux-2026-4-nouveautes/",
         "athor": "Florian BURNEL",
@@ -115,136 +243,6 @@
           "Florian BURNEL"
         ],
         "summary": "<p>548 CVE pour le noyau Linux en une seule journée, dont une faille vieille de 14 ans dans TUN et un bug iSCSI. Voici les versions à installer.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/\">Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Claude Code : comment connecter votre compte Canva via MCP ?",
-        "link": "https://www.it-connect.fr/claude-code-comment-connecter-votre-compte-canva-via-mcp/",
-        "athor": "Mickael Dorigny",
-        "time_published": "Wed, 23 Dec 2026 17:00:00 +0000",
-        "tags": [
-          "IA",
-          "Claude",
-          "ClaudeCode"
-        ],
-        "authors": [
-          "Mickael Dorigny"
-        ],
-        "summary": "<p>Envie de créer des designs Canva depuis votre terminal ? Suivez ce guide pour configurer le serveur MCP officiel avec Claude Code.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/claude-code-comment-connecter-votre-compte-canva-via-mcp/\">Claude Code : comment connecter votre compte Canva via MCP ?</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "PowerToys 0.103 est disponible : Microsoft améliore la stabilité et la Palette de commandes",
-        "link": "https://www.it-connect.fr/powertoys-0-103-nouveautes/",
-        "athor": "Florian BURNEL",
-        "time_published": "Wed, 23 Dec 2026 10:25:00 +0000",
-        "tags": [
-          "Logiciel - OS",
-          "Microsoft",
-          "PowerToys",
-          "Windows"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>PowerToys 0.103 corrige plus de 24 bugs et blocages, ajoute un menu à la Palette de commandes et colle vos images en JPG. Voici les nouveautés.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/powertoys-0-103-nouveautes/\">PowerToys 0.103 est disponible : Microsoft améliore la stabilité et la Palette de commandes</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Magnolia : une future alternative européenne à Let’s Encrypt, avec des certificats post-quantiques gratuits",
-        "link": "https://www.it-connect.fr/magnolia-alternative-europeenne-lets-encrypt-post-quantique/",
-        "athor": "Florian BURNEL",
-        "time_published": "Wed, 23 Dec 2026 08:55:00 +0000",
-        "tags": [
-          "Web",
-          "Chiffrement",
-          "Cryptographie",
-          "HTTPS",
-          "Let's Encrypt"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Magnolia, une autorité de certification européenne, délivrera des certificats TLS post-quantiques gratuits via ACME. Voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/magnolia-alternative-europeenne-lets-encrypt-post-quantique/\">Magnolia : une future alternative européenne à Let’s Encrypt, avec des certificats post-quantiques gratuits</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "immich 4.0 est là : connexion par passkey, photos HDR… Quelles sont les nouveautés ?",
-        "link": "https://www.it-connect.fr/immich-4-0-nouveautes/",
-        "athor": "Florian BURNEL",
-        "time_published": "Wed, 23 Dec 2026 07:50:00 +0000",
-        "tags": [
-          "Logiciel - OS",
-          "Docker",
-          "NAS",
-          "Open Source"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>immich 4.0 ajoute la connexion par passkey, les aperçus HDR et les notifications Apprise. Voici les nouveautés et les breaking changes à connaître.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/immich-4-0-nouveautes/\">immich 4.0 est là : connexion par passkey, photos HDR… Quelles sont les nouveautés ?</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Windows 11 : Microsoft va supprimer le BIOS Legacy, plus moyen de se passer de l’UEFI",
-        "link": "https://www.it-connect.fr/windows-11-fin-bios-legacy-uefi/",
-        "athor": "Florian BURNEL",
-        "time_published": "Wed, 23 Dec 2026 06:00:00 +0000",
-        "tags": [
-          "Logiciel - OS",
-          "Hyper-V",
-          "Microsoft",
-          "UEFI",
-          "Windows 11"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>La prochaine version de Windows 11 et de Windows Server ne démarrera plus en BIOS Legacy. PC, VM Hyper-V de génération 1, PXE : ce changement est impactant.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/windows-11-fin-bios-legacy-uefi/\">Windows 11 : Microsoft va supprimer le BIOS Legacy, plus moyen de se passer de l’UEFI</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "RCS2Shell : des messages RCS piégés permettaient de pirater Google Messages, sans aucun clic",
-        "link": "https://www.it-connect.fr/rcs2shell-faille-google-messages-rcs/",
-        "athor": "Florian BURNEL",
-        "time_published": "Wed, 23 Dec 2026 05:00:00 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Android",
-          "Cybersécurité",
-          "Google",
-          "Vulnérabilité"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>RCS2Shell permettait d'exécuter du code dans Google Messages avec de simples messages RCS, sans aucun clic. Voici comment vous protéger de cette faille.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/rcs2shell-faille-google-messages-rcs/\">RCS2Shell : des messages RCS piégés permettaient de pirater Google Messages, sans aucun clic</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "DigiCert : un script voleur de cartes bancaires découvert sur la page de paiement du site officiel",
-        "link": "https://www.it-connect.fr/digicert-skimmer-cartes-bancaires-quickfetch/",
-        "athor": "Florian BURNEL",
-        "time_published": "Wed, 23 Dec 2026 04:25:00 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Cyberattaque",
-          "Cybersécurité"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Un script voleur de cartes bancaires a été découvert dans le panier d'achat de DigiCert, via un service de traduction piégé. Voici ce que l'on sait.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/digicert-skimmer-cartes-bancaires-quickfetch/\">DigiCert : un script voleur de cartes bancaires découvert sur la page de paiement du site officiel</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)",
-        "link": "https://www.it-connect.fr/proxmox-ve-cve-2026-157312-console-acces-root/",
-        "athor": "Florian BURNEL",
-        "time_published": "Tue, 22 Dec 2026 23:15:02 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Cybersécurité",
-          "Proxmox",
-          "Virtualisation",
-          "Vulnérabilité"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Des failles critiques dans Proxmox VE permettent de devenir root sur l'hyperviseur à partir d'une simple console, dont la CVE-2026-157312. Les patchs sont là.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/proxmox-ve-cve-2026-157312-console-acces-root/\">Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
       }
     ]
   },
@@ -252,6 +250,48 @@
     "Titre de la source": "Phoronix",
     "Lien de la source": "https://www.phoronix.com/",
     "posts": [
+      {
+        "title": "Intel's Jay Compiler Providing Nice Performance Gains For Intel Gaming / AI / Graphics On Linux",
+        "link": "https://www.phoronix.com/review/intel-jay-linux",
+        "athor": "Michael Larabel",
+        "time_published": "Sun, 27 Dec 2026 15:09:00 -0500"
+      },
+      {
+        "title": "APITrace 15.0 Released For Tracing OpenGL / Direct3D API Calls",
+        "link": "https://www.phoronix.com/news/APITrace-15.0-Released",
+        "athor": "Michael Larabel",
+        "time_published": "Sun, 27 Dec 2026 08:27:10 -0500"
+      },
+      {
+        "title": "GCC LLM Skills To Help Open-Source Compiler Developers",
+        "link": "https://www.phoronix.com/news/GCC-LLM-Skills",
+        "athor": "Michael Larabel",
+        "time_published": "Sun, 27 Dec 2026 08:17:55 -0500"
+      },
+      {
+        "title": "Early Linux 7.5 Benchmarks Showing Some Nice Performance Gains On AMD Strix Halo",
+        "link": "https://www.phoronix.com/news/Linux-7.5-Early-Benchmarks",
+        "athor": "Michael Larabel",
+        "time_published": "Sun, 27 Dec 2026 06:37:41 -0500"
+      },
+      {
+        "title": "Dav1d 1.6 Released With Much Greater Scalability For Today's High Core Count CPUs",
+        "link": "https://www.phoronix.com/news/dav1d-1.6-Released",
+        "athor": "Michael Larabel",
+        "time_published": "Sun, 27 Dec 2026 06:18:30 -0500"
+      },
+      {
+        "title": "Linux 7.5 Perf Tools Adds AMD Zen 6 Metrics, Gets Ready For Diamond Rapids & Nova Lake",
+        "link": "https://www.phoronix.com/news/Linux-7.5-Perf-Tools",
+        "athor": "Michael Larabel",
+        "time_published": "Sun, 27 Dec 2026 06:11:27 -0500"
+      },
+      {
+        "title": "Asahi Linux Ending Out 2026 With Trackpad Improvements, KVM On Apple M3",
+        "link": "https://www.phoronix.com/news/Asahi-Linux-EOY2026",
+        "athor": "Michael Larabel",
+        "time_published": "Sun, 27 Dec 2026 06:00:46 -0500"
+      },
       {
         "title": "Shotcut 27.1 Alpha Introduces New Vulkan GPU Pipeline, New Optional AI Features",
         "link": "https://www.phoronix.com/news/Shotcut-27.1-Alpha",
@@ -401,48 +441,6 @@
         "link": "https://www.phoronix.com/news/Rust-1.101",
         "athor": "Michael Larabel",
         "time_published": "Thu, 24 Dec 2026 09:25:48 -0500"
-      },
-      {
-        "title": "AMD Explores Upstreaming HIPIFY Into LLVM",
-        "link": "https://www.phoronix.com/news/AMD-HIPIFY-Upstream-LLVM-RFC",
-        "athor": "Michael Larabel",
-        "time_published": "Thu, 24 Dec 2026 09:11:22 -0500"
-      },
-      {
-        "title": "Linux 7.5 Lands Improvement For File Deduplication Tools",
-        "link": "https://www.phoronix.com/news/Linux-7.5-File-Dedupe",
-        "athor": "Michael Larabel",
-        "time_published": "Thu, 24 Dec 2026 08:50:36 -0500"
-      },
-      {
-        "title": "Mediated vGPU Driver For NVIDIA GSP-Based GPUs Rejected For The Linux Kernel",
-        "link": "https://www.phoronix.com/news/Mediated-vGPU-Driver-No",
-        "athor": "Michael Larabel",
-        "time_published": "Thu, 24 Dec 2026 08:03:59 -0500"
-      },
-      {
-        "title": "Linux 7.5 Adds Ability To Dump Data To SPI Memory During Kernel Panic",
-        "link": "https://www.phoronix.com/news/Linux-7.5-SPI",
-        "athor": "Michael Larabel",
-        "time_published": "Thu, 24 Dec 2026 06:12:57 -0500"
-      },
-      {
-        "title": "Mold 3.1 High Speed Linker Now Supports macOS & Windows With Very Fast Results",
-        "link": "https://www.phoronix.com/news/Mold-3.1-Linker",
-        "athor": "Michael Larabel",
-        "time_published": "Thu, 24 Dec 2026 05:59:11 -0500"
-      },
-      {
-        "title": "Linux 7.5 Power Supply Code Introduces Liquid Detection",
-        "link": "https://www.phoronix.com/news/Linux-Power-Liquid-Detection",
-        "athor": "Michael Larabel",
-        "time_published": "Thu, 24 Dec 2026 05:51:01 -0500"
-      },
-      {
-        "title": "Linux 7.5 Drops Most ARM32 Board Files, Adds Apple M4 Pro/Max + M5 & Qualcomm Maili",
-        "link": "https://www.phoronix.com/news/Linux-7.5-SoC",
-        "athor": "Michael Larabel",
-        "time_published": "Wed, 23 Dec 2026 20:43:22 -0500"
       }
     ]
   },
