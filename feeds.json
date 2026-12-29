@@ -4,6 +4,121 @@
     "Lien de la source": "https://www.it-connect.fr",
     "posts": [
       {
+        "title": "Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire",
+        "link": "https://www.it-connect.fr/claude-desktop-umber-finch-module-cache/",
+        "athor": "Florian BURNEL",
+        "time_published": "Mon, 28 Dec 2026 22:54:00 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Claude",
+          "Confidentialité",
+          "Cybersécurité",
+          "IA"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Umber Finch, un module chiffré de Claude Desktop, pouvait inspecter votre ordinateur. Anthropic l'a retiré de son application : voici ce que l'on sait.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/claude-desktop-umber-finch-module-cache/\">Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Vim : un simple fichier texte peut exécuter des commandes à votre insu (CVE-2026-160591)",
+        "link": "https://www.it-connect.fr/vim-faille-cve-2026-160591-fichier-texte/",
+        "athor": "Florian BURNEL",
+        "time_published": "Mon, 28 Dec 2026 22:18:00 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Cybersécurité",
+          "Linux",
+          "Vulnérabilité"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Une faille dans Vim (CVE-2026-160591) permet à un simple fichier texte d'exécuter des commandes. Debian, Ubuntu, RHEL : voici comment vous protéger.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/vim-faille-cve-2026-160591-fichier-texte/\">Vim : un simple fichier texte peut exécuter des commandes à votre insu (CVE-2026-160591)</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Cyberattaque chez Mistral AI : le code et les secrets d’utilisateurs de Vibe potentiellement exposés",
+        "link": "https://www.it-connect.fr/cyberattaque-mistral-ai-vibe/",
+        "athor": "Florian BURNEL",
+        "time_published": "Mon, 28 Dec 2026 21:35:52 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Cyberattaque",
+          "Cybersécurité",
+          "IA",
+          "Mistral AI"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Un pirate a accédé à des environnements de Mistral Vibe en novembre 2026. Code source, fichiers, clés API : voici ce que l'on sait et comment réagir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/cyberattaque-mistral-ai-vibe/\">Cyberattaque chez Mistral AI : le code et les secrets d’utilisateurs de Vibe potentiellement exposés</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Proxmox Backup Server (PBS) : le guide complet pour sauvegarder Proxmox VE",
+        "link": "https://www.it-connect.fr/tuto-proxmox-backup-server/",
+        "athor": "Florian BURNEL",
+        "time_published": "Mon, 28 Dec 2026 17:00:00 +0000",
+        "tags": [
+          "Proxmox VE",
+          "Proxmox",
+          "Virtualisation"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Tutoriel complet Proxmox Backup Server : installez PBS en LXC ou sur Debian, connectez Proxmox VE, chiffrez vos sauvegardes et testez la restauration.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/tuto-proxmox-backup-server/\">Proxmox Backup Server (PBS) : le guide complet pour sauvegarder Proxmox VE</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Microsoft Teams : vous pouvez enfin choisir les extensions de fichiers à bloquer",
+        "link": "https://www.it-connect.fr/microsoft-teams-extensions-fichiers-bloquees/",
+        "athor": "Florian BURNEL",
+        "time_published": "Mon, 28 Dec 2026 15:36:00 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Cybersécurité",
+          "Microsoft",
+          "Teams"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Microsoft Teams laisse enfin les administrateurs choisir les extensions de fichiers à bloquer dans les messages. Voici ce qu'il faut savoir avant d'y toucher.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/microsoft-teams-extensions-fichiers-bloquees/\">Microsoft Teams : vous pouvez enfin choisir les extensions de fichiers à bloquer</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "CachyOS Server Edition est disponible : des images prêtes à l’emploi pour Proxmox et le cloud",
+        "link": "https://www.it-connect.fr/cachyos-server-edition-images-proxmox-cloud/",
+        "athor": "Florian BURNEL",
+        "time_published": "Mon, 28 Dec 2026 14:57:16 +0000",
+        "tags": [
+          "Logiciel - OS",
+          "Linux",
+          "Open Source",
+          "Proxmox",
+          "Virtualisation"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>CachyOS Server Edition est disponible : images pour Proxmox VE, le cloud et les conteneurs, noyau dédié, pare-feu à activer. Voici une démo sur Proxmox VE.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/cachyos-server-edition-images-proxmox-cloud/\">CachyOS Server Edition est disponible : des images prêtes à l’emploi pour Proxmox et le cloud</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Adminer : cette faille critique permet d’exécuter du code depuis la page de connexion",
+        "link": "https://www.it-connect.fr/faille-critique-adminer-6-3-4/",
+        "athor": "Florian BURNEL",
+        "time_published": "Mon, 28 Dec 2026 10:00:00 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Cybersécurité",
+          "Docker",
+          "PHP",
+          "Vulnérabilité"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Une faille critique d'Adminer permet d'exécuter du code sur un serveur web, sans mot de passe. PHP, Docker, Debian : voici comment vous protéger.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/faille-critique-adminer-6-3-4/\">Adminer : cette faille critique permet d’exécuter du code depuis la page de connexion</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
         "title": "Calendrier de l’Avent 2026 : le récap’ des 24 outils open source à découvrir",
         "link": "https://www.it-connect.fr/calendrier-avent-2026-24-outils-open-source/",
         "athor": "Florian BURNEL",
@@ -130,119 +245,6 @@
           "Florian BURNEL"
         ],
         "summary": "<p>La CVE-2026-126983 permet de falsifier la signature SMB sur Windows 11 et Windows Server. En attendant le correctif, voici comment vous protéger.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/faille-smb-windows-cve-2026-126983/\">Faille SMB dans Windows (CVE-2026-126983) : pas encore de correctif, voici comment vous protéger</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Kali Linux 2026.4 : GNOME 51, cinq nouveaux outils… Découvrez les nouveautés !",
-        "link": "https://www.it-connect.fr/kali-linux-2026-4-nouveautes/",
-        "athor": "Florian BURNEL",
-        "time_published": "Sat, 26 Dec 2026 22:00:00 +0000",
-        "tags": [
-          "Logiciel - OS",
-          "Cybersécurité",
-          "Kali Linux"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Kali Linux 2026.4 est disponible avec GNOME 51, un menu des applications repensé et cinq nouveaux outils. Voici les nouveautés et la mise à jour à faire.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/kali-linux-2026-4-nouveautes/\">Kali Linux 2026.4 : GNOME 51, cinq nouveaux outils… Découvrez les nouveautés !</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Linux : une porte dérobée est restée cachée un an dans Anacron, êtes-vous concerné ?",
-        "link": "https://www.it-connect.fr/anacron-porte-derobee-linux-cve-2026-159651/",
-        "athor": "Florian BURNEL",
-        "time_published": "Sat, 26 Dec 2026 20:50:00 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Cybersécurité",
-          "Debian",
-          "Linux",
-          "Ubuntu"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Google a découvert une porte dérobée dans Anacron (CVE-2026-159651). Debian testing, Ubuntu 26.10 et Kali Linux sont touchés : êtes-vous concerné ?</p>\n<p>Le post <a href=\"https://www.it-connect.fr/anacron-porte-derobee-linux-cve-2026-159651/\">Linux : une porte dérobée est restée cachée un an dans Anacron, êtes-vous concerné ?</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "ZeroTier piraté : pourquoi il faut recréer vos réseaux VPN ?",
-        "link": "https://www.it-connect.fr/zerotier-piratage-cles-controleur/",
-        "athor": "Florian BURNEL",
-        "time_published": "Sat, 26 Dec 2026 20:08:49 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Cyberattaque",
-          "Cybersécurité",
-          "VPN"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>ZeroTier a subi une intrusion : les clés qui servent à gérer vos réseaux virtuels ont pu être exposées. Voici pourquoi il est conseillé de les recréer.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/zerotier-piratage-cles-controleur/\">ZeroTier piraté : pourquoi il faut recréer vos réseaux VPN ?</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Microsoft Patch Tuesday : retour sur 2026, une année exceptionnelle avec 6 498 failles corrigées",
-        "link": "https://www.it-connect.fr/patch-tuesday-bilan-2026/",
-        "athor": "Florian BURNEL",
-        "time_published": "Sat, 26 Dec 2026 07:00:00 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Cybersécurité",
-          "Microsoft",
-          "Patch Tuesday"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>En 2026, Microsoft a corrigé 6 498 failles lors de ses Patch Tuesday, près de six fois plus qu'en 2025. Bilan chiffré, graphiques et prévisions pour 2027.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/patch-tuesday-bilan-2026/\">Microsoft Patch Tuesday : retour sur 2026, une année exceptionnelle avec 6 498 failles corrigées</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Windows XP : Microsoft remixe le fond d’écran Bliss pour Windows 11, avec une version nuit",
-        "link": "https://www.it-connect.fr/fond-ecran-bliss-windows-xp-windows-11/",
-        "athor": "Florian BURNEL",
-        "time_published": "Thu, 24 Dec 2026 06:00:00 +0000",
-        "tags": [
-          "Logiciel - OS",
-          "Microsoft",
-          "Windows 11"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Microsoft a publié deux fonds d'écran gratuits pour Windows 11, inspirés du Bliss de Windows XP : version jour, version nuit. Voici où les télécharger en 5K.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/fond-ecran-bliss-windows-xp-windows-11/\">Windows XP : Microsoft remixe le fond d’écran Bliss pour Windows 11, avec une version nuit</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Microsoft Edge pourra synchroniser vos mots de passe avec Copilot à partir de janvier 2027",
-        "link": "https://www.it-connect.fr/edge-copilot-synchronisation-mots-de-passe/",
-        "athor": "Florian BURNEL",
-        "time_published": "Wed, 23 Dec 2026 21:17:24 +0000",
-        "tags": [
-          "Web",
-          "Copilot",
-          "Edge",
-          "Microsoft",
-          "Mots de passe"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Microsoft va proposer de synchroniser les mots de passe d'Edge avec l'application Copilot dès mi-janvier 2027. Voici les réglages à vérifier en entreprise.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/edge-copilot-synchronisation-mots-de-passe/\">Microsoft Edge pourra synchroniser vos mots de passe avec Copilot à partir de janvier 2027</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
-        "link": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
-        "athor": "Florian BURNEL",
-        "time_published": "Wed, 23 Dec 2026 18:20:00 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Cybersécurité",
-          "Debian",
-          "Linux",
-          "Vulnérabilité"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>548 CVE pour le noyau Linux en une seule journée, dont une faille vieille de 14 ans dans TUN et un bug iSCSI. Voici les versions à installer.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/\">Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
       }
     ]
   },
@@ -250,6 +252,60 @@
     "Titre de la source": "Phoronix",
     "Lien de la source": "https://www.phoronix.com/",
     "posts": [
+      {
+        "title": "USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The \"Gadget Driver Mess\"",
+        "link": "https://www.phoronix.com/news/Linux-7.5-USB",
+        "athor": "Michael Larabel",
+        "time_published": "Mon, 28 Dec 2026 20:47:58 -0500"
+      },
+      {
+        "title": "Linux Staging Area's Future Unknown With Running Out Of Low-Hanging Fruit",
+        "link": "https://www.phoronix.com/news/Linux-7.5-Staging",
+        "athor": "Michael Larabel",
+        "time_published": "Mon, 28 Dec 2026 15:15:06 -0500"
+      },
+      {
+        "title": "Linux Performance Very Competitive To macOS On Apple M6 With Aurora Silicon",
+        "link": "https://www.phoronix.com/review/apple-m6-macos-linux",
+        "athor": "Michael Larabel",
+        "time_published": "Mon, 28 Dec 2026 11:51:43 -0500"
+      },
+      {
+        "title": "OpenSSH 10.7 Released, More Frequent Releases Expected Due To AI Security Reports",
+        "link": "https://www.phoronix.com/news/OpenSSH-10.7-Released",
+        "athor": "Michael Larabel",
+        "time_published": "Mon, 28 Dec 2026 09:01:48 -0500"
+      },
+      {
+        "title": "The Many Great Graphics Driver Additions In Linux 7.5 From RDNA5 To Crescent Island",
+        "link": "https://www.phoronix.com/news/Linux-7.5-DRM-Graphics",
+        "athor": "Michael Larabel",
+        "time_published": "Mon, 28 Dec 2026 08:24:40 -0500"
+      },
+      {
+        "title": "Microsoft Engineer Nearly Halves Linux's SMP Init Time With 3 Lines Of Code",
+        "link": "https://www.phoronix.com/news/Linux-Init-SMP-Half-Microsoft",
+        "athor": "Michael Larabel",
+        "time_published": "Mon, 28 Dec 2026 08:05:59 -0500"
+      },
+      {
+        "title": "AV2 Decoder Being Written In Rust With Vulkan Compute Shaders",
+        "link": "https://www.phoronix.com/news/AV2-Vulkan",
+        "athor": "Michael Larabel",
+        "time_published": "Mon, 28 Dec 2026 06:22:35 -0500"
+      },
+      {
+        "title": "LoongArch Sees New BPF JIT Features & Other Improvements For Linux 7.5",
+        "link": "https://www.phoronix.com/news/Linux-7.5-LoongArch",
+        "athor": "Michael Larabel",
+        "time_published": "Mon, 28 Dec 2026 06:09:00 -0500"
+      },
+      {
+        "title": "F2FS Enables Sub-Page Block Size Support + Other Enhancements For Linux 7.5",
+        "link": "https://www.phoronix.com/news/Linux-7.5-F2FS",
+        "athor": "Michael Larabel",
+        "time_published": "Mon, 28 Dec 2026 05:56:30 -0500"
+      },
       {
         "title": "Intel's Jay Compiler Providing Nice Performance Gains For Intel Gaming / AI / Graphics On Linux",
         "link": "https://www.phoronix.com/review/intel-jay-linux",
@@ -387,60 +443,6 @@
         "link": "https://www.phoronix.com/news/Linux-7.5-RISC-V",
         "athor": "Michael Larabel",
         "time_published": "Fri, 25 Dec 2026 08:08:00 -0500"
-      },
-      {
-        "title": "SVT-AV2 v0.1 Tagged As First Official Release",
-        "link": "https://www.phoronix.com/news/SVT-AV2-0.1",
-        "athor": "Michael Larabel",
-        "time_published": "Fri, 25 Dec 2026 02:00:00 -0500"
-      },
-      {
-        "title": "Distrobox 2.0 Released Following Rewrite In Go",
-        "link": "https://www.phoronix.com/news/Distrobox-2.0-Released",
-        "athor": "Michael Larabel",
-        "time_published": "Fri, 25 Dec 2026 00:00:00 -0500"
-      },
-      {
-        "title": "LZ4 Faces A Deluge Of AI Changes: Big Performance Gains But Big Long-Term Concerns",
-        "link": "https://www.phoronix.com/news/LZ4-1.12-Released",
-        "athor": "Michael Larabel",
-        "time_published": "Thu, 24 Dec 2026 19:27:39 -0500"
-      },
-      {
-        "title": "67 Lines Of Code Deleted In Linux 7.5 Helps Performance For AMD Zen 4 & Older",
-        "link": "https://www.phoronix.com/news/Linux-7.5-x86-mm",
-        "athor": "Michael Larabel",
-        "time_published": "Thu, 24 Dec 2026 17:36:25 -0500"
-      },
-      {
-        "title": "New \"Tokamak\" Visual Style Shown For KDE Plasma",
-        "link": "https://www.phoronix.com/news/KDE-Tokamak-Design-Style",
-        "athor": "Michael Larabel",
-        "time_published": "Thu, 24 Dec 2026 15:50:00 -0500"
-      },
-      {
-        "title": "Coreboot 26.12 Released With Updated AI Rules, New AMD EPYC Motherboards",
-        "link": "https://www.phoronix.com/news/Coreboot-26.12-Released",
-        "athor": "Michael Larabel",
-        "time_published": "Thu, 24 Dec 2026 15:35:27 -0500"
-      },
-      {
-        "title": "New ARM/ARM64 CRC Optimizations Merged For Linux 7.5",
-        "link": "https://www.phoronix.com/news/Linux-7.5-CRC",
-        "athor": "Michael Larabel",
-        "time_published": "Thu, 24 Dec 2026 13:41:19 -0500"
-      },
-      {
-        "title": "CachyOS Ending 2026 With Some Performance Improvements, Some Regressions",
-        "link": "https://www.phoronix.com/review/cachyos-december-2026",
-        "athor": "Michael Larabel",
-        "time_published": "Thu, 24 Dec 2026 10:18:15 -0500"
-      },
-      {
-        "title": "Rust 1.101 Released With Per-Function Configurable Optimizations",
-        "link": "https://www.phoronix.com/news/Rust-1.101",
-        "athor": "Michael Larabel",
-        "time_published": "Thu, 24 Dec 2026 09:25:48 -0500"
       }
     ]
   },
@@ -448,6 +450,30 @@
     "Titre de la source": "LWN.net",
     "Lien de la source": "https://lwn.net",
     "posts": [
+      {
+        "title": "A pause for man-pages maintenance",
+        "link": "https://lwn.net/Articles/1116771/",
+        "athor": "corbet",
+        "time_published": "Mon, 28 Dec 2026 20:09:02 +0000"
+      },
+      {
+        "title": "[$] File descriptors with strings attached",
+        "link": "https://lwn.net/Articles/1114754/",
+        "athor": "corbet",
+        "time_published": "Mon, 28 Dec 2026 16:15:06 +0000"
+      },
+      {
+        "title": "OpenSSH 10.7 released",
+        "link": "https://lwn.net/Articles/1116736/",
+        "athor": "corbet",
+        "time_published": "Mon, 28 Dec 2026 15:12:20 +0000"
+      },
+      {
+        "title": "Security updates for Monday",
+        "link": "https://lwn.net/Articles/1116733/",
+        "athor": "jzb",
+        "time_published": "Mon, 28 Dec 2026 14:12:43 +0000"
+      },
       {
         "title": "Ruby 4.1 released",
         "link": "https://lwn.net/Articles/1116502/",
@@ -513,30 +539,6 @@
         "link": "https://lwn.net/Articles/1116171/",
         "athor": "jzb",
         "time_published": "Wed, 23 Dec 2026 14:37:56 +0000"
-      },
-      {
-        "title": "Security updates for Wednesday",
-        "link": "https://lwn.net/Articles/1116170/",
-        "athor": "jzb",
-        "time_published": "Wed, 23 Dec 2026 14:11:12 +0000"
-      },
-      {
-        "title": "Two stable kernels to spread holiday cheer",
-        "link": "https://lwn.net/Articles/1115828/",
-        "athor": "jzb",
-        "time_published": "Wed, 23 Dec 2026 14:01:53 +0000"
-      },
-      {
-        "title": "Unpatched vulnerability affecting Forgejo instances",
-        "link": "https://lwn.net/Articles/1115798/",
-        "athor": "jzb",
-        "time_published": "Tue, 22 Dec 2026 21:55:36 +0000"
-      },
-      {
-        "title": "Zotero 11 released",
-        "link": "https://lwn.net/Articles/1115788/",
-        "athor": "jzb",
-        "time_published": "Tue, 22 Dec 2026 16:14:34 +0000"
       }
     ]
   },
