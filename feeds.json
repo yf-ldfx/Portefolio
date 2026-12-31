@@ -4,6 +4,149 @@
     "Lien de la source": "https://www.it-connect.fr",
     "posts": [
       {
+        "title": "Faille du touchpad ASUS : non, il ne faut pas abandonner 239 modèles de PC portables",
+        "link": "https://www.it-connect.fr/asus-faille-touchpad-cve-2026-137719/",
+        "athor": "Florian BURNEL",
+        "time_published": "Thu, 31 Dec 2026 06:00:00 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Asus",
+          "Cybersécurité",
+          "Vulnérabilité"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Une faille sans correctif touche 239 modèles de PC portables ASUS. Faut-il les abandonner ? La consigne a changé : voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/asus-faille-touchpad-cve-2026-137719/\">Faille du touchpad ASUS : non, il ne faut pas abandonner 239 modèles de PC portables</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "ConfusedTCP : 48 minutes suffisent pour faire planter un serveur Linux à distance",
+        "link": "https://www.it-connect.fr/confusedtcp-cve-2026-157840-faille-noyau-linux/",
+        "athor": "Florian BURNEL",
+        "time_published": "Thu, 31 Dec 2026 05:00:00 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Cybersécurité",
+          "Linux",
+          "Vulnérabilité"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>ConfusedTCP (CVE-2026-157840) permet de faire planter un serveur Linux à distance, sans authentification. Correctifs, contournement : voici l'essentiel.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/confusedtcp-cve-2026-157840-faille-noyau-linux/\">ConfusedTCP : 48 minutes suffisent pour faire planter un serveur Linux à distance</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont P-256 et Ed25519",
+        "link": "https://www.it-connect.fr/nsa-algorithmes-fragilises-p-256-ed25519/",
+        "athor": "Florian BURNEL",
+        "time_published": "Thu, 31 Dec 2026 02:24:41 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Chiffrement",
+          "Cryptographie",
+          "Cybersécurité",
+          "IA"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>La NSA publie la liste des algorithmes fragilisés par l'IA, dont P-256 et Ed25519. Le NIST fixe leur fin à 2027 : voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/nsa-algorithmes-fragilises-p-256-ed25519/\">Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont P-256 et Ed25519</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "VMware vCenter : une faille corrigée mi-décembre est désormais exploitée (CVE-2026-149566)",
+        "link": "https://www.it-connect.fr/vmware-vcenter-cve-2026-149566-faille-exploitee/",
+        "athor": "Florian BURNEL",
+        "time_published": "Wed, 30 Dec 2026 22:39:00 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Cybersécurité",
+          "VMware",
+          "Vulnérabilités"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Corrigée à la mi-décembre 2026 par Broadcom, la CVE-2026-149566 de VMware vCenter est désormais exploitée, d'après la CISA. Êtes-vous déjà protégé ?</p>\n<p>Le post <a href=\"https://www.it-connect.fr/vmware-vcenter-cve-2026-149566-faille-exploitee/\">VMware vCenter : une faille corrigée mi-décembre est désormais exploitée (CVE-2026-149566)</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Des milliers d’iPhone infectés : le malware P7 cache ses serveurs dans les logos de Nike et Facebook",
+        "link": "https://www.it-connect.fr/malware-p7-iphone-logos-nike-facebook/",
+        "athor": "Florian BURNEL",
+        "time_published": "Wed, 30 Dec 2026 21:39:00 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Apple",
+          "Cybersécurité",
+          "iPhone",
+          "Malware"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Des milliers d'iPhone sont infectés, y compris en France. Le malware P7 cache ses serveurs dans les logos de Nike et Facebook : voici comment vous protéger.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/malware-p7-iphone-logos-nike-facebook/\">Des milliers d’iPhone infectés : le malware P7 cache ses serveurs dans les logos de Nike et Facebook</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "La fondation Apache piratée à cause d’une démo en ligne avec un accès administrateur",
+        "link": "https://www.it-connect.fr/fondation-apache-piratage-demo-syncope-cve-2026-149407/",
+        "athor": "Florian BURNEL",
+        "time_published": "Wed, 30 Dec 2026 20:57:00 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Apache",
+          "Cyberattaque",
+          "Cybersécurité",
+          "Vulnérabilité"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Un pirate est entré dans l'infrastructure de la fondation Apache via une démo publique de Syncope avec un accès administrateur. Voici l'essentiel à savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/fondation-apache-piratage-demo-syncope-cve-2026-149407/\">La fondation Apache piratée à cause d’une démo en ligne avec un accès administrateur</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Windows 11 : un technicien du support Microsoft aurait utilisé un crack pour activer le PC d’un client",
+        "link": "https://www.it-connect.fr/support-microsoft-crack-windows-11-massgrave/",
+        "athor": "Florian BURNEL",
+        "time_published": "Wed, 30 Dec 2026 20:02:39 +0000",
+        "tags": [
+          "Logiciel - OS",
+          "Microsoft",
+          "Windows 11"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Le support de Microsoft a-t-il utilisé un crack ? Un client affirme que son Windows 11 Pro a été activé avec MAS, l'outil de Massgrave. Voici ce que l'on sait.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/support-microsoft-crack-windows-11-massgrave/\">Windows 11 : un technicien du support Microsoft aurait utilisé un crack pour activer le PC d’un client</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Assemblée nationale : le site piraté, 35 millions d’enregistrements seraient en vente",
+        "link": "https://www.it-connect.fr/assemblee-nationale-piratage-0xruby/",
+        "athor": "Florian BURNEL",
+        "time_published": "Wed, 30 Dec 2026 14:12:24 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Cyberattaque",
+          "Cybersécurité",
+          "Fuite de données"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Le site de l'Assemblée nationale a été piraté et 0xRuby affirme avoir volé 35 millions d'enregistrements. Voici ce que l'on sait sur cette cyberattaque.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/assemblee-nationale-piratage-0xruby/\">Assemblée nationale : le site piraté, 35 millions d’enregistrements seraient en vente</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Nouvel An chez GoDeal24 : Office 2024 Standard à 20.99€ et Windows 11 Pro à 12.25€",
+        "link": "https://www.it-connect.fr/bon-plan-licences-godeal24-windows-office-logiciels/",
+        "athor": "La Rédaction",
+        "time_published": "Wed, 30 Dec 2026 14:00:45 +0000",
+        "tags": [
+          "Bons Plans"
+        ],
+        "authors": [
+          "La Rédaction"
+        ],
+        "summary": "<p>GoDeal24 a lancé une vente flash : des promos sur les tarifs des licences Windows 11, Office 2021, Office 2024 et Windows Server 2025.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/bon-plan-licences-godeal24-windows-office-logiciels/\">Nouvel An chez GoDeal24 : Office 2024 Standard à 20.99€ et Windows 11 Pro à 12.25€</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
         "title": "pyclishot : de belles captures de terminal pour vos docs et vos réseaux sociaux",
         "link": "https://www.it-connect.fr/pyclishot-capture-terminal-linux/",
         "athor": "Mickael Dorigny",
@@ -99,153 +242,6 @@
           "Florian BURNEL"
         ],
         "summary": "<p>La CISA alerte sur deux failles GLPI exploitées par des pirates, dont une dans le plugin GenericObject. Versions à installer : voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/glpi-failles-exploitees-cisa-cve-2026-52728/\">GLPI : la CISA alerte sur deux failles exploitées, dont une corrigée en 2020</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Google : du code des modèles d’IA Gemini 4 volé lors d’une intrusion à Noël",
-        "link": "https://www.it-connect.fr/google-vol-code-gemini-4/",
-        "athor": "Florian BURNEL",
-        "time_published": "Tue, 29 Dec 2026 20:06:00 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Cyberattaque",
-          "Cybersécurité",
-          "Google",
-          "IA"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Un pirate a volé du code de Gemini 4 Hydrogen et Gemini 4 Carbon dans un environnement de test de Google, à Noël 2026. Voici ce que l'on sait.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/google-vol-code-gemini-4/\">Google : du code des modèles d’IA Gemini 4 volé lors d’une intrusion à Noël</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Windows 11 tourne sur un Athlon 64 de 2004 grâce à WinPOPBit, un outil open source",
-        "link": "https://www.it-connect.fr/winpopbit-windows-11-vieux-processeurs/",
-        "athor": "Florian BURNEL",
-        "time_published": "Tue, 29 Dec 2026 19:35:00 +0000",
-        "tags": [
-          "Logiciel - OS",
-          "CPU",
-          "Microsoft",
-          "Windows 11"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>WinPOPBit 1.1 modifie le noyau de Windows 11 pour le faire démarrer sur un Athlon 64 ou un Core 2 Duo : fonctionnement, limites, voici l'essentiel à savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/winpopbit-windows-11-vieux-processeurs/\">Windows 11 tourne sur un Athlon 64 de 2004 grâce à WinPOPBit, un outil open source</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Quel iPad Air reconditionné pour vos usages professionnels ?",
-        "link": "https://www.it-connect.fr/ipad-air-reconditionne-usage-professionnel/",
-        "athor": "La Rédaction",
-        "time_published": "Tue, 29 Dec 2026 19:11:33 +0000",
-        "tags": [
-          "Mobile",
-          "Apple",
-          "iPad",
-          "Tablette"
-        ],
-        "authors": [
-          "La Rédaction"
-        ],
-        "summary": "<p>iPad Air 3 à 8 : quel modèle reconditionné choisir pour un usage pro ? Puces, compatibilité iPadOS, stockage et accessoires, voici ce qu'il faut vérifier.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/ipad-air-reconditionne-usage-professionnel/\">Quel iPad Air reconditionné pour vos usages professionnels ?</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "ReBIOS ramène le BIOS Legacy sur les PC récents, pour démarrer Windows XP ou MS-DOS",
-        "link": "https://www.it-connect.fr/rebios-bios-legacy-pc-uefi/",
-        "athor": "Florian BURNEL",
-        "time_published": "Tue, 29 Dec 2026 15:58:00 +0000",
-        "tags": [
-          "Logiciel - OS",
-          "BIOS",
-          "Open Source",
-          "UEFI"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>ReBIOS recrée le BIOS Legacy sur les PC UEFI, pour démarrer Windows XP ou MS-DOS. Fonctionnement, prérequis, limites : voici l'essentiel à savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/rebios-bios-legacy-pc-uefi/\">ReBIOS ramène le BIOS Legacy sur les PC récents, pour démarrer Windows XP ou MS-DOS</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Citrix Endpoint Management piraté : les clients Cloud doivent renouveler tous leurs secrets",
-        "link": "https://www.it-connect.fr/citrix-endpoint-management-cyberattaque-cve-2026-90436/",
-        "athor": "Florian BURNEL",
-        "time_published": "Tue, 29 Dec 2026 15:16:20 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Citrix",
-          "Cyberattaque",
-          "Cybersécurité",
-          "Vulnérabilité"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Un pirate a volé des données de clients dans Citrix Endpoint Management le 24 décembre 2026. Identifiants, certificats : voici les secrets à renouveler.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/citrix-endpoint-management-cyberattaque-cve-2026-90436/\">Citrix Endpoint Management piraté : les clients Cloud doivent renouveler tous leurs secrets</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Ubuntu : supprimer la pop-up « Problème logiciel détecté » et désactiver Apport",
-        "link": "https://www.it-connect.fr/supprimer-pop-up-probleme-logiciel-a-ete-detecte-apport-ubuntu/",
-        "athor": "Mickael Dorigny",
-        "time_published": "Tue, 29 Dec 2026 08:00:00 +0000",
-        "tags": [
-          "Commandes et Système",
-          "Linux",
-          "Ubuntu"
-        ],
-        "authors": [
-          "Mickael Dorigny"
-        ],
-        "summary": "<p>Comment faire disparaître la pop-up \"Un problème logiciel a été détecté\" qui s'affiche au démarrage d'Ubuntu ? Et quel est le rôle du programme Apport ?</p>\n<p>Le post <a href=\"https://www.it-connect.fr/supprimer-pop-up-probleme-logiciel-a-ete-detecte-apport-ubuntu/\">Ubuntu : supprimer la pop-up « Problème logiciel détecté » et désactiver Apport</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire",
-        "link": "https://www.it-connect.fr/claude-desktop-umber-finch-module-cache/",
-        "athor": "Florian BURNEL",
-        "time_published": "Mon, 28 Dec 2026 22:54:00 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Claude",
-          "Confidentialité",
-          "Cybersécurité",
-          "IA"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Umber Finch, un module chiffré de Claude Desktop, pouvait inspecter votre ordinateur. Anthropic l'a retiré de son application : voici ce que l'on sait.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/claude-desktop-umber-finch-module-cache/\">Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Vim : un simple fichier texte peut exécuter des commandes à votre insu (CVE-2026-160591)",
-        "link": "https://www.it-connect.fr/vim-faille-cve-2026-160591-fichier-texte/",
-        "athor": "Florian BURNEL",
-        "time_published": "Mon, 28 Dec 2026 22:18:00 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Cybersécurité",
-          "Linux",
-          "Vulnérabilité"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Une faille dans Vim (CVE-2026-160591) permet à un simple fichier texte d'exécuter des commandes. Debian, Ubuntu, RHEL : voici comment vous protéger.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/vim-faille-cve-2026-160591-fichier-texte/\">Vim : un simple fichier texte peut exécuter des commandes à votre insu (CVE-2026-160591)</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Cyberattaque chez Mistral AI : le code et les secrets d’utilisateurs de Vibe potentiellement exposés",
-        "link": "https://www.it-connect.fr/cyberattaque-mistral-ai-vibe/",
-        "athor": "Florian BURNEL",
-        "time_published": "Mon, 28 Dec 2026 21:35:52 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Cyberattaque",
-          "Cybersécurité",
-          "IA",
-          "Mistral AI"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Un pirate a accédé à des environnements de Mistral Vibe en novembre 2026. Code source, fichiers, clés API : voici ce que l'on sait et comment réagir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/cyberattaque-mistral-ai-vibe/\">Cyberattaque chez Mistral AI : le code et les secrets d’utilisateurs de Vibe potentiellement exposés</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
       }
     ]
   },
@@ -253,6 +249,78 @@
     "Titre de la source": "Phoronix",
     "Lien de la source": "https://www.phoronix.com/",
     "posts": [
+      {
+        "title": "GNU Hurd Achieves Booting In UEFI - Early Support Too For Booting From An NVMe SSD",
+        "link": "https://www.phoronix.com/news/GNU-Hurd-NVMe-SSD-UEFI",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 30 Dec 2026 21:36:00 -0500"
+      },
+      {
+        "title": "Intel Graphics, NVIDIA Vera & Ryzen 9 9950X3D2 Topped 2026 For Linux Fans",
+        "link": "https://www.phoronix.com/news/Top-Phoronix-Articles-2026",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 30 Dec 2026 20:46:46 -0500"
+      },
+      {
+        "title": "Box64 0.4.6 Released With Scalability Fixes, Better Non-4K Pagesize Handling",
+        "link": "https://www.phoronix.com/news/Box64-0.4.6-Released",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 30 Dec 2026 19:05:06 -0500"
+      },
+      {
+        "title": "EndeavourOS Triton Released With KDE Plasma Wayland Live Session, COSMIC Option",
+        "link": "https://www.phoronix.com/news/EndeavourOS-Triton",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 30 Dec 2026 16:08:16 -0500"
+      },
+      {
+        "title": "Open-Source Nouveau + NVK Around 60% The Performance Of NVIDIA's Driver For 2026",
+        "link": "https://www.phoronix.com/review/nvidia-nouveau-eoy2026",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 30 Dec 2026 13:45:55 -0500"
+      },
+      {
+        "title": "GNU Hurd Begins Seeing AI Contributions, Hurd Now Runs On Three Different Init Systems",
+        "link": "https://www.phoronix.com/news/GNU-Hurd-Q3-2026",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 30 Dec 2026 11:39:00 -0500"
+      },
+      {
+        "title": "Linux 7.5 Improves Support For 15 Year Old ASUS Transformer Tablets",
+        "link": "https://www.phoronix.com/news/Linux-7.5-ASUS-TF-Tablets",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 30 Dec 2026 11:19:11 -0500"
+      },
+      {
+        "title": "Old Input Keypads & Mid-2000s Skype/VoIP Headset Drivers Retired In Linux 7.5",
+        "link": "https://www.phoronix.com/news/Linux-7.5-Input",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 30 Dec 2026 10:53:04 -0500"
+      },
+      {
+        "title": "Linux 7.5 Shows Up To 4.2x Improvement From Scalability Enhancements For Dentry Refcounts",
+        "link": "https://www.phoronix.com/news/Linux-7.5-Dentry-Refcounts",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 30 Dec 2026 06:56:18 -0500"
+      },
+      {
+        "title": "Niri 26.12 Scrollable-Tiling Wayland Compositor Ships Latest Features",
+        "link": "https://www.phoronix.com/news/Niri-26.12-Released",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 30 Dec 2026 06:37:08 -0500"
+      },
+      {
+        "title": "NVIDIA Develops Open-Source VA-API Driver Built Atop Vulkan Video",
+        "link": "https://www.phoronix.com/news/NVIDIA-VA-API-On-Vulkan",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 30 Dec 2026 06:11:44 -0500"
+      },
+      {
+        "title": "Ceph Seeing As Much As 5x Read Bandwidth Improvement In Linux 7.5",
+        "link": "https://www.phoronix.com/news/Linux-7.5-Ceph",
+        "athor": "Michael Larabel",
+        "time_published": "Wed, 30 Dec 2026 05:57:32 -0500"
+      },
       {
         "title": "ReactOS Ends 2026 With Big Improvement Toward Booting On Modern Hardware & Driver Fixes",
         "link": "https://www.phoronix.com/news/ReactOS-2026-Arbiter",
@@ -372,78 +440,6 @@
         "link": "https://www.phoronix.com/news/Linux-7.5-Early-Benchmarks",
         "athor": "Michael Larabel",
         "time_published": "Sun, 27 Dec 2026 06:37:41 -0500"
-      },
-      {
-        "title": "Dav1d 1.6 Released With Much Greater Scalability For Today's High Core Count CPUs",
-        "link": "https://www.phoronix.com/news/dav1d-1.6-Released",
-        "athor": "Michael Larabel",
-        "time_published": "Sun, 27 Dec 2026 06:18:30 -0500"
-      },
-      {
-        "title": "Linux 7.5 Perf Tools Adds AMD Zen 6 Metrics, Gets Ready For Diamond Rapids & Nova Lake",
-        "link": "https://www.phoronix.com/news/Linux-7.5-Perf-Tools",
-        "athor": "Michael Larabel",
-        "time_published": "Sun, 27 Dec 2026 06:11:27 -0500"
-      },
-      {
-        "title": "Asahi Linux Ending Out 2026 With Trackpad Improvements, KVM On Apple M3",
-        "link": "https://www.phoronix.com/news/Asahi-Linux-EOY2026",
-        "athor": "Michael Larabel",
-        "time_published": "Sun, 27 Dec 2026 06:00:46 -0500"
-      },
-      {
-        "title": "Shotcut 27.1 Alpha Introduces New Vulkan GPU Pipeline, New Optional AI Features",
-        "link": "https://www.phoronix.com/news/Shotcut-27.1-Alpha",
-        "athor": "Michael Larabel",
-        "time_published": "Sat, 26 Dec 2026 20:28:20 -0500"
-      },
-      {
-        "title": "Microsoft Helps Optimize Linux Boot Process For Many-Core Systems",
-        "link": "https://www.phoronix.com/news/Linux-7.5-Workqueue",
-        "athor": "Michael Larabel",
-        "time_published": "Sat, 26 Dec 2026 18:11:06 -0500"
-      },
-      {
-        "title": "NTFS Driver Lands O_TMPFILE Support & Many Fixes For Linux 7.5",
-        "link": "https://www.phoronix.com/news/Linux-7.5-NTFS",
-        "athor": "Michael Larabel",
-        "time_published": "Sat, 26 Dec 2026 14:55:00 -0500"
-      },
-      {
-        "title": "Omarchy's Easy Install Process On Qualcomm Snapdragon X2 Hardware",
-        "link": "https://www.phoronix.com/review/omarchy-snapdragon-x2",
-        "athor": "Michael Larabel",
-        "time_published": "Sat, 26 Dec 2026 09:39:09 -0500"
-      },
-      {
-        "title": "Linux 7.5 Crypto Improvements For Modern Intel & AMD CPUs",
-        "link": "https://www.phoronix.com/news/Linux-7.5-Crypto",
-        "athor": "Michael Larabel",
-        "time_published": "Sat, 26 Dec 2026 08:16:51 -0500"
-      },
-      {
-        "title": "Mesa's ACO Compiler Begins Seeing AMD GFX13 / RDNA5 Enablement",
-        "link": "https://www.phoronix.com/news/ACO-AMD-GFX13-Enablement",
-        "athor": "Michael Larabel",
-        "time_published": "Sat, 26 Dec 2026 06:28:09 -0500"
-      },
-      {
-        "title": "Linux 7.5 Introduces New Drivers For Logitech & HP HyperX Headsets",
-        "link": "https://www.phoronix.com/news/Linux-7.5-HID",
-        "athor": "Michael Larabel",
-        "time_published": "Sat, 26 Dec 2026 06:15:55 -0500"
-      },
-      {
-        "title": "Linux 7.5 Merges Driver Override Restrictions, Torvalds: \"I'm Just A Monkey On Crack\"",
-        "link": "https://www.phoronix.com/news/Linux-7.5-Driver-Core",
-        "athor": "Michael Larabel",
-        "time_published": "Sat, 26 Dec 2026 06:00:51 -0500"
-      },
-      {
-        "title": "Happy Holidays 2026",
-        "link": "https://www.phoronix.com/news/Happy-Holidays-2026",
-        "athor": "Michael Larabel",
-        "time_published": "Fri, 25 Dec 2026 21:00:01 -0500"
       }
     ]
   },
@@ -451,6 +447,24 @@
     "Titre de la source": "LWN.net",
     "Lien de la source": "https://lwn.net",
     "posts": [
+      {
+        "title": "[$] Paperless-ngx: a document-management system",
+        "link": "https://lwn.net/Articles/1107829/",
+        "athor": "jzb",
+        "time_published": "Wed, 30 Dec 2026 14:55:28 +0000"
+      },
+      {
+        "title": "Three stable kernels for Wednesday",
+        "link": "https://lwn.net/Articles/1117028/",
+        "athor": "jzb",
+        "time_published": "Wed, 30 Dec 2026 13:59:55 +0000"
+      },
+      {
+        "title": "Security updates for Wednesday",
+        "link": "https://lwn.net/Articles/1117027/",
+        "athor": "jzb",
+        "time_published": "Wed, 30 Dec 2026 13:50:41 +0000"
+      },
       {
         "title": "[$] In-place memory conversion for confidential VMs",
         "link": "https://lwn.net/Articles/1113887/",
@@ -522,24 +536,6 @@
         "link": "https://lwn.net/Articles/1116407/",
         "athor": "jzb",
         "time_published": "Thu, 24 Dec 2026 14:25:36 +0000"
-      },
-      {
-        "title": "Security updates for Thursday",
-        "link": "https://lwn.net/Articles/1116405/",
-        "athor": "jzb",
-        "time_published": "Thu, 24 Dec 2026 14:03:54 +0000"
-      },
-      {
-        "title": "[$] LWN.net Weekly Edition for December 24, 2026",
-        "link": "https://lwn.net/Articles/1114481/",
-        "athor": "jzb",
-        "time_published": "Thu, 24 Dec 2026 02:04:13 +0000"
-      },
-      {
-        "title": "[$] LWN's 2026 retrospective",
-        "link": "https://lwn.net/Articles/1113188/",
-        "athor": "corbet",
-        "time_published": "Wed, 23 Dec 2026 17:30:02 +0000"
       }
     ]
   },
