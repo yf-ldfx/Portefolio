@@ -4,6 +4,85 @@
     "Lien de la source": "https://www.it-connect.fr",
     "posts": [
       {
+        "title": "Grok 5 débarque en bêta : l’IA d’Elon Musk peut-elle rivaliser avec Claude et GPT ?",
+        "link": "https://www.it-connect.fr/grok-5-beta-ia-elon-musk/",
+        "athor": "Florian BURNEL",
+        "time_published": "Thu, 31 Dec 2026 23:00:28 +0000",
+        "tags": [
+          "Web",
+          "IA",
+          "LLM"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>SpaceX a dévoilé Grok 5 en bêta. Benchmarks, coût, tarifs de l'API, accès : que vaut l'IA d'Elon Musk face à Claude, GPT et Gemini ? Voici l'essentiel.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/grok-5-beta-ia-elon-musk/\">Grok 5 débarque en bêta : l’IA d’Elon Musk peut-elle rivaliser avec Claude et GPT ?</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "GitHub Actions au ralenti ? GitHub corrigeait en urgence une faille de sécurité !",
+        "link": "https://www.it-connect.fr/github-actions-faille-corrigee-perturbations/",
+        "athor": "Florian BURNEL",
+        "time_published": "Thu, 31 Dec 2026 19:35:54 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Cybersécurité",
+          "GitHub",
+          "Vulnérabilité"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>GitHub Actions a tourné au ralenti le 30 décembre 2026 : une faille de sécurité était corrigée en urgence. Faut-il renouveler vos secrets ? Voici l'essentiel.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/github-actions-faille-corrigee-perturbations/\">GitHub Actions au ralenti ? GitHub corrigeait en urgence une faille de sécurité !</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Parcoursup : le site d’information piraté, 2 millions d’enregistrements publiés par 0xRuby",
+        "link": "https://www.it-connect.fr/parcoursup-piratage-site-information-decembre-2026/",
+        "athor": "Florian BURNEL",
+        "time_published": "Thu, 31 Dec 2026 16:03:00 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Cyberattaque",
+          "Cybersécurité",
+          "Fuite de données"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Le site d'information de Parcoursup a été piraté et 2 millions d'enregistrements sont en ligne. Candidats, comptes : voici ce que l'on sait.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/parcoursup-piratage-site-information-decembre-2026/\">Parcoursup : le site d’information piraté, 2 millions d’enregistrements publiés par 0xRuby</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "TP-Link Omada : une faille critique permet d’exécuter du code à distance sur le contrôleur",
+        "link": "https://www.it-connect.fr/tp-link-omada-controller-faille-cve-2026-126502/",
+        "athor": "Florian BURNEL",
+        "time_published": "Thu, 31 Dec 2026 15:24:39 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Cybersécurité",
+          "TP-Link",
+          "Vulnérabilités"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>TP-Link a corrigé six failles dans Omada Controller, dont la CVE-2026-126502 qui permet d'exécuter du code à distance. Voici les versions à installer.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/tp-link-omada-controller-faille-cve-2026-126502/\">TP-Link Omada : une faille critique permet d’exécuter du code à distance sur le contrôleur</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "UniFi OS : cette faille critique permet de contourner l’authentification (CVE-2026-162357)",
+        "link": "https://www.it-connect.fr/unifi-os-faille-critique-cve-2026-162357/",
+        "athor": "Florian BURNEL",
+        "time_published": "Thu, 31 Dec 2026 09:00:00 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Cybersécurité",
+          "Réseau",
+          "Vulnérabilité"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Ubiquiti corrige dix failles dans UniFi OS, dont la CVE-2026-162357, une faille critique exploitable sans compte. Voici les versions à installer.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/unifi-os-faille-critique-cve-2026-162357/\">UniFi OS : cette faille critique permet de contourner l’authentification (CVE-2026-162357)</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
         "title": "Faille du touchpad ASUS : non, il ne faut pas abandonner 239 modèles de PC portables",
         "link": "https://www.it-connect.fr/asus-faille-touchpad-cve-2026-137719/",
         "athor": "Florian BURNEL",
@@ -160,88 +239,6 @@
           "Mickael Dorigny"
         ],
         "summary": "<p>Transformez la sortie d'une commande Linux en une image PNG soignée avec pyclishot, un outil open source : installation, options utiles et thèmes.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/pyclishot-capture-terminal-linux/\">pyclishot : de belles captures de terminal pour vos docs et vos réseaux sociaux</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "ARTEX : des agents IA testent en masse les mots de passe volés par des infostealers",
-        "link": "https://www.it-connect.fr/artex-infostealers-mots-de-passe-voles/",
-        "athor": "Florian BURNEL",
-        "time_published": "Wed, 30 Dec 2026 06:00:00 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Cybersécurité",
-          "IA",
-          "Malware",
-          "Mots de passe"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Des agents IA ont reçu 181 899 identifiants à tester, en partie volés par des infostealers. Certains fonctionnaient encore : voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/artex-infostealers-mots-de-passe-voles/\">ARTEX : des agents IA testent en masse les mots de passe volés par des infostealers</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox VE, KVM et les VPS (CVE-2026-137688)",
-        "link": "https://www.it-connect.fr/qemu-cve-2026-137688-proxmox-evasion-vm/",
-        "athor": "Florian BURNEL",
-        "time_published": "Wed, 30 Dec 2026 05:00:00 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Cybersécurité",
-          "Proxmox",
-          "Virtualisation",
-          "Vulnérabilité"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Une faille dans QEMU (CVE-2026-137688) permet de sortir d'une VM pour viser l'hôte. Proxmox VE, serveurs KVM, VPS : voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/qemu-cve-2026-137688-proxmox-evasion-vm/\">QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox VE, KVM et les VPS (CVE-2026-137688)</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "PaperCut NG/MF : sept failles corrigées en urgence face à des attaques automatisées par IA",
-        "link": "https://www.it-connect.fr/papercut-ng-mf-failles-cve-2026-160619-160620/",
-        "athor": "Florian BURNEL",
-        "time_published": "Tue, 29 Dec 2026 23:32:53 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Cyberattaque",
-          "Cybersécurité",
-          "Vulnérabilités"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>PaperCut NG et MF : les versions 26.0.8 et 25.0.15 corrigent sept failles, dont deux critiques, face à des attaques en cours. Voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/papercut-ng-mf-failles-cve-2026-160619-160620/\">PaperCut NG/MF : sept failles corrigées en urgence face à des attaques automatisées par IA</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "BunkerBuster : une faille du noyau Linux rend accessibles des services bloqués par le pare-feu",
-        "link": "https://www.it-connect.fr/bunkerbuster-cve-2026-157642-faille-noyau-linux/",
-        "athor": "Florian BURNEL",
-        "time_published": "Tue, 29 Dec 2026 22:00:00 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Cybersécurité",
-          "Linux",
-          "Vulnérabilité"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>BunkerBuster (CVE-2026-157642), une faille du noyau Linux, donne accès à des services bloqués par le pare-feu en IPv6. La solution : le patch du noyau.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/bunkerbuster-cve-2026-157642-faille-noyau-linux/\">BunkerBuster : une faille du noyau Linux rend accessibles des services bloqués par le pare-feu</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "GLPI : la CISA alerte sur deux failles exploitées, dont une corrigée en 2020",
-        "link": "https://www.it-connect.fr/glpi-failles-exploitees-cisa-cve-2026-52728/",
-        "athor": "Florian BURNEL",
-        "time_published": "Tue, 29 Dec 2026 20:48:00 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Cybersécurité",
-          "GLPI",
-          "Vulnérabilités"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>La CISA alerte sur deux failles GLPI exploitées par des pirates, dont une dans le plugin GenericObject. Versions à installer : voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/glpi-failles-exploitees-cisa-cve-2026-52728/\">GLPI : la CISA alerte sur deux failles exploitées, dont une corrigée en 2020</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
       }
     ]
   },
@@ -249,6 +246,54 @@
     "Titre de la source": "Phoronix",
     "Lien de la source": "https://www.phoronix.com/",
     "posts": [
+      {
+        "title": "Linux 7.5 Finally Enables HDR Support For Pre-Icelake Intel Laptops",
+        "link": "https://www.phoronix.com/news/Linux-7.5-Older-Laptops-HDR",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 31 Dec 2026 19:48:02 -0500"
+      },
+      {
+        "title": "Intel Arc B580 Battlemage Performance Up 55% On Linux Over Last Year",
+        "link": "https://www.phoronix.com/review/intel-arc-battlemage-linux-2026",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 31 Dec 2026 10:23:33 -0500"
+      },
+      {
+        "title": "Security Vulnerabilities, Vibe Coding & Arch Linux Malware Topping 2026 Open-Source News",
+        "link": "https://www.phoronix.com/news/Top-Linux-News-2026",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 31 Dec 2026 09:35:38 -0500"
+      },
+      {
+        "title": "Experimental Project Gets Debian User-Space Running On Google's Fuchsia",
+        "link": "https://www.phoronix.com/news/Debian-On-Fuchsia",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 31 Dec 2026 09:27:51 -0500"
+      },
+      {
+        "title": "Claude AI Brought Linux On Late 1980s Sun Microsystems Workstations Back To Life",
+        "link": "https://www.phoronix.com/news/Linux-Sun-3-LLM-Resurrection",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 31 Dec 2026 06:59:23 -0500"
+      },
+      {
+        "title": "ReactOS Now Has Better Support For Layered Windows, Aero Glass Effect Finally Working",
+        "link": "https://www.phoronix.com/news/ReactOS-Layered-Windows",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 31 Dec 2026 06:38:01 -0500"
+      },
+      {
+        "title": "NVIDIA VA-API Driver \"Ultra Direct Edition\" Brings Zero-Copy Decoding, No CUDA",
+        "link": "https://www.phoronix.com/news/NVIDIA-VA-API-Ultra-Direct",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 31 Dec 2026 06:30:19 -0500"
+      },
+      {
+        "title": "Linux 7.5 Introduces New Driver For RGB LEDs ON ASUS NVMe Enclosures",
+        "link": "https://www.phoronix.com/news/ASUS-Aura-RGB-LED-Linux-7.5",
+        "athor": "Michael Larabel",
+        "time_published": "Thu, 31 Dec 2026 06:15:50 -0500"
+      },
       {
         "title": "GNU Hurd Achieves Booting In UEFI - Early Support Too For Booting From An NVMe SSD",
         "link": "https://www.phoronix.com/news/GNU-Hurd-NVMe-SSD-UEFI",
@@ -392,54 +437,6 @@
         "link": "https://www.phoronix.com/news/Linux-7.5-DRM-Graphics",
         "athor": "Michael Larabel",
         "time_published": "Mon, 28 Dec 2026 08:24:40 -0500"
-      },
-      {
-        "title": "Microsoft Engineer Nearly Halves Linux's SMP Init Time With 3 Lines Of Code",
-        "link": "https://www.phoronix.com/news/Linux-Init-SMP-Half-Microsoft",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 28 Dec 2026 08:05:59 -0500"
-      },
-      {
-        "title": "AV2 Decoder Being Written In Rust With Vulkan Compute Shaders",
-        "link": "https://www.phoronix.com/news/AV2-Vulkan",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 28 Dec 2026 06:22:35 -0500"
-      },
-      {
-        "title": "LoongArch Sees New BPF JIT Features & Other Improvements For Linux 7.5",
-        "link": "https://www.phoronix.com/news/Linux-7.5-LoongArch",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 28 Dec 2026 06:09:00 -0500"
-      },
-      {
-        "title": "F2FS Enables Sub-Page Block Size Support + Other Enhancements For Linux 7.5",
-        "link": "https://www.phoronix.com/news/Linux-7.5-F2FS",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 28 Dec 2026 05:56:30 -0500"
-      },
-      {
-        "title": "Intel's Jay Compiler Providing Nice Performance Gains For Intel Gaming / AI / Graphics On Linux",
-        "link": "https://www.phoronix.com/review/intel-jay-linux",
-        "athor": "Michael Larabel",
-        "time_published": "Sun, 27 Dec 2026 15:09:00 -0500"
-      },
-      {
-        "title": "APITrace 15.0 Released For Tracing OpenGL / Direct3D API Calls",
-        "link": "https://www.phoronix.com/news/APITrace-15.0-Released",
-        "athor": "Michael Larabel",
-        "time_published": "Sun, 27 Dec 2026 08:27:10 -0500"
-      },
-      {
-        "title": "GCC LLM Skills To Help Open-Source Compiler Developers",
-        "link": "https://www.phoronix.com/news/GCC-LLM-Skills",
-        "athor": "Michael Larabel",
-        "time_published": "Sun, 27 Dec 2026 08:17:55 -0500"
-      },
-      {
-        "title": "Early Linux 7.5 Benchmarks Showing Some Nice Performance Gains On AMD Strix Halo",
-        "link": "https://www.phoronix.com/news/Linux-7.5-Early-Benchmarks",
-        "athor": "Michael Larabel",
-        "time_published": "Sun, 27 Dec 2026 06:37:41 -0500"
       }
     ]
   },
@@ -447,6 +444,18 @@
     "Titre de la source": "LWN.net",
     "Lien de la source": "https://lwn.net",
     "posts": [
+      {
+        "title": "Niri 26.12 released",
+        "link": "https://lwn.net/Articles/1117144/",
+        "athor": "jzb",
+        "time_published": "Thu, 31 Dec 2026 14:17:58 +0000"
+      },
+      {
+        "title": "Security updates for Thursday",
+        "link": "https://lwn.net/Articles/1117143/",
+        "athor": "jzb",
+        "time_published": "Thu, 31 Dec 2026 14:03:58 +0000"
+      },
       {
         "title": "[$] Paperless-ngx: a document-management system",
         "link": "https://lwn.net/Articles/1107829/",
@@ -524,18 +533,6 @@
         "link": "https://lwn.net/Articles/1116414/",
         "athor": "daroc",
         "time_published": "Thu, 24 Dec 2026 16:03:22 +0000"
-      },
-      {
-        "title": "[$] The beginning of the 7.5 merge window",
-        "link": "https://lwn.net/Articles/1115624/",
-        "athor": "corbet",
-        "time_published": "Thu, 24 Dec 2026 14:26:02 +0000"
-      },
-      {
-        "title": "GNU coreutils 9.13 released",
-        "link": "https://lwn.net/Articles/1116407/",
-        "athor": "jzb",
-        "time_published": "Thu, 24 Dec 2026 14:25:36 +0000"
       }
     ]
   },
