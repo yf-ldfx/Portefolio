@@ -4,6 +4,104 @@
     "Lien de la source": "https://www.it-connect.fr",
     "posts": [
       {
+        "title": "Ladybird sur Windows : ce navigateur open source n’utilise ni le moteur de Chrome, ni celui de Firefox",
+        "link": "https://www.it-connect.fr/ladybird-navigateur-windows-alpha/",
+        "athor": "Florian BURNEL",
+        "time_published": "Sat, 02 Jan 2027 06:30:00 +0000",
+        "tags": [
+          "Web",
+          "Navigateur",
+          "Open Source",
+          "Windows"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Ladybird, le navigateur open source doté de son propre moteur, arrive sur Windows en alpha. Extensions, limites, installation : voici l'essentiel à savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/ladybird-navigateur-windows-alpha/\">Ladybird sur Windows : ce navigateur open source n’utilise ni le moteur de Chrome, ni celui de Firefox</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Cyberattaque chez Foxit : des documents eSign téléchargés et des secrets Entra ID exposés",
+        "link": "https://www.it-connect.fr/foxit-cyberattaque-esign-secrets-entra-id/",
+        "athor": "Florian BURNEL",
+        "time_published": "Sat, 02 Jan 2027 06:00:00 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Cyberattaque",
+          "Cybersécurité",
+          "Entra ID",
+          "Fuite de données"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Cyberattaque chez Foxit : des documents eSign ont été téléchargés et des secrets Entra ID exposés. Voici les actions à mener pour vous protéger.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/foxit-cyberattaque-esign-secrets-entra-id/\">Cyberattaque chez Foxit : des documents eSign téléchargés et des secrets Entra ID exposés</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Vos conversations avec Claude n’étaient pas si privées : leurs titres partaient chez un prestataire",
+        "link": "https://www.it-connect.fr/claude-titres-conversations-sift-anthropic/",
+        "athor": "Florian BURNEL",
+        "time_published": "Fri, 01 Jan 2027 23:15:00 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Claude",
+          "Confidentialité",
+          "Cybersécurité",
+          "IA"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Anthropic a transmis à Sift les titres des conversations Claude de juin 2024 à décembre 2026. Données, services concernés : voici ce qu'il faut savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/claude-titres-conversations-sift-anthropic/\">Vos conversations avec Claude n’étaient pas si privées : leurs titres partaient chez un prestataire</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Caisse d’Épargne, Banque Populaire : des IBAN de pros potentiellement exposés suite à une cyberattaque",
+        "link": "https://www.it-connect.fr/caisse-epargne-banque-populaire-ipaidthat-iban/",
+        "athor": "Florian BURNEL",
+        "time_published": "Fri, 01 Jan 2027 22:13:44 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Cybersécurité",
+          "Fuite de données"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>La Caisse d'Épargne et Banque Populaire alertent leurs clients pros : des IBAN ont pu être exposés chez iPaidThat. Risques, réflexes : voici l'essentiel.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/caisse-epargne-banque-populaire-ipaidthat-iban/\">Caisse d’Épargne, Banque Populaire : des IBAN de pros potentiellement exposés suite à une cyberattaque</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "d0wnp0ur : ce kit de piratage cible les iPhone sous iOS 27 pour voler les cookies",
+        "link": "https://www.it-connect.fr/d0wnp0ur-kit-exploitation-ios-27-iphone/",
+        "athor": "Florian BURNEL",
+        "time_published": "Fri, 01 Jan 2027 15:32:00 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Apple",
+          "Cybersécurité",
+          "iOS",
+          "iPhone"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Le kit d0wnp0ur vise les iPhone sous iOS 27.0 à 27.2.1 pour voler les cookies de Safari. Versions à installer, sessions à fermer : voici l'essentiel à savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/d0wnp0ur-kit-exploitation-ios-27-iphone/\">d0wnp0ur : ce kit de piratage cible les iPhone sous iOS 27 pour voler les cookies</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
+        "title": "Nuclei piégé par les agents IA de son propre éditeur : un voleur d’identifiants dans les templates officiels",
+        "link": "https://www.it-connect.fr/nuclei-templates-agents-ia-projectdiscovery/",
+        "athor": "Florian BURNEL",
+        "time_published": "Fri, 01 Jan 2027 14:46:15 +0000",
+        "tags": [
+          "Actu Cybersécurité",
+          "Cybersécurité",
+          "GitHub",
+          "IA"
+        ],
+        "authors": [
+          "Florian BURNEL"
+        ],
+        "summary": "<p>Les agents IA de ProjectDiscovery ont glissé un voleur d'identifiants dans les templates Nuclei. Voici comment savoir si vos secrets sont exposés.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/nuclei-templates-agents-ia-projectdiscovery/\">Nuclei piégé par les agents IA de son propre éditeur : un voleur d’identifiants dans les templates officiels</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
+      },
+      {
         "title": "Grok 5 débarque en bêta : l’IA d’Elon Musk peut-elle rivaliser avec Claude et GPT ?",
         "link": "https://www.it-connect.fr/grok-5-beta-ia-elon-musk/",
         "athor": "Florian BURNEL",
@@ -146,99 +244,6 @@
           "Florian BURNEL"
         ],
         "summary": "<p>Corrigée à la mi-décembre 2026 par Broadcom, la CVE-2026-149566 de VMware vCenter est désormais exploitée, d'après la CISA. Êtes-vous déjà protégé ?</p>\n<p>Le post <a href=\"https://www.it-connect.fr/vmware-vcenter-cve-2026-149566-faille-exploitee/\">VMware vCenter : une faille corrigée mi-décembre est désormais exploitée (CVE-2026-149566)</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Des milliers d’iPhone infectés : le malware P7 cache ses serveurs dans les logos de Nike et Facebook",
-        "link": "https://www.it-connect.fr/malware-p7-iphone-logos-nike-facebook/",
-        "athor": "Florian BURNEL",
-        "time_published": "Wed, 30 Dec 2026 21:39:00 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Apple",
-          "Cybersécurité",
-          "iPhone",
-          "Malware"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Des milliers d'iPhone sont infectés, y compris en France. Le malware P7 cache ses serveurs dans les logos de Nike et Facebook : voici comment vous protéger.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/malware-p7-iphone-logos-nike-facebook/\">Des milliers d’iPhone infectés : le malware P7 cache ses serveurs dans les logos de Nike et Facebook</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "La fondation Apache piratée à cause d’une démo en ligne avec un accès administrateur",
-        "link": "https://www.it-connect.fr/fondation-apache-piratage-demo-syncope-cve-2026-149407/",
-        "athor": "Florian BURNEL",
-        "time_published": "Wed, 30 Dec 2026 20:57:00 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Apache",
-          "Cyberattaque",
-          "Cybersécurité",
-          "Vulnérabilité"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Un pirate est entré dans l'infrastructure de la fondation Apache via une démo publique de Syncope avec un accès administrateur. Voici l'essentiel à savoir.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/fondation-apache-piratage-demo-syncope-cve-2026-149407/\">La fondation Apache piratée à cause d’une démo en ligne avec un accès administrateur</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Windows 11 : un technicien du support Microsoft aurait utilisé un crack pour activer le PC d’un client",
-        "link": "https://www.it-connect.fr/support-microsoft-crack-windows-11-massgrave/",
-        "athor": "Florian BURNEL",
-        "time_published": "Wed, 30 Dec 2026 20:02:39 +0000",
-        "tags": [
-          "Logiciel - OS",
-          "Microsoft",
-          "Windows 11"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Le support de Microsoft a-t-il utilisé un crack ? Un client affirme que son Windows 11 Pro a été activé avec MAS, l'outil de Massgrave. Voici ce que l'on sait.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/support-microsoft-crack-windows-11-massgrave/\">Windows 11 : un technicien du support Microsoft aurait utilisé un crack pour activer le PC d’un client</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Assemblée nationale : le site piraté, 35 millions d’enregistrements seraient en vente",
-        "link": "https://www.it-connect.fr/assemblee-nationale-piratage-0xruby/",
-        "athor": "Florian BURNEL",
-        "time_published": "Wed, 30 Dec 2026 14:12:24 +0000",
-        "tags": [
-          "Actu Cybersécurité",
-          "Cyberattaque",
-          "Cybersécurité",
-          "Fuite de données"
-        ],
-        "authors": [
-          "Florian BURNEL"
-        ],
-        "summary": "<p>Le site de l'Assemblée nationale a été piraté et 0xRuby affirme avoir volé 35 millions d'enregistrements. Voici ce que l'on sait sur cette cyberattaque.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/assemblee-nationale-piratage-0xruby/\">Assemblée nationale : le site piraté, 35 millions d’enregistrements seraient en vente</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "Nouvel An chez GoDeal24 : Office 2024 Standard à 20.99€ et Windows 11 Pro à 12.25€",
-        "link": "https://www.it-connect.fr/bon-plan-licences-godeal24-windows-office-logiciels/",
-        "athor": "La Rédaction",
-        "time_published": "Wed, 30 Dec 2026 14:00:45 +0000",
-        "tags": [
-          "Bons Plans"
-        ],
-        "authors": [
-          "La Rédaction"
-        ],
-        "summary": "<p>GoDeal24 a lancé une vente flash : des promos sur les tarifs des licences Windows 11, Office 2021, Office 2024 et Windows Server 2025.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/bon-plan-licences-godeal24-windows-office-logiciels/\">Nouvel An chez GoDeal24 : Office 2024 Standard à 20.99€ et Windows 11 Pro à 12.25€</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
-      },
-      {
-        "title": "pyclishot : de belles captures de terminal pour vos docs et vos réseaux sociaux",
-        "link": "https://www.it-connect.fr/pyclishot-capture-terminal-linux/",
-        "athor": "Mickael Dorigny",
-        "time_published": "Wed, 30 Dec 2026 07:30:00 +0000",
-        "tags": [
-          "Commandes et Système",
-          "Linux",
-          "python"
-        ],
-        "authors": [
-          "Mickael Dorigny"
-        ],
-        "summary": "<p>Transformez la sortie d'une commande Linux en une image PNG soignée avec pyclishot, un outil open source : installation, options utiles et thèmes.</p>\n<p>Le post <a href=\"https://www.it-connect.fr/pyclishot-capture-terminal-linux/\">pyclishot : de belles captures de terminal pour vos docs et vos réseaux sociaux</a> a été publié sur <a href=\"https://www.it-connect.fr\">IT-Connect</a>.</p>"
       }
     ]
   },
@@ -246,6 +251,48 @@
     "Titre de la source": "Phoronix",
     "Lien de la source": "https://www.phoronix.com/",
     "posts": [
+      {
+        "title": "Steam On Linux Ends 2026 With 4.4% Marketshare",
+        "link": "https://www.phoronix.com/news/Steam-Survey-December-2026",
+        "athor": "Michael Larabel",
+        "time_published": "Fri, 01 Jan 2027 19:25:26 -0500"
+      },
+      {
+        "title": "Microsoft Triples The Size Of Their Hyper-V / Azure Linux Maintainer Team",
+        "link": "https://www.phoronix.com/news/Microsoft-More-Hyper-V-Linux",
+        "athor": "Michael Larabel",
+        "time_published": "Fri, 01 Jan 2027 15:48:16 -0500"
+      },
+      {
+        "title": "Linux 7.5 Continues Hardening The Network Code Against Malicious APs",
+        "link": "https://www.phoronix.com/news/Linux-7.5-More-Networking",
+        "athor": "Michael Larabel",
+        "time_published": "Fri, 01 Jan 2027 09:58:27 -0500"
+      },
+      {
+        "title": "Igalia Continues Improving AMDGPU HDR Linux Support",
+        "link": "https://www.phoronix.com/news/AMDGPU-HDR-Better-2027",
+        "athor": "Michael Larabel",
+        "time_published": "Fri, 01 Jan 2027 09:30:34 -0500"
+      },
+      {
+        "title": "systemd's Security Model Documented With What Constitutes A Security Vulnerability",
+        "link": "https://www.phoronix.com/news/systemd-Security-Model",
+        "athor": "Michael Larabel",
+        "time_published": "Fri, 01 Jan 2027 06:58:05 -0500"
+      },
+      {
+        "title": "Felix86 Emulator For x86_64 Games/Apps On RISC-V Up To 83% The Native Performance",
+        "link": "https://www.phoronix.com/news/Felix86-83p-Native-Performance",
+        "athor": "Michael Larabel",
+        "time_published": "Fri, 01 Jan 2027 06:48:33 -0500"
+      },
+      {
+        "title": "exFAT Driver Sees Several Fixes For Linux 7.5",
+        "link": "https://www.phoronix.com/news/Linux-7.5-exFAT",
+        "athor": "Michael Larabel",
+        "time_published": "Fri, 01 Jan 2027 06:36:32 -0500"
+      },
       {
         "title": "Linux 7.5 Finally Enables HDR Support For Pre-Icelake Intel Laptops",
         "link": "https://www.phoronix.com/news/Linux-7.5-Older-Laptops-HDR",
@@ -395,48 +442,6 @@
         "link": "https://www.phoronix.com/news/Zlib-Modernization-LInux-7.5",
         "athor": "Michael Larabel",
         "time_published": "Tue, 29 Dec 2026 06:11:02 -0500"
-      },
-      {
-        "title": "Con Kolivas Posts New MuQSS Scheduler Patches For The Linux Kernel",
-        "link": "https://www.phoronix.com/news/MuQSS-Linux-7.4-ck2",
-        "athor": "Michael Larabel",
-        "time_published": "Tue, 29 Dec 2026 05:58:18 -0500"
-      },
-      {
-        "title": "Linux 7.5 Speeding Up IOremap, vmalloc & vmap With Contiguous Memory",
-        "link": "https://www.phoronix.com/news/Linux-7.5-ioremap-vmalloc-vmap",
-        "athor": "Michael Larabel",
-        "time_published": "Tue, 29 Dec 2026 05:45:06 -0500"
-      },
-      {
-        "title": "USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The \"Gadget Driver Mess\"",
-        "link": "https://www.phoronix.com/news/Linux-7.5-USB",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 28 Dec 2026 20:47:58 -0500"
-      },
-      {
-        "title": "Linux Staging Area's Future Unknown With Running Out Of Low-Hanging Fruit",
-        "link": "https://www.phoronix.com/news/Linux-7.5-Staging",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 28 Dec 2026 15:15:06 -0500"
-      },
-      {
-        "title": "Linux Performance Very Competitive To macOS On Apple M6 With Aurora Silicon",
-        "link": "https://www.phoronix.com/review/apple-m6-macos-linux",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 28 Dec 2026 11:51:43 -0500"
-      },
-      {
-        "title": "OpenSSH 10.7 Released, More Frequent Releases Expected Due To AI Security Reports",
-        "link": "https://www.phoronix.com/news/OpenSSH-10.7-Released",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 28 Dec 2026 09:01:48 -0500"
-      },
-      {
-        "title": "The Many Great Graphics Driver Additions In Linux 7.5 From RDNA5 To Crescent Island",
-        "link": "https://www.phoronix.com/news/Linux-7.5-DRM-Graphics",
-        "athor": "Michael Larabel",
-        "time_published": "Mon, 28 Dec 2026 08:24:40 -0500"
       }
     ]
   },
@@ -444,6 +449,12 @@
     "Titre de la source": "LWN.net",
     "Lien de la source": "https://lwn.net",
     "posts": [
+      {
+        "title": "Security updates for Friday",
+        "link": "https://lwn.net/Articles/1117214/",
+        "athor": "jzb",
+        "time_published": "Fri, 01 Jan 2027 14:09:11 +0000"
+      },
       {
         "title": "Niri 26.12 released",
         "link": "https://lwn.net/Articles/1117144/",
@@ -527,12 +538,6 @@
         "link": "https://lwn.net/Articles/1116495/",
         "athor": "jzb",
         "time_published": "Fri, 25 Dec 2026 14:24:02 +0000"
-      },
-      {
-        "title": "Rust version 1.101.0 released",
-        "link": "https://lwn.net/Articles/1116414/",
-        "athor": "daroc",
-        "time_published": "Thu, 24 Dec 2026 16:03:22 +0000"
       }
     ]
   },
